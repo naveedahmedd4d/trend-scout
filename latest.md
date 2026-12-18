@@ -97,6 +97,5 @@ Held back: Salman Khan / Guru Randhawa home shooting (6 bullets fired, probe on)
 | READY | Robert Downey Jr. | 21st-century American Buddhists; 21st-century American Jews; Jewish American comedians | what-religion-is-robert-downey-jr | US 23:00 UTC | search |
 | NEEDS ARTICLE | John Kennedy (Louisiana politician) | Methodists from Louisiana; Methodists from Mississippi | – | US 23:00 UTC | search |
 | READY | Vladimir Putin | 20th-century Eastern Orthodox Christians; 21st-century Eastern Orthodox Christians; Russian Orthodox Christians from Russia | what-religion-is-vladimir-putin | Asia 14:00 UTC | search |
-| NEEDS ARTICLE | Elissa Slotkin | 21st-century American Jews; Jewish American people in Michigan politics; Jewish American women in politics | – | US 23:00 UTC | search |
 
 Religion comes from Wikipedia categories: read the cited sentence before writing or filming. Never guess.

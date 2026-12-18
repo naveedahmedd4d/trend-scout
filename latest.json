@@ -1,9 +1,31 @@
 {
- "generated_utc": "2026-12-18T13:15+00:00",
+ "generated_utc": "2026-12-18T13:31+00:00",
  "wiki_day": "2026-12-17",
  "google_trends_ok": true,
  "youtube_ok": false,
  "topics": [
+  {
+   "name": "Simon Harmer",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "South African cricketer",
+   "search": "HOT",
+   "wiki_views": 3516,
+   "wiki_ratio": 25.9,
+   "trends_geos": [
+    "GB"
+   ],
+   "trends_traffic": "2000+",
+   "news": "South Africa vs England LIVE: First Test, day two, Johannesburg - cricket score & updates",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
   {
    "name": "Marco Jansen",
    "kind": "person",
@@ -16,7 +38,7 @@
     "GB"
    ],
    "trends_traffic": "1000+",
-   "news": "'Unfounded and factually incorrect': Cricket South Africa breaks silence on Marco Jansen's reported PSL N",
+   "news": "Marco Jansen never sought NOC to play in the PSL, Cricket South Africa clarifies",
    "youtube": [],
    "flags": [],
    "religion": [],
@@ -27,23 +49,23 @@
    "religion_verdict": "NO RELIGION ON RECORD"
   },
   {
-   "name": "Joanna Garland",
+   "name": "Ben Stokes",
    "kind": "person",
    "category": "politics/sport",
-   "desc": "Taiwanese tennis player (born 2001)",
+   "desc": "English cricketer (born 1991)",
    "search": "HOT",
-   "wiki_views": 149,
-   "wiki_ratio": 3.0,
+   "wiki_views": 2927,
+   "wiki_ratio": 3.7,
    "trends_geos": [
-    "US"
+    "IN"
    ],
-   "trends_traffic": "1000+",
-   "news": "December 18, 2026: Hiroki Moriya vs Ognjen Milic Tennis Prediction Market",
+   "trends_traffic": "200+",
+   "news": "KKR Full Squad IPL 2027: केकेआर ने बेन स्टोक्स पर लगाए 14 करोड़, 25 खिलाड़ियों का स्क्वॉड पूरा किया; जानें किसे मिल सकती है कप्तानी",
    "youtube": [],
    "flags": [],
    "religion": [],
    "heritage": [],
-   "slot": "US 23:00 UTC",
+   "slot": "Asia 14:00 UTC",
    "section": "search",
    "religion_article": "",
    "religion_verdict": "NO RELIGION ON RECORD"
@@ -908,6 +930,28 @@
    "religion_verdict": "NEEDS ARTICLE"
   },
   {
+   "name": "Brendan Dolan",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "Irish darts player (born 1973)",
+   "search": "WARM",
+   "wiki_views": 847,
+   "wiki_ratio": 2.9,
+   "trends_geos": [
+    "GB"
+   ],
+   "trends_traffic": "200+",
+   "news": "Two-stone weight loss helping Brendan Dolan back to form ahead of World Championship",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
    "name": "Rory McIlroy",
    "kind": "person",
    "category": "politics/sport",
@@ -925,28 +969,6 @@
    "religion": [],
    "heritage": [],
    "slot": "US 23:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": "NO RELIGION ON RECORD"
-  },
-  {
-   "name": "Lallianzuala Chhangte",
-   "kind": "person",
-   "category": "politics/sport",
-   "desc": "Indian footballer (born 1997)",
-   "search": "WARM",
-   "wiki_views": 113,
-   "wiki_ratio": 1.6,
-   "trends_geos": [
-    "IN"
-   ],
-   "trends_traffic": "200+",
-   "news": "আইএসএলে ধাক্কা মোহনবাগানের, গোটা মরসুম থেকে ছিটকে গেলেন ছাংতে, মুম্বই সিটি এফসি ম্যাচে চোট পান মিজো ফুটবলার",
-   "youtube": [],
-   "flags": [],
-   "religion": [],
-   "heritage": [],
-   "slot": "Asia 14:00 UTC",
    "section": "search",
    "religion_article": "",
    "religion_verdict": "NO RELIGION ON RECORD"
@@ -999,6 +1021,28 @@
    "religion_verdict": ""
   },
   {
+   "name": "Ross Byrne",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "Irish rugby union player",
+   "search": "WARM",
+   "wiki_views": 67,
+   "wiki_ratio": 1.2,
+   "trends_geos": [
+    "GB"
+   ],
+   "trends_traffic": "100+",
+   "news": "Ross Byrne set for move to Top 14 strugglers Castres Olympique",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
    "name": "Disney+",
    "kind": "entertainment",
    "category": "entertainment",
@@ -1019,6 +1063,28 @@
    "section": "search",
    "religion_article": "",
    "religion_verdict": ""
+  },
+  {
+   "name": "Bryson DeChambeau",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "American professional golfer (born 1993)",
+   "search": "WARM",
+   "wiki_views": 614,
+   "wiki_ratio": 1.0,
+   "trends_geos": [
+    "US"
+   ],
+   "trends_traffic": "100+",
+   "news": "Ryan Fox criticises Bryson DeChambeau's Open meltdown: \"It just didn't need to happen\"",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
   },
   {
    "name": "Mahira Khan",
@@ -1118,6 +1184,28 @@
    "religion_verdict": "SKIP (red flag)"
   },
   {
+   "name": "Enzo Maresca",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "Italian football manager and player (born 1980)",
+   "search": "WARM",
+   "wiki_views": 2839,
+   "wiki_ratio": 0.7,
+   "trends_geos": [
+    "GB"
+   ],
+   "trends_traffic": "1000+",
+   "news": "Man City: Enzo Maresca says players will be 'very happy' to join in January",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
    "name": "Josie Gibson",
    "kind": "person",
    "category": "entertainment",
@@ -1163,34 +1251,6 @@
    "section": "search",
    "religion_article": "",
    "religion_verdict": ""
-  },
-  {
-   "name": "Elissa Slotkin",
-   "kind": "person",
-   "category": "politics/sport",
-   "desc": "American politician (born 1976)",
-   "search": "WARM",
-   "wiki_views": 1916,
-   "wiki_ratio": 0.6,
-   "trends_geos": [
-    "US"
-   ],
-   "trends_traffic": "500+",
-   "news": "Ban on Chinese cars makes US auto market envy of the world",
-   "youtube": [],
-   "flags": [],
-   "religion": [
-    "21st-century American Jews",
-    "Jewish American people in Michigan politics",
-    "Jewish American women in politics"
-   ],
-   "heritage": [
-    "American people of Belarusian-Jewish descent"
-   ],
-   "slot": "US 23:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": "NEEDS ARTICLE"
   }
  ],
  "youtube_unmatched": []
