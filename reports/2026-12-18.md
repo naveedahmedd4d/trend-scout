@@ -3,7 +3,39 @@
 Sources: Google Trends US/GB/IN/PK (ok) · Wikipedia top pages for 2026-12-17 · YouTube charts (skipped: no key).
 Search HOT = Google Trends AND Wikipedia ≥3× normal. WARM = one of the two.
 
-<!-- PICKS -->
+## Today's picks
+_YOUTUBE_SKIPPED: no YouTube API key, so YouTube data is empty today. Sections A and B are empty. Google Trends worked (no block)._
+
+### A. Common: video + article
+none today (no YouTube data)
+
+### B. YouTube only: video
+none today (no YouTube data)
+
+### C. Hot Topics Magazine: articles
+1. **Dan Ewing** · Wikipedia 532x spike · reason unconfirmed (Australian actor; check news before writing)
+2. **Tobey Maguire / Peter Parker** · 6.8x / 76.7x · reason unconfirmed (likely Spider-Man film news). ⚠ page flagged "killed" is the fictional character; AdSense-safe
+3. **Udta Teer** · PK Google Trends · Ayushmann Khurrana plays a Pakistani spy with two identities
+4. **Mahira Khan** · PK Google Trends · says audiences are "consistently crossing" borders and restrictions
+5. **Doctor Who spin-off miniseries on Disney+** · US Google Trends (Disney+) · officially coming to Disney+
+6. **Josie Gibson** · GB Google Trends · pregnant with second child
+7. **Greta Gerwig / Lady Bird** · 7.7x / 14.3x · reason unconfirmed
+8. **Survivor 51** · 12.4x, 92k views · reason unconfirmed (season episode/finale likely)
+9. **Robert Downey Jr., Paul Rudd, Chris Hemsworth, Vanessa Kirby** (Marvel cast) · all ~3x · reason unconfirmed (likely Marvel/Avengers news)
+10. **Give Me Some Sugah** (2026 film) · 20.9x · reason unconfirmed
+Held back: Salman Khan / Guru Randhawa home shooting (6 bullets fired, probe on) is crime news ⚠ AdSense-sensitive, cover only if major. Jonathan Majors ⚠ arrest/shooting history, skipped.
+
+### D. Celebrity Religions: Shorts and articles (verified)
+- **Paul Rudd** · US 23:00 UTC · Wikipedia 3.3x spike, reason unconfirmed · Wikipedia: "Rudd is Jewish, although he has added that he is not 'particularly religious'" (cited, ref 80, Wikipedia: Paul Rudd) · needs article · not in COMMON
+- **Robert Downey Jr.** · US 23:00 UTC · 3.2x spike, reason unconfirmed · Wikipedia: "In 2014, Downey described his religious beliefs as 'Jewish Buddhist'" (cited, note 2 plus refs 237-238, Wikipedia: Robert Downey Jr.) · article ready: what-religion-is-robert-downey-jr · not in COMMON
+
+### Rejected
+- Ebon Moss-Bachrach: Wikipedia only says his father was born to Jewish-American parents (family heritage only)
+- Mahira Khan: no sentence stating her religion found on the Wikipedia page
+- Salman Khan: trending only via a shooting at another person's home; no religion sentence checked
+- Jonathan Majors: arrest/scandal
+- Vladimir Putin, Claudia Sheinbaum, politicians (Meloni, Tuberville, etc.): not entertainment/celebrity and not verified
+- Dan Ewing, Tobey Maguire, Greta Gerwig, Chris Hemsworth, Vanessa Kirby: no verified religion sentence
 
 ## 1. Common: trending on YouTube AND in search → video + article
 
