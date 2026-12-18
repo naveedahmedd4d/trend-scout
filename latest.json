@@ -1,74 +1,109 @@
 {
- "generated_utc": "2026-12-18T13:31+00:00",
+ "generated_utc": "2026-12-18T14:20+00:00",
  "wiki_day": "2026-12-17",
  "google_trends_ok": true,
- "youtube_ok": false,
+ "youtube_ok": true,
  "topics": [
   {
-   "name": "Simon Harmer",
+   "name": "Robert Downey Jr.",
    "kind": "person",
-   "category": "politics/sport",
-   "desc": "South African cricketer",
-   "search": "HOT",
-   "wiki_views": 3516,
-   "wiki_ratio": 25.9,
-   "trends_geos": [
-    "GB"
+   "category": "entertainment",
+   "desc": "American actor (born 1965)",
+   "search": "WARM",
+   "wiki_views": 68708,
+   "wiki_ratio": 3.2,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "vwJpfEQa_hw",
+     "title": "Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday",
+     "views": 33547108,
+     "charts": [
+      "US/Entertainment#3",
+      "US/Film#2",
+      "GB/Entertainment#3",
+      "GB/Film#2"
+     ]
+    }
    ],
-   "trends_traffic": "2000+",
-   "news": "South Africa vs England LIVE: First Test, day two, Johannesburg - cricket score & updates",
-   "youtube": [],
+   "flags": [],
+   "religion": [
+    "21st-century American Buddhists",
+    "21st-century American Jews",
+    "Jewish American comedians"
+   ],
+   "heritage": [
+    "American people of Hungarian-Jewish descent"
+   ],
+   "slot": "US 23:00 UTC",
+   "section": "common",
+   "religion_article": "what-religion-is-robert-downey-jr",
+   "religion_verdict": "READY"
+  },
+  {
+   "name": "Chris Hemsworth",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Australian actor (born 1983)",
+   "search": "WARM",
+   "wiki_views": 36746,
+   "wiki_ratio": 3.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "523xhoxFyx8",
+     "title": "Chris Evans Breaks a Real Flying Mjolnir in Front of Chris Hemsworth 😭",
+     "views": 14598793,
+     "charts": [
+      "US/Entertainment#11",
+      "US/Film#4",
+      "GB/Entertainment#8",
+      "GB/Film#3"
+     ]
+    }
+   ],
    "flags": [],
    "religion": [],
    "heritage": [],
    "slot": "US 23:00 UTC",
-   "section": "search",
+   "section": "common",
    "religion_article": "",
    "religion_verdict": "NO RELIGION ON RECORD"
   },
   {
-   "name": "Marco Jansen",
-   "kind": "person",
-   "category": "politics/sport",
-   "desc": "South African cricketer (born 2000)",
-   "search": "HOT",
-   "wiki_views": 4330,
-   "wiki_ratio": 9.4,
+   "name": "Netflix",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "American video streaming service",
+   "search": "WARM",
+   "wiki_views": 5388,
+   "wiki_ratio": 1.0,
    "trends_geos": [
-    "GB"
+    "US"
    ],
-   "trends_traffic": "1000+",
-   "news": "Marco Jansen never sought NOC to play in the PSL, Cricket South Africa clarifies",
-   "youtube": [],
+   "trends_traffic": "5000+",
+   "news": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+   "youtube": [
+    {
+     "id": "T5gJPXweuYo",
+     "title": "Tyson Fury vs. Anthony Joshua FULL Highlights | Netflix",
+     "views": 14806289,
+     "charts": [
+      "GB/Sports#2"
+     ]
+    }
+   ],
    "flags": [],
    "religion": [],
    "heritage": [],
    "slot": "US 23:00 UTC",
-   "section": "search",
+   "section": "common",
    "religion_article": "",
-   "religion_verdict": "NO RELIGION ON RECORD"
-  },
-  {
-   "name": "Ben Stokes",
-   "kind": "person",
-   "category": "politics/sport",
-   "desc": "English cricketer (born 1991)",
-   "search": "HOT",
-   "wiki_views": 2927,
-   "wiki_ratio": 3.7,
-   "trends_geos": [
-    "IN"
-   ],
-   "trends_traffic": "200+",
-   "news": "KKR Full Squad IPL 2027: केकेआर ने बेन स्टोक्स पर लगाए 14 करोड़, 25 खिलाड़ियों का स्क्वॉड पूरा किया; जानें किसे मिल सकती है कप्तानी",
-   "youtube": [],
-   "flags": [],
-   "religion": [],
-   "heritage": [],
-   "slot": "Asia 14:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": "NO RELIGION ON RECORD"
+   "religion_verdict": ""
   },
   {
    "name": "Ah Meng",
@@ -835,32 +870,6 @@
    "religion_verdict": "NO RELIGION ON RECORD"
   },
   {
-   "name": "Robert Downey Jr.",
-   "kind": "person",
-   "category": "entertainment",
-   "desc": "American actor (born 1965)",
-   "search": "WARM",
-   "wiki_views": 68708,
-   "wiki_ratio": 3.2,
-   "trends_geos": [],
-   "trends_traffic": "",
-   "news": "",
-   "youtube": [],
-   "flags": [],
-   "religion": [
-    "21st-century American Buddhists",
-    "21st-century American Jews",
-    "Jewish American comedians"
-   ],
-   "heritage": [
-    "American people of Hungarian-Jewish descent"
-   ],
-   "slot": "US 23:00 UTC",
-   "section": "search",
-   "religion_article": "what-religion-is-robert-downey-jr",
-   "religion_verdict": "READY"
-  },
-  {
    "name": "Andy Burnham",
    "kind": "person",
    "category": "politics/sport",
@@ -887,26 +896,6 @@
    "religion_verdict": "SKIP (red flag)"
   },
   {
-   "name": "Chris Hemsworth",
-   "kind": "person",
-   "category": "entertainment",
-   "desc": "Australian actor (born 1983)",
-   "search": "WARM",
-   "wiki_views": 36746,
-   "wiki_ratio": 3.0,
-   "trends_geos": [],
-   "trends_traffic": "",
-   "news": "",
-   "youtube": [],
-   "flags": [],
-   "religion": [],
-   "heritage": [],
-   "slot": "US 23:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": "NO RELIGION ON RECORD"
-  },
-  {
    "name": "John Kennedy (Louisiana politician)",
    "kind": "person",
    "category": "politics/sport",
@@ -930,45 +919,23 @@
    "religion_verdict": "NEEDS ARTICLE"
   },
   {
-   "name": "Brendan Dolan",
+   "name": "Anil Ravipudi",
    "kind": "person",
-   "category": "politics/sport",
-   "desc": "Irish darts player (born 1973)",
+   "category": "entertainment",
+   "desc": "Indian filmmaker",
    "search": "WARM",
-   "wiki_views": 847,
-   "wiki_ratio": 2.9,
+   "wiki_views": 1754,
+   "wiki_ratio": 1.9,
    "trends_geos": [
-    "GB"
+    "IN"
    ],
    "trends_traffic": "200+",
-   "news": "Two-stone weight loss helping Brendan Dolan back to form ahead of World Championship",
+   "news": "Anil Ravipudi : 'జనవరి 12 విడుదల' కథ చెప్పేసిన అనిల్ రావిపూడి.. ఇంకో హిట్టు లోడింగ్..",
    "youtube": [],
    "flags": [],
    "religion": [],
    "heritage": [],
-   "slot": "US 23:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": "NO RELIGION ON RECORD"
-  },
-  {
-   "name": "Rory McIlroy",
-   "kind": "person",
-   "category": "politics/sport",
-   "desc": "Northern Irish golfer (born 1989)",
-   "search": "WARM",
-   "wiki_views": 3186,
-   "wiki_ratio": 2.0,
-   "trends_geos": [
-    "US"
-   ],
-   "trends_traffic": "200+",
-   "news": "Rory McIlroy hits incredible 150-yard shot with a putter… and almost holes it - The Athletic",
-   "youtube": [],
-   "flags": [],
-   "religion": [],
-   "heritage": [],
-   "slot": "US 23:00 UTC",
+   "slot": "Asia 14:00 UTC",
    "section": "search",
    "religion_article": "",
    "religion_verdict": "NO RELIGION ON RECORD"
@@ -985,7 +952,7 @@
     "PK"
    ],
    "trends_traffic": "100+",
-   "news": "Udta Teer gives Ayushmann Khurrana’s Pakistani spy two identities",
+   "news": "Friday OTT releases (December 18, 2026): 5 new movies & shows on Netflix, ZEE5 & more",
    "youtube": [],
    "flags": [],
    "religion": [
@@ -999,163 +966,78 @@
    "religion_verdict": ""
   },
   {
-   "name": "Christmas music",
-   "kind": "entertainment",
-   "category": "entertainment",
-   "desc": "Music associated with Christmas",
-   "search": "WARM",
-   "wiki_views": 1986,
-   "wiki_ratio": 1.2,
-   "trends_geos": [
-    "US"
-   ],
-   "trends_traffic": "500+",
-   "news": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
-   "youtube": [],
-   "flags": [],
-   "religion": [],
-   "heritage": [],
-   "slot": "US 23:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": ""
-  },
-  {
-   "name": "Ross Byrne",
+   "name": "Sam Altman",
    "kind": "person",
-   "category": "politics/sport",
-   "desc": "Irish rugby union player",
+   "category": "other",
+   "desc": "American entrepreneur (born 1985)",
    "search": "WARM",
-   "wiki_views": 67,
-   "wiki_ratio": 1.2,
-   "trends_geos": [
-    "GB"
-   ],
-   "trends_traffic": "100+",
-   "news": "Ross Byrne set for move to Top 14 strugglers Castres Olympique",
-   "youtube": [],
-   "flags": [],
-   "religion": [],
-   "heritage": [],
-   "slot": "US 23:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": "NO RELIGION ON RECORD"
-  },
-  {
-   "name": "Disney+",
-   "kind": "entertainment",
-   "category": "entertainment",
-   "desc": "American video streaming service",
-   "search": "WARM",
-   "wiki_views": 1675,
-   "wiki_ratio": 1.1,
-   "trends_geos": [
-    "US"
-   ],
-   "trends_traffic": "5000+",
-   "news": "'Doctor Who's Very Sci-Fi Spin-Off Miniseries Is Officially Coming to Disney+",
-   "youtube": [],
-   "flags": [],
-   "religion": [],
-   "heritage": [],
-   "slot": "US 23:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": ""
-  },
-  {
-   "name": "Bryson DeChambeau",
-   "kind": "person",
-   "category": "politics/sport",
-   "desc": "American professional golfer (born 1993)",
-   "search": "WARM",
-   "wiki_views": 614,
+   "wiki_views": 12847,
    "wiki_ratio": 1.0,
    "trends_geos": [
     "US"
    ],
-   "trends_traffic": "100+",
-   "news": "Ryan Fox criticises Bryson DeChambeau's Open meltdown: \"It just didn't need to happen\"",
-   "youtube": [],
-   "flags": [],
-   "religion": [],
-   "heritage": [],
-   "slot": "US 23:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": "NO RELIGION ON RECORD"
-  },
-  {
-   "name": "Mahira Khan",
-   "kind": "person",
-   "category": "entertainment",
-   "desc": "Pakistani actress (born 1984)",
-   "search": "WARM",
-   "wiki_views": 2430,
-   "wiki_ratio": 1.0,
-   "trends_geos": [
-    "PK"
-   ],
-   "trends_traffic": "2000+",
-   "news": "Mahira Khan says audiences are 'consistently crossing' borders and restrictions for art",
-   "youtube": [],
-   "flags": [],
-   "religion": [],
-   "heritage": [],
-   "slot": "Asia 14:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": "NO RELIGION ON RECORD"
-  },
-  {
-   "name": "Xbox Game Pass",
-   "kind": "entertainment",
-   "category": "entertainment",
-   "desc": "Video game subscription service by Microsoft",
-   "search": "WARM",
-   "wiki_views": 154,
-   "wiki_ratio": 0.9,
-   "trends_geos": [
-    "US",
-    "GB"
-   ],
    "trends_traffic": "200+",
-   "news": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
-   "youtube": [],
-   "flags": [],
-   "religion": [],
-   "heritage": [],
-   "slot": "US 23:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": ""
-  },
-  {
-   "name": "Vladimir Putin",
-   "kind": "person",
-   "category": "politics/sport",
-   "desc": "President of Russia (1999–2008; since 2012)",
-   "search": "WARM",
-   "wiki_views": 9032,
-   "wiki_ratio": 0.8,
-   "trends_geos": [
-    "IN"
-   ],
-   "trends_traffic": "200+",
-   "news": "",
+   "news": "Andrew Garfield Can’t Help but Laugh as Humanity’s Future Rests in the Hands of AI",
    "youtube": [],
    "flags": [],
    "religion": [
-    "20th-century Eastern Orthodox Christians",
-    "21st-century Eastern Orthodox Christians",
-    "Russian Orthodox Christians from Russia"
+    "21st-century American Jews",
+    "Gay Jews",
+    "Jewish American people in California politics"
    ],
-   "heritage": [],
-   "slot": "Asia 14:00 UTC",
+   "heritage": [
+    "American people of Polish-Jewish descent"
+   ],
+   "slot": "US 23:00 UTC",
    "section": "search",
-   "religion_article": "what-religion-is-vladimir-putin",
+   "religion_article": "sam-altman-religion",
    "religion_verdict": "READY"
+  },
+  {
+   "name": "Stranger Things",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "American television series (2016–2025)",
+   "search": "WARM",
+   "wiki_views": 4360,
+   "wiki_ratio": 1.0,
+   "trends_geos": [
+    "US"
+   ],
+   "trends_traffic": "200+",
+   "news": "Stranger Things Meets It: Welcome To Derry In Netflix’s 26-Part Sci-Fi Masterpiece",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Jessica Biel",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American actress (born 1982)",
+   "search": "WARM",
+   "wiki_views": 17546,
+   "wiki_ratio": 0.8,
+   "trends_geos": [
+    "GB"
+   ],
+   "trends_traffic": "200+",
+   "news": "Jessica Biel admits deep resentment over Justin Timberlake’s acting career: ‘This is f–ked up’",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [
+    "American people of Hungarian-Jewish descent"
+   ],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "HERITAGE ONLY"
   },
   {
    "name": "Elizabeth Holmes",
@@ -1184,74 +1066,1694 @@
    "religion_verdict": "SKIP (red flag)"
   },
   {
-   "name": "Enzo Maresca",
-   "kind": "person",
-   "category": "politics/sport",
-   "desc": "Italian football manager and player (born 1980)",
-   "search": "WARM",
-   "wiki_views": 2839,
-   "wiki_ratio": 0.7,
-   "trends_geos": [
-    "GB"
-   ],
-   "trends_traffic": "1000+",
-   "news": "Man City: Enzo Maresca says players will be 'very happy' to join in January",
-   "youtube": [],
-   "flags": [],
-   "religion": [],
-   "heritage": [],
-   "slot": "US 23:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": "NO RELIGION ON RECORD"
-  },
-  {
-   "name": "Josie Gibson",
-   "kind": "person",
-   "category": "entertainment",
-   "desc": "English television personality (born 1985)",
-   "search": "WARM",
-   "wiki_views": 1359,
-   "wiki_ratio": 0.7,
-   "trends_geos": [
-    "GB"
-   ],
-   "trends_traffic": "10000+",
-   "news": "This Morning's Josie Gibson pregnant with second child",
-   "youtube": [],
-   "flags": [],
-   "religion": [],
-   "heritage": [],
-   "slot": "US 23:00 UTC",
-   "section": "search",
-   "religion_article": "",
-   "religion_verdict": "NO RELIGION ON RECORD"
-  },
-  {
-   "name": "Salman Khan",
+   "name": "Fuerza Regida",
    "kind": "entertainment",
    "category": "entertainment",
-   "desc": "Indian actor, film producer, and host (born 1965)",
-   "search": "WARM",
-   "wiki_views": 5670,
-   "wiki_ratio": 0.7,
-   "trends_geos": [
-    "PK"
+   "desc": "American regional Mexican band",
+   "search": "",
+   "wiki_views": 319,
+   "wiki_ratio": 0.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "yBLebDvxH_U",
+     "title": "FUERZA REGIDA X NETON VEGA - LA NOCHE PERFECTA (LIVE SESSION)",
+     "views": 16214058,
+     "charts": [
+      "US/Music#3"
+     ]
+    },
+    {
+     "id": "eHeZ354hKsE",
+     "title": "FUERZA REGIDA - SUZUKI (FROM GTAVI: THE ALBUM) [OFFICIAL VIDEO]",
+     "views": 1442962,
+     "charts": [
+      "US/Music#6"
+     ]
+    },
+    {
+     "id": "yJwkbD6beKc",
+     "title": "Ya Fue",
+     "views": 1046952,
+     "charts": [
+      "US/Music#4"
+     ]
+    }
    ],
-   "trends_traffic": "200+",
-   "news": "6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On",
-   "youtube": [],
    "flags": [],
-   "religion": [
-    "21st-century Indian Muslims",
-    "Indian Muslims"
-   ],
+   "religion": [],
    "heritage": [],
-   "slot": "Asia 14:00 UTC",
-   "section": "search",
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
    "religion_article": "",
    "religion_verdict": ""
+  },
+  {
+   "name": "Wave music",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "Electronic bass music genre",
+   "search": "",
+   "wiki_views": 56,
+   "wiki_ratio": 1.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "-VT5ynFP32Y",
+     "title": "#Video - जवानी प | #Pramod Premi Yadav | Hamra Ghamnad Have Apna Jawani Pa | New #Bhojpuri Song",
+     "views": 41371608,
+     "charts": [
+      "IN/Music#1"
+     ]
+    },
+    {
+     "id": "5QPfMDUlPn4",
+     "title": "जादे घमंड बा जे तोरा जवानी में (4K) #Tuntun Yadav | Ft, Aanchal Singh | New Bhojpuri Rangdari Song",
+     "views": 1816574,
+     "charts": [
+      "IN/Music#17"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Karan Aujla",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Indian singer and rapper (born 1997)",
+   "search": "",
+   "wiki_views": 897,
+   "wiki_ratio": 1.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "78iVnV4HU9Y",
+     "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
+     "views": 13212012,
+     "charts": [
+      "GB/Music#14",
+      "PK/Music#8"
+     ]
+    },
+    {
+     "id": "jVZ3jylj2e0",
+     "title": "Brown Rang [Official MV] Deep Dhaliwal",
+     "views": 1682670,
+     "charts": [
+      "PK/Music#24"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "Asia 14:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Grand Theft Auto VI",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "2026 video game",
+   "search": "",
+   "wiki_views": 32799,
+   "wiki_ratio": 0.7,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "-Hi8eywg9cE",
+     "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & The Lizard Wizard)",
+     "views": 3081653,
+     "charts": [
+      "US/Music#11",
+      "GB/Music#6"
+     ]
+    },
+    {
+     "id": "kqNJ79SBLic",
+     "title": "Last Thing You Need",
+     "views": 487903,
+     "charts": [
+      "US/Music#24"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Marnz Malone",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "British rapper",
+   "search": "",
+   "wiki_views": 20,
+   "wiki_ratio": 0.4,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "4m_xJMXBIWE",
+     "title": "Marnz Malone - December 10th (Music Video)",
+     "views": 526445,
+     "charts": [
+      "GB/Music#1"
+     ]
+    },
+    {
+     "id": "9EjJSngEar8",
+     "title": "KayMuni - Kryptonite ft. R.A.Y.A (Lyric Visualiser)",
+     "views": 225337,
+     "charts": [
+      "GB/Music#8"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Chris Evans (actor)",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American actor (born 1981)",
+   "search": "",
+   "wiki_views": 35507,
+   "wiki_ratio": 2.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "523xhoxFyx8",
+     "title": "Chris Evans Breaks a Real Flying Mjolnir in Front of Chris Hemsworth 😭",
+     "views": 14598793,
+     "charts": [
+      "US/Entertainment#11",
+      "US/Film#4",
+      "GB/Entertainment#8",
+      "GB/Film#3"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Harry Potter (TV series)",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "Upcoming HBO fantasy television series",
+   "search": "",
+   "wiki_views": 30011,
+   "wiki_ratio": 1.7,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "kGvrcAElqGE",
+     "title": "This Kid Is Gonna BLOW UP The Harry Potter Series😂 #harrypotter #alastairstout #funny",
+     "views": 3857417,
+     "charts": [
+      "GB/Entertainment#11",
+      "GB/Film#5"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Thunderbolts*",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "2025 Marvel Studios film",
+   "search": "",
+   "wiki_views": 26636,
+   "wiki_ratio": 1.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "HQq05nQRanU",
+     "title": "With the sole exception of Bucky Barnes, ofc 🙂‍↕️ || #avengersdoomsday #xmen #thunderbolts #cast",
+     "views": 13641898,
+     "charts": [
+      "US/Film#10",
+      "GB/Film#19"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "I, Robot (film)",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "2004 film by Alex Proyas",
+   "search": "",
+   "wiki_views": 21401,
+   "wiki_ratio": 1.3,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "4jRLisSk-ZU",
+     "title": "iShowSpeed RUNS Into His Brother Jamal Dancing in China! 😭",
+     "views": 14238260,
+     "charts": [
+      "US/Entertainment#21",
+      "GB/Entertainment#18"
+     ]
+    }
+   ],
+   "flags": [
+    "murdered",
+    "suicide"
+   ],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Robert Pattinson",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "English actor (born 1986)",
+   "search": "",
+   "wiki_views": 27573,
+   "wiki_ratio": 1.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "RnooaA3nWQk",
+     "title": "ROBERT PATTINSON SINGS TWO SONGS IN TWILIGHT?! 😮",
+     "views": 5593214,
+     "charts": [
+      "US/Film#25",
+      "GB/Film#15"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Tee Grizzley",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American rapper (born 1994)",
+   "search": "",
+   "wiki_views": 226,
+   "wiki_ratio": 1.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "u-TzjtCCrOU",
+     "title": "Tee Grizzley - Merry Christmas [Official Music Video]",
+     "views": 640948,
+     "charts": [
+      "US/Music#12"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "YoungBoy Never Broke Again",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American rapper (born 1999)",
+   "search": "",
+   "wiki_views": 2943,
+   "wiki_ratio": 1.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "mSeXTKI8Dzs",
+     "title": "YoungBoy Never Broke Again - Exit [Official Video]",
+     "views": 4710962,
+     "charts": [
+      "US/Music#1",
+      "GB/Music#4"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Anuel AA",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Puerto Rican rapper and singer (born 1992)",
+   "search": "",
+   "wiki_views": 508,
+   "wiki_ratio": 1.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "qohPx8aQES8",
+     "title": "Amanece",
+     "views": 3364224,
+     "charts": [
+      "US/Music#22"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "BigXthaPlug",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American rapper (born 1998)",
+   "search": "",
+   "wiki_views": 784,
+   "wiki_ratio": 1.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "QVlxd68Wqa0",
+     "title": "BigXthaPlug - GIVE IT ALL (Official Lyric Video)",
+     "views": 1034166,
+     "charts": [
+      "US/Music#5"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Bigg Boss (Hindi TV series) season 20",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "Season of television series",
+   "search": "",
+   "wiki_views": 44870,
+   "wiki_ratio": 1.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "NnGYBEfRG3k",
+     "title": "Bigg Boss Jason Kaushi Taekwondo Sports Thoothukudi #jason #jasonkaushi #taekwondo #biggboss #shorts",
+     "views": 1595916,
+     "charts": [
+      "IN/Sports#20"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "Asia 14:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Kodak Black",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American rapper (born 1997)",
+   "search": "",
+   "wiki_views": 1360,
+   "wiki_ratio": 0.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "NtvF_KPUU-Y",
+     "title": "Kodak Black - Picture Me [Official Music Video]",
+     "views": 745434,
+     "charts": [
+      "US/Music#8"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Morgan Wallen",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American country pop singer (born 1993)",
+   "search": "",
+   "wiki_views": 2019,
+   "wiki_ratio": 0.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "kqNJ79SBLic",
+     "title": "Last Thing You Need",
+     "views": 487903,
+     "charts": [
+      "US/Music#24"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Universal Music India",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "Indian record label; imprint of Universal Music",
+   "search": "",
+   "wiki_views": 45,
+   "wiki_ratio": 0.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "DPIbVhk-z0c",
+     "title": "EETHA - Joganiya (Official Video) Shraddha Kapoor | Ajay-Atul, Shreya Ghoshal, Ajay G,  Amitabh B",
+     "views": 4366691,
+     "charts": [
+      "IN/Music#5"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "Asia 14:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Natanael Cano",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Mexican rapper (born 2001)",
+   "search": "",
+   "wiki_views": 60,
+   "wiki_ratio": 0.8,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "YtQfjSscRZA",
+     "title": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
+     "views": 1790922,
+     "charts": [
+      "US/Music#16"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "The Weeknd",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Canadian singer and songwriter (born 1990)",
+   "search": "",
+   "wiki_views": 3955,
+   "wiki_ratio": 0.8,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "casgaAIJcSs",
+     "title": "The Weeknd, Michael McDonald, Justice “My Only Vice” & “Starting From Zero” GTAVI - The Game Awards",
+     "views": 11792052,
+     "charts": [
+      "GB/Music#13"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
   }
  ],
- "youtube_unmatched": []
+ "youtube_unmatched": [
+  {
+   "id": "ICA0FzFn1eE",
+   "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+   "channel": "Red Chillies Entertainment",
+   "tags": [
+    "KING Official Trailer",
+    "KING Movie Trailer 2026",
+    "SRK KING",
+    "Shah Rukh Khan New Movie",
+    "KING Title Reveal",
+    "KING Tu Mil Jaaye Song",
+    "Daddy Cool KING Version",
+    "KING Movie Songs",
+    "KING Famous Dialogues",
+    "KING Official Promo",
+    "Siddharth Anand",
+    "Suhana Khan",
+    "Deepika Padukone",
+    "Sachin Jigar",
+    "Anirudh Ravichander"
+   ],
+   "views": 101977131,
+   "published": "2026-12-15",
+   "charts": [
+    "IN/Film#17"
+   ]
+  },
+  {
+   "id": "JNIydty6L2A",
+   "title": "#trendingonshorts #youtubeshorts #viralvideo #comedy #funny #shortvideo #laughter #fun #enjoy #love",
+   "channel": "PR PRESENTS",
+   "tags": [
+    "shorts",
+    "shorts feed",
+    "shortsvideo",
+    "YouTube shorts",
+    "ytshorts",
+    "trending",
+    "viral",
+    "trendingshorts",
+    "viralshorts",
+    "comedy",
+    "comedy video",
+    "fun",
+    "funny",
+    "prpresents",
+    "pr"
+   ],
+   "views": 101464080,
+   "published": "2026-12-11",
+   "charts": [
+    "IN/Entertainment#5",
+    "IN/Film#4",
+    "PK/Film#23"
+   ]
+  },
+  {
+   "id": "VzqH_zcNPxE",
+   "title": "😄🤭🐘🥰 #funny #shorts",
+   "channel": "Laughter YMH",
+   "tags": [],
+   "views": 82128822,
+   "published": "2026-12-15",
+   "charts": [
+    "IN/Entertainment#1",
+    "IN/Film#1",
+    "PK/Entertainment#12",
+    "PK/Film#10"
+   ]
+  },
+  {
+   "id": "-jOX7CtLQDc",
+   "title": "The ultimate craftwork flex😎  #haslebhayi",
+   "channel": "Hasle bhayi",
+   "tags": [],
+   "views": 69161913,
+   "published": "2026-12-10",
+   "charts": [
+    "IN/Entertainment#6",
+    "IN/Film#5",
+    "PK/Entertainment#8",
+    "PK/Film#7"
+   ]
+  },
+  {
+   "id": "9j-c8kcRfL0",
+   "title": "Beta and Bhanji Ke Gudda Liya🤣 #shorts #tiktokvideo #funnyshorts #ytshorts #shortbeta #youtubeshorts",
+   "channel": "Sukhasan Ka Star",
+   "tags": [],
+   "views": 67228887,
+   "published": "2026-11-30",
+   "charts": [
+    "IN/Film#15"
+   ]
+  },
+  {
+   "id": "ZIg9ifRjWxY",
+   "title": "पापा ज़्यादा मिठाई खाकर बीमार हुए! नन्ही डॉक्टर ने बचाया",
+   "channel": "Twin Twin हिंदी",
+   "tags": [
+    "Twin Twin Hindi",
+    "Twin Twin in Hindi",
+    "Yasmin and Leysan",
+    "Yasmin and Leysan in Hindi",
+    "Twin Twin हिंदी में",
+    "ट्विन ट्विन",
+    "ट्विन ट्विन हिंदी में",
+    "यास्मिन और लेयसान",
+    "यास्मिन और लेयसान हिंदी में",
+    "पापा और बच्चे",
+    "नन्ही डॉक्टर",
+    "ज़्यादा मिठाई नुकसान",
+    "ट्विन ट्विन हिंदी"
+   ],
+   "views": 64760801,
+   "published": "2026-12-12",
+   "charts": [
+    "IN/Entertainment#12",
+    "PK/Entertainment#18"
+   ]
+  },
+  {
+   "id": "djv0XCcB9QE",
+   "title": "60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi Song 2026",
+   "channel": "Bajewala Records Haryanvi",
+   "tags": [
+    "60 lakh",
+    "60 lakh song",
+    "60 lakh masoom sharma",
+    "masoom sharma song new",
+    "masoom",
+    "sharma",
+    "masoom sharma",
+    "masoom sharma new song",
+    "masoom sharma song",
+    "masoom sharma ke gane",
+    "new song",
+    "vaishali chaudhary",
+    "swara verma",
+    "new haryanvi song",
+    "new haryanvi song 2026"
+   ],
+   "views": 63842214,
+   "published": "2026-12-09",
+   "charts": [
+    "IN/Music#2"
+   ]
+  },
+  {
+   "id": "l0conXCyog0",
+   "title": "Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory",
+   "channel": "Glissade",
+   "tags": [],
+   "views": 63159307,
+   "published": "2026-12-14",
+   "charts": [
+    "US/Entertainment#14"
+   ]
+  },
+  {
+   "id": "zat0XURfXYY",
+   "title": "Haaland, Neymar, Mbappé & Yamal Show a Beautiful Act of Kindness ❤️⚽ #shorts #neymar #yamal #mbappe",
+   "channel": "Mst shithy khatun ",
+   "tags": [
+    "Haaland",
+    "Erling Haaland",
+    "Neymar",
+    "Neymar Jr",
+    "Mbappe",
+    "Kylian Mbappe",
+    "Lamine Yamal",
+    "Yamal",
+    "football stars",
+    "football respect",
+    "kindness video",
+    "pregnant woman",
+    "heartwarming moments",
+    "emotional football",
+    "football shorts"
+   ],
+   "views": 62571432,
+   "published": "2026-12-07",
+   "charts": [
+    "IN/Sports#6",
+    "PK/Sports#12"
+   ]
+  },
+  {
+   "id": "2pIRdpQhvpU",
+   "title": "Daddy Cool (KING Version) | Shah Rukh Khan, Kareena | Sachin-Jigar, Arijit, Boney M, Shilpa, Kumaar",
+   "channel": "T-Series",
+   "tags": [
+    "tseries",
+    "tseries songs",
+    "hindi songs",
+    "romantic hindi songs",
+    "bollywood dance songs",
+    "hindi song",
+    "bollywood romantic songs",
+    "daddy cool",
+    "king song",
+    "shah rukh khan king",
+    "daddy cool full song",
+    "srk new song",
+    "king srk song",
+    "daddy cool srk",
+    "king movie song"
+   ],
+   "views": 61631518,
+   "published": "2026-11-27",
+   "charts": [
+    "PK/Music#7"
+   ]
+  },
+  {
+   "id": "7KUxH30PtME",
+   "title": "Bhai Ko hawa Mein Uda Diya 😱 #shorts",
+   "channel": "Shantanu shorts",
+   "tags": [],
+   "views": 54911590,
+   "published": "2026-11-18",
+   "charts": [
+    "IN/Entertainment#13"
+   ]
+  },
+  {
+   "id": "_iasRqc9oQw",
+   "title": "Duniya jala dege ❤️🙏🏻 #vishalsinghrajput #comedy #trending #funny",
+   "channel": "Vishalbhaiyaji",
+   "tags": [],
+   "views": 49497907,
+   "published": "2026-12-09",
+   "charts": [
+    "IN/Entertainment#3",
+    "IN/Film#3",
+    "PK/Entertainment#21",
+    "PK/Film#16"
+   ]
+  },
+  {
+   "id": "IAyncI0zb4I",
+   "title": "#pov#herramientas#sketch#gracioso#actuación#historia",
+   "channel": "AL dklmnb vc AL",
+   "tags": [],
+   "views": 48971955,
+   "published": "2026-12-14",
+   "charts": [
+    "IN/Entertainment#24",
+    "IN/Film#13"
+   ]
+  },
+  {
+   "id": "XtAVBXKgKCc",
+   "title": "😄😄😄😄",
+   "channel": "Alberto",
+   "tags": [],
+   "views": 48808357,
+   "published": "2026-12-14",
+   "charts": [
+    "IN/Entertainment#23"
+   ]
+  },
+  {
+   "id": "nXrnjDFXnFw",
+   "title": "Cặp đôi hài hước😂😂#shorts",
+   "channel": "Thảo Hoàng",
+   "tags": [
+    "Chia Sẻ CocaCola Bất Ngờ 🥤😂#shorts",
+    "Chồng đã lấy trộm kem của Vợ… Nhưng đó KHÔNG PHẢI là kem 🤮🍦#shorts",
+    "Hai Vợ Chồng thật tốt bụng khi chia sẻ thức ăn trong rừng.#shorts",
+    "Cặp đôi hài hước😂#shorts",
+    "Cặp đôi hài hước P2😂#shorts",
+    "Hai vợ chồng hài hước😂#shorts",
+    "Cặp đôi hài hước🌶😂#shorts",
+    "Cặp đôi hài hước😂😂#shorts"
+   ],
+   "views": 48451182,
+   "published": "2026-12-17",
+   "charts": [
+    "IN/Entertainment#10",
+    "PK/Entertainment#13"
+   ]
+  },
+  {
+   "id": "cXJpp3obwjY",
+   "title": "सास शेर तो बहू सवा शेर 😜🤪 Comedy Shorts #funny #comedy #trending #viral #shorts",
+   "channel": "Keshav Shashi Vlogs",
+   "tags": [
+    "Comedy video",
+    "Hindi Comedy video",
+    "funny comedy shorts",
+    "funny video",
+    "keshav shashi vlogs",
+    "shorts",
+    "viral comedy shorts",
+    "funny shorts",
+    "comedy shorts",
+    "sas bahu ki comedy",
+    "Viral",
+    "Reel",
+    "Trending",
+    "Comedy",
+    "Funny"
+   ],
+   "views": 45497078,
+   "published": "2026-12-17",
+   "charts": [
+    "IN/Entertainment#2",
+    "IN/Film#2",
+    "PK/Entertainment#4",
+    "PK/Film#4"
+   ]
+  },
+  {
+   "id": "A70jyPG9yhE",
+   "title": "My son wanted to kick field-goals but his 3 year old foot wasn’t strong enough for the big kid field",
+   "channel": "BullyJuice",
+   "tags": [],
+   "views": 45041108,
+   "published": "2026-12-09",
+   "charts": [
+    "IN/Sports#10",
+    "PK/Sports#20"
+   ]
+  },
+  {
+   "id": "H-Hrw_DY6LI",
+   "title": "Unc don't PLAY about his chicken 🙏",
+   "channel": "ViralZone ",
+   "tags": [],
+   "views": 37539473,
+   "published": "2026-12-10",
+   "charts": [
+    "US/Entertainment#8",
+    "GB/Entertainment#14"
+   ]
+  },
+  {
+   "id": "O1RAUOLTzBc",
+   "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday\"/Hindi Single Version/Shashwat Sachdev)",
+   "channel": "MarvelMusicVEVO",
+   "tags": [
+    "Shashwat Sachdev",
+    "Jasmine Sandlas",
+    "Token",
+    "Ellisar",
+    "Hollywood Records",
+    "Soundtrack"
+   ],
+   "views": 36801843,
+   "published": "2026-12-11",
+   "charts": [
+    "IN/Music#4"
+   ]
+  },
+  {
+   "id": "_s-EibDlZuA",
+   "title": "motu {₺Æ#pets #animals #trending #funny #dogs #comedy #2026 #fyp≥°viral #youtubeshorts #shortsfeed",
+   "channel": "T L B Reaction ",
+   "tags": [],
+   "views": 34888312,
+   "published": "2026-12-15",
+   "charts": [
+    "IN/Entertainment#18"
+   ]
+  },
+  {
+   "id": "t_FMOmQQ-mI",
+   "title": "He Got A New Friend And Girlfriend 😭💔",
+   "channel": "WayUp",
+   "tags": [],
+   "views": 34602582,
+   "published": "2026-12-15",
+   "charts": [
+    "US/Entertainment#7",
+    "GB/Entertainment#5"
+   ]
+  },
+  {
+   "id": "i0kq8RV0anc",
+   "title": "Magic Slate For Kids😂✍️#shorts #comedy #funny #olidavines",
+   "channel": "OLIDA  Vlogs and Vines",
+   "tags": [
+    "Olida and Imdat",
+    "Olida vlogs",
+    "Funny naukrani videos",
+    "Olida imdat funny videos",
+    "New kanjoos videos",
+    "Tillu family videos",
+    "Funny tik tok videos",
+    "Naukrani sanki malik videos",
+    "Olida and imdat Naukrani video",
+    "Til tok naukrani Bideo",
+    "Tik tok Tillu videos",
+    "New funny video",
+    "New Tik tok kanjoos videos"
+   ],
+   "views": 34195057,
+   "published": "2026-12-02",
+   "charts": [
+    "IN/Entertainment#7",
+    "IN/Film#6",
+    "PK/Entertainment#5",
+    "PK/Film#5"
+   ]
+  },
+  {
+   "id": "5X8G2P5p9QE",
+   "title": "He did the Most SAVAGE Celebration😭🔥 #shorts",
+   "channel": "DunkPrød",
+   "tags": [],
+   "views": 33673398,
+   "published": "2026-12-14",
+   "charts": [
+    "US/Sports#2",
+    "GB/Sports#3",
+    "IN/Sports#16",
+    "PK/Sports#15"
+   ]
+  },
+  {
+   "id": "nqFPu9syDp0",
+   "title": "Surah Al-Fatiha✨💞 Prayer for Guidance #quranshorts #surahalfatiha #quran #shortfeed #shorts",
+   "channel": "SM1 shotse",
+   "tags": [],
+   "views": 33404868,
+   "published": "2026-12-17",
+   "charts": [
+    "IN/Entertainment#14"
+   ]
+  },
+  {
+   "id": "FC1m0rEJgXc",
+   "title": "#Video | गवानावा ना जाईब रे | #Shilpi Raj का आ गया लगन का सबसे ब्लास्ट | Gawanawa Na Jaib Re | #Song",
+   "channel": "Shilpi Raj Hits",
+   "tags": [
+    "Gawanawa Na Jaib Re",
+    "Gawanawa Na Jaib Re Song",
+    "Shilpi Raj New Song",
+    "Gawanawa Na Jaib Re Shilpi Raj",
+    "Bhojpuri गवनवा ना जाइब रे Lagna Geet",
+    "New Bhojpuri गवनवा ना जाइब रे Song 2027",
+    "Shilpi Raj Latest Bhojpuri Song",
+    "Bhojpuri Viral गवनवा ना जाइब रे Song",
+    "Shilpi Raj Trending Bhojpuri Song",
+    "शिल्पी राज का गाना",
+    "लगन स्पेशल गाना",
+    "भोजपुरी लगन गीत",
+    "शादी विवाह गीत",
+    "नया भोजपुरी गाना 2027",
+    "Shilpi Raj का आ गया लगन का सबसे ब्लास्ट"
+   ],
+   "views": 33189617,
+   "published": "2026-12-02",
+   "charts": [
+    "IN/Music#3"
+   ]
+  },
+  {
+   "id": "eHO_D_j0yeY",
+   "title": "Shantanu Ko Kya Ho Gaya 😳 #shorts",
+   "channel": "Shantanu shorts",
+   "tags": [],
+   "views": 32005287,
+   "published": "2026-12-06",
+   "charts": [
+    "IN/Film#14"
+   ]
+  },
+  {
+   "id": "5-5gUAWH0mw",
+   "title": "Saari Duniya Jalaa Denge(Extended Full Song) Ranbir K,Anil K,Bobby D|Sandeep|B Praak,Jaani|Bhushan K",
+   "channel": "Randheer Kumar",
+   "tags": [],
+   "views": 31739083,
+   "published": "2026-11-29",
+   "charts": [
+    "IN/Entertainment#11",
+    "PK/Entertainment#14"
+   ]
+  },
+  {
+   "id": "LXwyHHvJULc",
+   "title": "The Ballon d'Or Is on the Line: Ronaldo vs Messi",
+   "channel": "Football Arena",
+   "tags": [],
+   "views": 30144099,
+   "published": "2026-12-14",
+   "charts": [
+    "IN/Sports#13",
+    "PK/Sports#11"
+   ]
+  },
+  {
+   "id": "1an7hcOMqlM",
+   "title": "He Has A Challenge For His Mole 😂 #animalshorts",
+   "channel": "LunelleShorts",
+   "tags": [],
+   "views": 29615456,
+   "published": "2026-12-15",
+   "charts": [
+    "US/Entertainment#13",
+    "GB/Entertainment#12"
+   ]
+  },
+  {
+   "id": "2XdFeq1DtGc",
+   "title": "I Found Mini Remote Control JCB in Crax Curls 😱 #shorts",
+   "channel": "Desi Trial Sahil",
+   "tags": [],
+   "views": 29433038,
+   "published": "2026-12-14",
+   "charts": [
+    "IN/Entertainment#16",
+    "IN/Film#9"
+   ]
+  },
+  {
+   "id": "tYyOH-PaYJs",
+   "title": "#Excavator #Tractor #ConstructionVehicles #KidsCartoon #Shorts",
+   "channel": "Machino Kids",
+   "tags": [
+    "excavator for kids",
+    "excavator",
+    "tractor",
+    "construction vehicles for kids",
+    "excavator loading",
+    "kids animation",
+    "kids cartoon",
+    "machino kids",
+    "shorts"
+   ],
+   "views": 28762121,
+   "published": "2026-12-06",
+   "charts": [
+    "IN/Entertainment#21",
+    "IN/Film#12"
+   ]
+  },
+  {
+   "id": "Xa1iK0HzK6E",
+   "title": "Favourite thing of 90s kids 🧒 #nostalgia #shortsfeed #youtubeshorts #shorts #childhood #village",
+   "channel": "Burbak Comedy",
+   "tags": [
+    "Shorts",
+    "Shortsfeed",
+    "YouTube shorts",
+    "Childhood memories",
+    "Trending",
+    "Viral",
+    "Village",
+    "90s kids",
+    "Nostalgia",
+    "Village life",
+    "Friends",
+    "Dosti",
+    "Balloons",
+    "Gaon"
+   ],
+   "views": 28078311,
+   "published": "2026-12-16",
+   "charts": [
+    "IN/Entertainment#4"
+   ]
+  },
+  {
+   "id": "EwIIZ_L8WZ4",
+   "title": "Grandma shouldn’t find this video 😭🙏",
+   "channel": "ᴄᴀᴘ...ʜᴏᴏᴅ",
+   "tags": [],
+   "views": 27725702,
+   "published": "2026-12-14",
+   "charts": [
+    "US/Entertainment#6",
+    "GB/Entertainment#6"
+   ]
+  },
+  {
+   "id": "JkvX6SSC_ro",
+   "title": "Or Bta - Sintaa (Official Music Video) | New Haryanvi Song 2026",
+   "channel": "Hit Music Global",
+   "tags": [
+    "aur bta song",
+    "haryana new song",
+    "haryanvi gane",
+    "haryanvi song",
+    "haryanvi song 2026",
+    "mota pissa or bta song",
+    "new haryanvi new song 2026",
+    "new haryanvi song",
+    "new haryanvi song 2026",
+    "new song",
+    "or bata sinta bhai",
+    "or bata song",
+    "or bta",
+    "or bta sinta bhai song",
+    "or bta sinta song"
+   ],
+   "views": 26622150,
+   "published": "2026-12-06",
+   "charts": [
+    "IN/Music#12"
+   ]
+  },
+  {
+   "id": "zdz8swOQUqw",
+   "title": "Shubh - Never Left (Official Music Video)",
+   "channel": "SHUBH",
+   "tags": [
+    "Never Left",
+    "Never Left Shubh",
+    "Shubh Never Left",
+    "Never Left lyrics",
+    "Shubh new song 2026",
+    "Kehnde c school ch bapu nu leke aa",
+    "Hun kehnde bapu nu putt nu leke aao",
+    "bapu nu leke aa shubh",
+    "Ethe hi aa beeba mai ta gya hi ni",
+    "loki kehnde comeback ho gya",
+    "Jaan jandi jawe eh juban na mudi",
+    "Supra leandi a japan to kude",
+    "Pakka lagga gale ch a autotune ni",
+    "Btown to Surrey shubh",
+    "Tere naalo sohni nache nukkri kude"
+   ],
+   "views": 26333621,
+   "published": "2026-11-13",
+   "charts": [
+    "PK/Music#17"
+   ]
+  },
+  {
+   "id": "RvYNuNtzueM",
+   "title": "They both look so confused HELP 😭 #katseye",
+   "channel": "Everything Eyekons",
+   "tags": [
+    "kpop",
+    "katseye",
+    "katseyeedit",
+    "katseye shorts",
+    "katseye funny",
+    "kpop katseye",
+    "katseye manon",
+    "katseye lara",
+    "katseye sophia",
+    "katseye yoonchae",
+    "katseye daniela",
+    "katseye megan"
+   ],
+   "views": 26313041,
+   "published": "2026-12-12",
+   "charts": [
+    "GB/Entertainment#25"
+   ]
+  },
+  {
+   "id": "eLnFn40SAu0",
+   "title": "Vaibhav Sooryavanshi’s PUMA Deal at 15 🔥",
+   "channel": "Milind Wankhade",
+   "tags": [],
+   "views": 26139932,
+   "published": "2026-12-15",
+   "charts": [
+    "IN/Sports#1",
+    "PK/Sports#3"
+   ]
+  },
+  {
+   "id": "nQqXMxtyaxc",
+   "title": "Different people in winter☃️🥶🤣 #shorts #relatable #funny #trending #winter",
+   "channel": "Adarsh Solanki",
+   "tags": [],
+   "views": 25996556,
+   "published": "2026-12-13",
+   "charts": [
+    "PK/Entertainment#23",
+    "PK/Film#17"
+   ]
+  },
+  {
+   "id": "9YvACHw2gVA",
+   "title": "Dad caught him vaping and the homie had an excuse READY 💀🥀",
+   "channel": "Raven Ranks",
+   "tags": [],
+   "views": 25267248,
+   "published": "2026-12-09",
+   "charts": [
+    "US/Film#14"
+   ]
+  },
+  {
+   "id": "srSGDJOz4BM",
+   "title": "Alaakaa Loova (Tamil) Video Song | OM | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai",
+   "channel": "Divo Music",
+   "tags": [
+    "Alaakaa Loova",
+    "Alaakaa Loova song",
+    "OM",
+    "Dhanush",
+    "Mammootty",
+    "Sai Pallavi",
+    "Sreeleela",
+    "Sai Abhyankkar",
+    "Rokesh",
+    "Rajkumar Periasamy",
+    "Tamil songs 2026",
+    "Tamil lyrical video",
+    "OM first single",
+    "OM songs",
+    "Dhanush new song"
+   ],
+   "views": 24404210,
+   "published": "2026-12-01",
+   "charts": [
+    "IN/Music#14"
+   ]
+  },
+  {
+   "id": "ondsiww7NHA",
+   "title": "Kai Is Fueling the Beef Between Agent, Ray & RaKai 😭💀 #kaicenat #shorts",
+   "channel": "OnShortz",
+   "tags": [],
+   "views": 24280376,
+   "published": "2026-12-13",
+   "charts": [
+    "US/Entertainment#12",
+    "GB/Entertainment#22"
+   ]
+  },
+  {
+   "id": "E6xZToLVjq0",
+   "title": "#luckygameplay",
+   "channel": "Pinkiandarvind ASMR Games",
+   "tags": [
+    "shorts",
+    "short video",
+    "youtube",
+    "youtube shorts",
+    "youtubeshorts",
+    "viral",
+    "viralvideo",
+    "viralshorts",
+    "trending",
+    "trending shorts",
+    "shortfeed",
+    "challenge",
+    "challenging video",
+    "ytshorts",
+    "viral video"
+   ],
+   "views": 23257373,
+   "published": "2026-12-13",
+   "charts": [
+    "PK/Entertainment#22"
+   ]
+  },
+  {
+   "id": "RA6R22nedK0",
+   "title": "Brownie (Official Music Video) Cheema Y | Gur Sidhu | Punjabi Song 2026",
+   "channel": "Brown Town Music",
+   "tags": [
+    "brownie",
+    "brownie cheema y",
+    "cheema y",
+    "cheema y new song",
+    "gur sidhu",
+    "gur sidhu new song",
+    "punjabi song",
+    "new punjabi song",
+    "new punjabi song 2026",
+    "latest punjabi song 2026",
+    "trending punjabi songs"
+   ],
+   "views": 23167350,
+   "published": "2026-11-27",
+   "charts": [
+    "PK/Music#19"
+   ]
+  },
+  {
+   "id": "HQoB61gvVOw",
+   "title": "Jamie Miller - Babydoll (Official Music Video)",
+   "channel": "JamieMillerVEVO",
+   "tags": [
+    "Jamie Miller",
+    "Republic Records",
+    "Pop",
+    "babydoll",
+    "babydoll music video",
+    "let me make myself clear",
+    "if someones gonna hurt me",
+    "if someones gonna tear my heart in two",
+    "that someones gotta be you",
+    "babydoll dance",
+    "antonio cipriano"
+   ],
+   "views": 22970587,
+   "published": "2026-11-25",
+   "charts": [
+    "GB/Music#7"
+   ]
+  },
+  {
+   "id": "4kXJNuKAzh8",
+   "title": "Gauahar played Hide & seek with Family😂#foodvlog #familyvlog #shortvlog #minivlog #vloglife",
+   "channel": "Gauahar Kalra",
+   "tags": [],
+   "views": 22885164,
+   "published": "2026-12-13",
+   "charts": [
+    "PK/Entertainment#16",
+    "PK/Film#12"
+   ]
+  },
+  {
+   "id": "xJpYNmc-lko",
+   "title": "FOMO – Lyrical | Kaaka | Mega Star Chiranjeevi | Thaman S | Dhanush & Shruthi Ranjani | Bobby Kolli",
+   "channel": "Zee Music South",
+   "tags": [
+    "Fomo",
+    "Fomo video",
+    "Kaaka",
+    "Thaman S",
+    "Chiranjeevi",
+    "Dhanush",
+    "telugu new song",
+    "thaman s new song",
+    "dhanush new song",
+    "chiranjeevi new movie",
+    "chiranjeevi movie songs",
+    "kaaka video songs",
+    "kaaka movie songs",
+    "dhanush songs",
+    "thaman s new songs"
+   ],
+   "views": 22705371,
+   "published": "2026-12-10",
+   "charts": [
+    "IN/Music#20"
+   ]
+  },
+  {
+   "id": "rUspnBxCZ48",
+   "title": "this is how megan got concussed #katseye #gnarly #katseyefan #eyekon #besties #trio",
+   "channel": "pierre-anton",
+   "tags": [],
+   "views": 21661896,
+   "published": "2026-12-16",
+   "charts": [
+    "US/Entertainment#15",
+    "GB/Entertainment#9"
+   ]
+  },
+  {
+   "id": "H8xigjDsL7Y",
+   "title": "bro is pinterest 😭",
+   "channel": "SuperCaliver",
+   "tags": [],
+   "views": 21395628,
+   "published": "2026-12-12",
+   "charts": [
+    "GB/Entertainment#24"
+   ]
+  },
+  {
+   "id": "W2bz0jdnCzk",
+   "title": "In this school, everyone is locked in.",
+   "channel": "Cavs Media",
+   "tags": [],
+   "views": 21082676,
+   "published": "2026-12-16",
+   "charts": [
+    "US/Entertainment#2",
+    "GB/Entertainment#4"
+   ]
+  },
+  {
+   "id": "iciR0wYgyfs",
+   "title": "IShowSpeed Is Actually Training for the 2028 Olympics…😳🏃",
+   "channel": "ATLASMotivation",
+   "tags": [],
+   "views": 21028007,
+   "published": "2026-12-12",
+   "charts": [
+    "US/Sports#1",
+    "GB/Sports#4"
+   ]
+  },
+  {
+   "id": "nHSNtADUzhI",
+   "title": "Sabka Lunch Khane wali Maam ko sikhaya Sabak 🤣 #neetubisht #lakhneet #funny #comedy #school #memes",
+   "channel": "Neetu Bisht",
+   "tags": [],
+   "views": 20915715,
+   "published": "2026-12-17",
+   "charts": [
+    "PK/Entertainment#3",
+    "PK/Film#3"
+   ]
+  },
+  {
+   "id": "hwGLREzZhHM",
+   "title": "I found Hanuman ji mace in biscuit 😱 #shorts",
+   "channel": "Just a shivam",
+   "tags": [
+    "Shorts",
+    "I found Hanuman ji mace in biscuit 😱",
+    "Just a Shivam",
+    "YouTube video",
+    "Yt shorts"
+   ],
+   "views": 20867163,
+   "published": "2026-12-15",
+   "charts": [
+    "IN/Entertainment#8"
+   ]
+  },
+  {
+   "id": "ZxHZ92S-2og",
+   "title": "पैसा Double 😂 Part 3 #anandraja #comedy #funny",
+   "channel": "Anand raja official",
+   "tags": [],
+   "views": 20693923,
+   "published": "2026-12-15",
+   "charts": [
+    "IN/Entertainment#19",
+    "IN/Film#11"
+   ]
+  },
+  {
+   "id": "jVhbfUz_uCs",
+   "title": "THE GREAT PEANUT MESS 😂🥜 | FUNNIEST VILLAGE MOMENT EVER #shorts",
+   "channel": "awucomedian",
+   "tags": [],
+   "views": 20505539,
+   "published": "2026-12-14",
+   "charts": [
+    "IN/Entertainment#22"
+   ]
+  },
+  {
+   "id": "FRPzos4159I",
+   "title": "Generational lock in🙏",
+   "channel": "GKShortzzz",
+   "tags": [],
+   "views": 19809608,
+   "published": "2026-12-17",
+   "charts": [
+    "US/Entertainment#1",
+    "US/Film#1",
+    "GB/Entertainment#1",
+    "GB/Film#1"
+   ]
+  },
+  {
+   "id": "hdpP_cEts5c",
+   "title": "LNMLDM - Hades66 (Official Video)",
+   "channel": "Hades 66",
+   "tags": [
+    "Hades66",
+    "LaMRecords",
+    "PR",
+    "LaM",
+    "El66",
+    "Manhattan2",
+    "Manhattan",
+    "Manhattan II",
+    "New York",
+    "NYC",
+    "El SEI66EIS",
+    "MMNF",
+    "Hades",
+    "66",
+    "Puerto Rico"
+   ],
+   "views": 18953293,
+   "published": "2026-12-03",
+   "charts": [
+    "US/Music#7"
+   ]
+  },
+  {
+   "id": "Uk2AC55oS2o",
+   "title": "Broken teeth🦷 #shorts",
+   "channel": "Kaccha nimbu ",
+   "tags": [],
+   "views": 18945040,
+   "published": "2026-12-17",
+   "charts": [
+    "IN/Entertainment#17",
+    "IN/Film#10",
+    "PK/Entertainment#17",
+    "PK/Film#13"
+   ]
+  },
+  {
+   "id": "5NiFkMmL1wc",
+   "title": "Mitti De Baway Ep 23 (Sub) 9 Dec 26, Digitally VGO TEL, Happilac Paints & Vince Shampoo | Green TV",
+   "channel": "Green TV Entertainment",
+   "tags": [
+    "Mitti De Baway",
+    "Mitti De Baway Drama",
+    "mitti de baway drama 23",
+    "mitti de baway pakistani drama",
+    "wahaj ali drama",
+    "mahira khan drama 23",
+    "mahira khan mitti de baway",
+    "wahaj ali new drama",
+    "wahaj ali & mahira khan drama",
+    "mahira khan new drama",
+    "pakistani drama mitti de baway",
+    "mitti de baway ep 23",
+    "mitti de baway episode 23",
+    "mitti de baway episosde 23",
+    "mitti de baway 23"
+   ],
+   "views": 17924927,
+   "published": "2026-12-09",
+   "charts": [
+    "PK/Entertainment#15",
+    "PK/Film#11"
+   ]
+  },
+  {
+   "id": "nlYKuBPfYFU",
+   "title": "thand Me nahaa liyaa 😁😁 || #funny #comedy",
+   "channel": "Hamare duniya",
+   "tags": [],
+   "views": 17496119,
+   "published": "2026-12-15",
+   "charts": [
+    "IN/Film#16",
+    "PK/Film#22"
+   ]
+  },
+  {
+   "id": "ck-LzViKTIQ",
+   "title": "This genuinely never happened 🥀",
+   "channel": "Smirk",
+   "tags": [],
+   "views": 17323922,
+   "published": "2026-12-14",
+   "charts": [
+    "US/Entertainment#22",
+    "GB/Entertainment#16"
+   ]
+  }
+ ]
 }
