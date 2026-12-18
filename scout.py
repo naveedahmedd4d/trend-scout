@@ -231,10 +231,11 @@ def blog_article(site: str, name: str) -> str:
         hits = get(f"https://{site}/wp-json/wp/v2/search?per_page=5&search={urllib.parse.quote(name)}") or []
     except Exception:
         return "?"
-    last = name.split()[-1].lower().strip(".")
+    words = [w for w in re.findall(r"[a-z]+", name.split(" (")[0].lower()) if w not in ("jr", "sr")]
     for h in hits:
         slug = h.get("url", "").rstrip("/").split("/")[-1]
-        if last in slug:
+        parts = set(slug.split("-"))
+        if words and all(w in parts for w in words):  # every name word is a whole slug word
             return slug
     return ""
 
