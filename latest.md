@@ -1,158 +1,177 @@
-# Trend report · 2026-12-19
+# Trend report · 2026-12-20
 
-Sources: Google Trends US/GB/IN/PK (ok) · Wikipedia top pages for 2026-12-18 · YouTube charts (ok).
+Sources: Google Trends US/GB/IN/PK (ok) · Wikipedia top pages for 2026-12-19 · YouTube charts (ok).
 Search HOT = Google Trends AND Wikipedia ≥3× normal. WARM = one of the two.
 
 ## Today's picks
-Note: YouTube ok, Google Trends ok. Big driver today: *Avengers: Doomsday* opened this week (Dec 18), so many Marvel names are up.
+YouTube and Google Trends both ran OK (no YOUTUBE_SKIPPED / GOOGLE_TRENDS_BLOCKED). Web search returned few dated news items, so some "why trending" lines are marked unconfirmed.
 
 ### A. Common: video + article
-- **Chris Hemsworth** · US 23:00 UTC · Trending with the Doomsday release; the question is whether he returns as Thor in *Secret Wars* (Mark Ruffalo seemingly hinted; Hemsworth said "we have not shot that one"; Marvel has not confirmed). Also in D (NOT STATED).
+- **Virat Kohli** · Asia 14:00 UTC · Played his last ODI on 19 Dec 2026 v Sri Lanka (Wikipedia infobox); YouTube IN/Sports#6, 8.9x Wikipedia views. Article exists (virat-kohli-religion).
+- **Shubman Gill** · Asia 14:00 UTC · Scored an unbeaten 172 v Sri Lanka at Ahmedabad on 19 Dec 2026 (Wikipedia ODI centuries table); 22.8x Wikipedia views; YouTube IN/Sports#18. Needs article.
+- **Mitchell Marsh** · Asia 14:00 UTC · YouTube IN/Sports#12 (5.6M views) and Google Trends PK; reason unconfirmed. Weak pick: no religion angle was checked.
 
 ### B. YouTube only: video
-- **Shah Rukh Khan** · Asia 14:00 UTC · *KING* Hindi trailer, 108M views, IN/Film#17; film out 24 Dec 2026. Also in D (STATED).
-- **Robert Downey Jr.** · US 23:00 UTC · 34M views US/Entertainment#4; Doomsday release (Wikipedia 2.5x). Also in D; article exists.
-- **Chris Evans** · US 23:00 UTC · Same Marvel video as Hemsworth (16.5M); Doomsday week.
-- **Karan Aujla** · Asia 14:00 UTC · 14.6M views GB/Music#10; reason unconfirmed (new music video, not verified).
-- **Bigg Boss 20 (Salman Khan show)** · Asia 14:00 UTC · Grand finale Sun 20 Dec (JioHotstar 9pm IST); top 6 reported: Qazi Touqeer, Scout OP, Aamrapali Dubey, Gullu, Arishfa Khan, Yung DSA.
+- **Robert Downey Jr.** · US 23:00 UTC · Reviews of Avengers: Doomsday (as Doom) are out; praised, though the film is divided overall (RT first score 49%). YouTube US/Entertainment#9, 35.6M views.
+- **Karan Aujla** · Asia 14:00 UTC · GB/Music#4, 15.7M views; reason unconfirmed.
+- **Lewis Pullman** · US 23:00 UTC · US/Entertainment#7, 11.3M views; reason unconfirmed (Wikipedia 2.4x).
+- **Macaulay Culkin** · US 23:00 UTC · US/Film#24; reason unconfirmed.
+- **Fuerza Regida** · US/Music#4, 3.9M views; reason unconfirmed.
+(Skipped from the unmatched list: Haryanvi single "60 Lakh" by Masoom Sharma and the "Saari Duniya Jalaa Denge" song upload, because the names are not clear enough to check.)
 
 ### C. Hot Topics Magazine: articles
-1. **Avengers: Doomsday opening: who returns (Hemsworth, Tobey Maguire, RDJ as Doom, Evans)** · Doomsday opened this week; Maguire's Spider-Man appearance in the opening scene is being debated, Marvel has not confirmed which Spider-Man.
-2. **I Love Lucy turns 75: Desi Arnaz, Lucille Ball, Lucie Arnaz** · CBS anniversary specials Dec 17; Lucie Arnaz interviews (Parade, Variety project about their lives).
-3. **Josie Gibson announces second pregnancy on This Morning** · announced live 18 Dec, girl due 1 April; father unconfirmed (PinkNews says ex Terry Bond, Yahoo UK says she did not name him).
-4. **Golmaal 5: trailer day** · Rohit Shetty wrapped the shoot; trailer set for 18 Dec, release 8 Jan 2027, with Ajay Devgn, Arshad Warsi, Akshay Kumar.
-5. **Bigg Boss 20 finale preview** · finale Sun 20 Dec, prize 50 lakh, top 6 listed above.
-6. **KING (Shah Rukh Khan) trailer** · 108M views; released 24 Dec. Reason for the spike is the trailer (YouTube title).
-7. **Harry Potter HBO series** · GB/Entertainment#25 video; reason unconfirmed.
-8. **Hayley Atwell** · Google Trends US 200+, headline about a sci-fi classic getting a "mind-blowing" new movie adaptation; also Doomsday week (reason partly unconfirmed).
-9. **Noah Jupe / Ebon Moss-Bachrach / Nakoa-Wolf Momoa** · Wikipedia spikes; reason unconfirmed (likely a release this week).
-10. **Grand Theft Auto VI** · 3.4M-view video US; reason unconfirmed.
-Only the top 5 were web-searched. ⚠ AdSense-sensitive: Jonathan Majors (arrest/shooting) was left out of the list.
+1. **Avengers: Doomsday reviews split critics** (RDJ's Doom, Tobey Maguire, James Marsden, Danny Ramirez cameos). Reviews are divided: RT about 49%, Metacritic 42 at first. Sources: Rotten Tomatoes editorial, Dexerto, ReadySteadyCut, Dec 2026.
+2. **Ray Gunn: Brad Bird's first animated film since Incredibles 2 hits Netflix.** It streams from 18 Dec, voiced by Sam Rockwell, Scarlett Johansson and Tom Waits (Netflix Tudum).
+3. **Delta Goodrem reaches the Strictly Come Dancing final** (UK grand final 19 Dec 2026, per Wikipedia; she had a fractured rib and a partner absence). Her album *Pure* is moved to 5 Feb 2027.
+4. **Kelly Cates and Match of the Day.** She is one of the BBC presenters succeeding Gary Lineker. The cause of the 32x spike is unconfirmed (reason unconfirmed).
+5. **Anya Taylor-Joy says Zendaya has an "insane amount" of "really scary facts".** Headline from the Google Trends US news feed.
+6. **Golmaal 5.** Upcoming Rohit Shetty film, 11.4x Wikipedia views; reason unconfirmed.
+7. **Lindsay Lohan's throwback photo, "if only she knew".** Google Trends US headline.
+8. **Freida Pinto.** Netflix's *Unaccustomed Earth* (2026) is on her Wikipedia page; the 6.3x spike is unconfirmed.
+9. **Nick Cannon.** Web search found no current story (reason unconfirmed).
+10. **Mariah Carey.** 3.1x Wikipedia views in the Christmas season; reason unconfirmed.
+⚠ AdSense-sensitive, not in the 10: Jonathan Majors (arrest/shooting), Geneviève Bujold (death). Only cover these if they are big entertainment news.
 
 ### D. Celebrity Religions: Shorts and articles (verified)
-- **Shah Rukh Khan** · Asia 14:00 UTC · **STATED** · "Meri biwi Hindu hai, mai Musalman hoon" ("My wife is Hindu, I am a Muslim and our kids are Hindustan"), Dance Plus 5 set, reported by The News International (Pakistan), Jan 2020; also "I believe in the tenets of Islam and I believe that it's a good religion and a good discipline" (earlier interview). He says he does not pray five times a day. URL: https://www.thenews.com.pk/print/604868-shah-rukh-khan-says-i-am-a-muslim-my-wife-is-a-hindu-and-my-kids-are-hindustan · Wikipedia only says "born into a Muslim family". Article: needs article (no slug in report). Not in COMMON, but KING trailer is trending.
-- **Robert Downey Jr.** · US 23:00 UTC · **CITED** · Wikipedia: "In 2014, Downey described his religious beliefs as 'Jewish Buddhist'" (Wikipedia citation [239]; I could not open the reference, and a secondary search attributes a "Jew-Bu" remark to a 2004 New York Times interview; check the primary text before quoting a year). Also says earlier explored Christianity and Hare Krishna. Source: https://en.wikipedia.org/wiki/Robert_Downey_Jr. · Article: READY (what-religion-is-robert-downey-jr). Not in COMMON.
-- **Chris Evans** · US 23:00 UTC · **CITED + UPBRINGING** · Wikipedia: "He and his siblings were raised Catholic" (cites a 2009 IndieLondon interview, "I grew up in the Catholic Church"); "Evans has identified with Buddhism" (Wikipedia refs 134-135; he does not call himself a Buddhist, mentions Taoism and Eastern philosophy). Use "raised Catholic" and "has identified with Buddhism". Source: https://en.wikipedia.org/wiki/Chris_Evans_(actor) · Article: needs article.
-- **Chris Hemsworth** · US 23:00 UTC · **NOT STATED** · Wikipedia has no religion sentence. Web searched: "Chris Hemsworth religion interview", "Chris Hemsworth faith God". Results were content-farm pages with contradictory claims (Christian / Norse pagan / Buddhism), so no source. Worth a Short with the angle "has never publicly stated a religion" given he is in COMMON today. Article: needs article.
-- **Ebon Moss-Bachrach** · US 23:00 UTC · **UPBRINGING (weak)** · Wikipedia: "His father was born in Germany to Jewish-American parents" (cites MassLive, 2013). Only a family-background framing is allowed; the video must not say he is Jewish or practices. Web searched: "Ebon Moss-Bachrach religion interview Jewish", "Ebon Moss-Bachrach faith God". Found nothing from the person himself. Not worth a Short. Article: needs article.
-- **Karan Aujla** · Asia 14:00 UTC · **NOT STATED** · Wikipedia has no religion sentence. Web searched: "Karan Aujla religion interview", "Karan Aujla faith God Waheguru". The THR India, CBC and Canadian Encyclopedia interviews cover his family losses and threats, not faith. Do not assume Sikh from his name or Punjab. Worth a Short only if the angle is "has not spoken about religion"; low value. Article: needs article.
-- Not picked: Desi Arnaz (Wikipedia categories say Catholic, but no sentence was read; and I Love Lucy trend is a Hot Topics story). Tommy Tuberville, Sara Duterte and other politicians from the 3b list were not checked (not entertainment).
+- **Robert Downey Jr.** · US 23:00 UTC · also in B and C#1 (Short + article same day).
+  - Label: **CITED**.
+  - Sentence: "In 2014, Downey described his religious beliefs as 'Jewish Buddhist'." It also says he explored Christianity and the Hare Krishna movement earlier.
+  - Source: Wikipedia, https://en.wikipedia.org/wiki/Robert_Downey_Jr. (citation [239]). I could not see the outlet name for [239], so open the reference and confirm it before filming.
+  - Article: what-religion-is-robert-downey-jr (exists).
+- **Virat Kohli** · Asia 14:00 UTC · also in A.
+  - Label: **UPBRINGING**. Allowed framing: "born into a Punjabi Hindu family". The video must not claim his current faith.
+  - Source: Wikipedia, https://en.wikipedia.org/wiki/Virat_Kohli (early life). Many outlets report his visits to Premanand Maharaj's ashram (Gulf News, Tribune, Deccan Herald). These are visits, not his own words, and the outlets do not treat them as a statement of faith.
+  - web searched: "Virat Kohli religion interview"; "Virat Kohli faith God spiritual Premanand Maharaj". I found no clear own-words statement of faith. An essentiallysports "i am not religious" link did not open and is not usable.
+  - Article: virat-kohli-religion (exists).
+- **Shubman Gill** · Asia 14:00 UTC · also in A.
+  - Label: **UPBRINGING**. Allowed framing: "born into a Punjabi Sikh family" (Wikipedia early life, citing NDTV). The video must not say he practises a faith. His visits to Jain temples caused speculation, and his mother reportedly said "we believe in all religions" (Deccan Chronicle).
+  - web searched: "Shubman Gill religion interview"; "Shubman Gill faith God gurdwara waheguru". No own words found; the Hollywood Reporter India and Tribune interviews did not cover religion.
+  - Article: needs article.
+- **Freida Pinto** · Asia 14:00 UTC · 6.3x Wikipedia views; reason unconfirmed.
+  - Label: **UPBRINGING**. Allowed framing: "born to Konkani Mangalorean Catholic parents" (Wikipedia, citing The Tribune 2009). Her own words say only: "I come from Mangalore... where you have a big Catholic population" (Interview 2011).
+  - web searched: "Freida Pinto religion interview faith"; "Freida Pinto faith God Catholic I am interview". No statement of her own faith found.
+  - Article: needs article.
+- **Nick Cannon** · US 23:00 UTC · reason unconfirmed.
+  - Label: **UPBRINGING**. Wikipedia has no religion sentence. Only Christian Post / Faithwire (niche religious outlets, so not accepted as level 2) say he was raised in a Christian home and credited God after his son's death (2021). Do not state a current religion.
+  - web searched: "Nick Cannon religion interview"; "Nick Cannon faith God Christian". Distractify (not accepted) did not name a religion.
+  - Article: what-religion-is-nick-cannon (exists).
+- **Delta Goodrem** · Asia or US slot; trending on the Strictly final (see C#3).
+  - Label: **NOT STATED**. Wikipedia has no religion sentence.
+  - The only own-words items found were on Hope Channel and Signs of the Times (2009), e.g. "I believe God sent me this challenge for a reason". These are religious outlets, not major ones, so I did not accept them. Worth a Short only as "has never publicly stated a religion", and the angle is weak.
+  - web searched: "Delta Goodrem religion interview"; "Delta Goodrem faith God spiritual".
+  - Article: needs article.
 
 ### Rejected
-- Michael Durrell, Pat Vegas, Geneviève Bujold: trending because of deaths (the report also flags a murder reference for Bujold).
-- Jonathan Majors: arrest/shooting history, AdSense-sensitive.
-- Nakoa-Wolf Momoa, Noah Jupe: minors/young adults with no confirmed story (Momoa born 2008 is a minor).
-- Anonymous viral Shorts, kids' videos and Quran recitation clips: no real person or show.
-- T-Series (company): "murdered" flag came from the Wikipedia text about a founder; not a person pick.
-- Rappers (Kodak Black, YoungBoy, Fuerza Regida, etc.): no confirmed reason and often crime-linked; skipped.
-- Dennis Prager, Nancy Mace, Tommy Tuberville, John Kennedy, Christian McCaffrey, Priscilla Chan: politics/sport/not entertainment, or not worth a religion Short today.
+- Geneviève Bujold: death.
+- Jonathan Majors: arrest/shooting.
+- T-Series: flagged "murdered" in Wikipedia text; label, not a person.
+- Noah Jupe, Nakoa-Wolf Momoa (born 2008): minors.
+- Lewis Pullman (religion): Wikipedia categories only; Wikipedia and web search for him were not checked, so no religion label today.
+- Kumar Sangakkara, Kalani Sitake, John McEntee, A'ja Wilson: no trend reason confirmed; Sangakkara's Wikipedia text showed no religion sentence (not fully read).
+- Anonymous viral clips (kids, animal, comedy shorts): not real people or shows.
+- Wave music, Grand Theft Auto VI, Universal Music India: topics, not people.
 
 
 ## 1. Common: trending on YouTube AND in search → video + article
 
 | Search | Topic | What | Wikipedia (×normal) | Google Trends | YouTube | Why trending |
 |---|---|---|---|---|---|---|
-| WARM | Chris Hemsworth | Australian actor (born 1983) | 34,359 (2.7×) | US 2000+ | 16,521,287 views · US/Entertainment#16 | Is Chris Hemsworth Returning as Thor in ‘Avengers: Secret Wars’? |
+| WARM | Virat Kohli | Indian cricketer (born 1988) | 80,654 (8.9×) | – | 7,988,456 views · IN/Sports#6 | – |
+| WARM | Mitchell Marsh | Australian cricketer (born 1991) | 1,368 (0.7×) | PK 100+ | 5,624,058 views · IN/Sports#12 | – |
+| WARM | Shubman Gill | Indian cricketer (born 1999) | 38,222 (22.8×) | – | 3,144,206 views · IN/Sports#18 | – |
 
 ## 2. YouTube only → video
 
 | Search | Topic | What | Wikipedia (×normal) | Google Trends | YouTube | Why trending |
 |---|---|---|---|---|---|---|
-| – | Fuerza Regida | American regional Mexican band | 314 (0.9×) | – | 17,397,649 views · US/Music#10 | – |
-| – | Bigg Boss (Hindi TV series) season 20 | Season of television series | 44,797 (1.0×) | – | 19,488,035 views · IN/Entertainment#21 | – |
-| – | Wave music | Electronic bass music genre | 39 (0.8×) | – | 42,745,076 views · IN/Music#1 | – |
-| – | Marnz Malone | British rapper | 27 (0.5×) | – | 545,227 views · GB/Music#1 | – |
-| – | Robert Downey Jr. | American actor (born 1965) | 56,091 (2.5×) | – | 34,426,296 views · US/Entertainment#4 | – |
-| – | Chris Evans (actor) | American actor (born 1981) | 32,846 (1.7×) | – | 16,521,287 views · US/Entertainment#16 | – |
-| – | Thunderbolts* | 2025 Marvel Studios film | 28,678 (1.6×) | – | 13,719,460 views · US/Film#18 | – |
-| – | YTB Fatt | American rapper (born 2001) | 119 (1.4×) | – | 218,908 views · US/Music#9 | – |
-| – | Anuel AA | Puerto Rican rapper and singer (born 1992) | 653 (1.3×) | – | 3,695,403 views · US/Music#25 | – |
-| – | Harry Potter (TV series) | Upcoming HBO fantasy television series | 23,196 (1.3×) | – | 3,952,217 views · GB/Entertainment#25 | – |
-| – | Kodak Black | American rapper (born 1997) | 1,649 (1.2×) | – | 1,376,820 views · US/Music#2 | – |
-| – | Karan Aujla | Indian singer and rapper (born 1997) | 849 (1.0×) | – | 14,639,114 views · GB/Music#10 | – |
-| – | Romeo Santos | American singer (born 1981) | 418 (1.0×) | – | 1,360,605 views · US/Music#11 | – |
-| – | BigXthaPlug | American rapper (born 1998) | 710 (0.9×) | – | 1,239,986 views · US/Music#8 | – |
-| – | Tee Grizzley | American rapper (born 1994) | 202 (0.9×) | – | 775,177 views · US/Music#15 | – |
-| – | Universal Music India | Indian record label; imprint of Universal Mus | 46 (0.9×) | – | 4,643,186 views · IN/Music#6 | – |
-| – | YoungBoy Never Broke Again | American rapper (born 1999) | 2,525 (0.9×) | – | 5,417,218 views · US/Music#1 | – |
-| – | Natanael Cano | Mexican rapper (born 2001) | 61 (0.8×) | – | 3,665,898 views · US/Music#4 | – |
-| – | T-Series (company) | Indian record label and film studio | 477 (0.8×) | – | 62,230,085 views · PK/Music#8 | – ⚠ murdered |
-| – | The Weeknd | Canadian singer and songwriter (born 1990) | 3,870 (0.8×) | – | 12,257,041 views · GB/Music#15 | – |
-| – | Grand Theft Auto VI | 2026 video game | 31,623 (0.7×) | – | 3,439,475 views · US/Music#13 | – |
+| – | Fuerza Regida | American regional Mexican band | 281 (0.8×) | – | 3,941,618 views · US/Music#4 | – |
+| – | Universal Music India | Indian record label; imprint of Universal Mus | 39 (0.8×) | – | 5,033,021 views · IN/Music#7 | – |
+| – | Wave music | Electronic bass music genre | 37 (0.7×) | – | 44,933,287 views · IN/Music#1 | – |
+| – | Marnz Malone | British rapper | 18 (0.4×) | – | 563,634 views · GB/Music#2 | – |
+| – | Fredo Bang | American rapper (born 1999) | 419 (2.8×) | – | 231,923 views · US/Music#14 | – |
+| – | Lewis Pullman | American actor (born 1993) | 34,059 (2.4×) | – | 11,329,185 views · US/Entertainment#7 | – |
+| – | Robert Downey Jr. | American actor (born 1965) | 56,185 (1.9×) | – | 35,611,612 views · US/Entertainment#9 | – |
+| – | Macaulay Culkin | American actor and musician (born 1980) | 40,178 (1.3×) | – | 4,293,582 views · US/Film#24 | – |
+| – | YTB Fatt | American rapper (born 2001) | 112 (1.3×) | – | 361,112 views · US/Music#6 | – |
+| – | Kodak Black | American rapper (born 1997) | 1,465 (1.1×) | – | 1,963,634 views · US/Music#2 | – |
+| – | Romeo Santos | American singer (born 1981) | 444 (1.0×) | – | 2,186,593 views · US/Music#8 | – |
+| – | BigXthaPlug | American rapper (born 1998) | 678 (0.9×) | – | 1,441,072 views · US/Music#11 | – |
+| – | Don Xhoni | Kosovo-Albanian rapper (born 2000) | 51 (0.9×) | – | 1,764,414 views · GB/Music#15 | – |
+| – | Karan Aujla | Indian singer and rapper (born 1997) | 816 (0.9×) | – | 15,743,866 views · GB/Music#4 | – |
+| – | T-Series (company) | Indian record label and film studio | 511 (0.9×) | – | 63,092,695 views · PK/Music#8 | – ⚠ murdered |
+| – | Tee Grizzley | American rapper (born 1994) | 178 (0.8×) | – | 895,659 views · US/Music#16 | – |
+| – | YoungBoy Never Broke Again | American rapper (born 1999) | 2,228 (0.8×) | – | 6,061,117 views · US/Music#1 | – |
+| – | Grand Theft Auto VI | 2026 video game | 29,704 (0.7×) | – | 3,827,413 views · US/Music#17 | – |
 
 ### Top trending videos with no matched topic (read for names the script missed)
 
-- 108,033,388 · IN/Film#17 · KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 — Red Chillies Entertainment
-- 104,494,300 · IN/Entertainment#5 · #trendingonshorts #youtubeshorts #viralvideo #comedy #funny #shortvideo #laughter #fun #en — PR PRESENTS
-- 84,470,398 · IN/Entertainment#1 · 😄🤭🐘🥰 #funny #shorts — Laughter YMH
-- 73,209,750 · IN/Entertainment#15 · पापा ज़्यादा मिठाई खाकर बीमार हुए! नन्ही डॉक्टर ने बचाया — Twin Twin हिंदी
-- 70,997,435 · IN/Entertainment#8 · The ultimate craftwork flex😎  #haslebhayi — Hasle bhayi
-- 64,072,072 · IN/Music#2 · 60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi  — Bajewala Records Haryanvi
-- 63,463,044 · IN/Entertainment#19 · Bhai Ko hawa Mein Uda Diya 😱 #shorts — Shantanu shorts
-- 62,668,733 · IN/Sports#6 · Haaland, Neymar, Mbappé & Yamal Show a Beautiful Act of Kindness ❤️⚽ #shorts #neymar #yama — Mst shithy khatun 
-- 56,412,745 · IN/Entertainment#2 · सास शेर तो बहू सवा शेर 😜🤪 Comedy Shorts #funny #comedy #trending #viral #shorts — Keshav Shashi Vlogs
-- 55,609,502 · IN/Entertainment#3 · Duniya jala dege ❤️🙏🏻 #vishalsinghrajput #comedy #trending #funny — Vishalbhaiyaji
-- 52,400,361 · IN/Film#14 · #pov#herramientas#sketch#gracioso#actuación#historia — AL dklmnb vc AL
-- 50,958,557 · IN/Entertainment#13 · Cặp đôi hài hước😂😂#shorts — Thảo Hoàng
-- 45,933,959 · IN/Sports#11 · My son wanted to kick field-goals but his 3 year old foot wasn’t strong enough for the big — BullyJuice
-- 42,634,725 · IN/Entertainment#9 · #Excavator #Tractor #ConstructionVehicles #KidsCartoon #Shorts — Machino Kids
-- 40,930,428 · IN/Entertainment#6 · Magic Slate For Kids😂✍️#shorts #comedy #funny #olidavines — OLIDA  Vlogs and Vines
-- 38,226,508 · US/Film#4 · Unc don't PLAY about his chicken 🙏 — ViralZone 
-- 37,255,307 · IN/Music#4 · Vailiyaan de Sardaar (From "Avengers: Doomsday"/Hindi Single Version/Shashwat Sachdev) — MarvelMusicVEVO
-- 36,475,644 · US/Entertainment#21 · Ranking Uncanny Strength Moments #funny — MrRanker
-- 35,903,251 · US/Entertainment#13 · He Got A New Friend And Girlfriend 😭💔 — WayUp
-- 35,416,117 · IN/Entertainment#7 · What's under the blanket? — Rosy Plus
-- 35,315,136 · IN/Entertainment#14 · Saari Duniya Jalaa Denge(Extended Full Song) Ranbir K,Anil K,Bobby D|Sandeep|B Praak,Jaani — Randheer Kumar
-- 34,693,526 · US/Sports#3 · He did the Most SAVAGE Celebration😭🔥 #shorts — DunkPrød
-- 34,192,084 · IN/Music#3 · #Video | गवानावा ना जाईब रे | #Shilpi Raj का आ गया लगन का सबसे ब्लास्ट | Gawanawa Na Jaib  — Shilpi Raj Hits
-- 33,563,086 · IN/Entertainment#23 · Surah Al-Fatiha✨💞 Prayer for Guidance #quranshorts #surahalfatiha #quran #shortfeed #short — SM1 shotse
-- 32,530,510 · IN/Entertainment#20 · I Found Mini Remote Control JCB in Crax Curls 😱 #shorts — Desi Trial Sahil
+- 107,545,919 · IN/Entertainment#15 · #trendingonshorts #youtubeshorts #viralvideo #comedy #funny #shortvideo #laughter #fun #en — PR PRESENTS
+- 86,675,468 · IN/Film#2 · 😄🤭🐘🥰 #funny #shorts — Laughter YMH
+- 72,694,113 · PK/Entertainment#21 · The ultimate craftwork flex😎  #haslebhayi — Hasle bhayi
+- 65,063,373 · PK/Entertainment#18 · Don't Be Afraid, I'll Save the Kitten 😭💔 — CalmChords
+- 64,438,507 · IN/Music#2 · 60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi  — Bajewala Records Haryanvi
+- 63,209,014 · IN/Entertainment#6 · Duniya jala dege ❤️🙏🏻 #vishalsinghrajput #comedy #trending #funny — Vishalbhaiyaji
+- 62,765,788 · IN/Sports#11 · Haaland, Neymar, Mbappé & Yamal Show a Beautiful Act of Kindness ❤️⚽ #shorts #neymar #yama — Mst shithy khatun 
+- 61,375,948 · IN/Entertainment#3 · सास शेर तो बहू सवा शेर 😜🤪 Comedy Shorts #funny #comedy #trending #viral #shorts — Keshav Shashi Vlogs
+- 59,286,850 · IN/Entertainment#9 · #Excavator #Tractor #ConstructionVehicles #KidsCartoon #Shorts — Machino Kids
+- 57,720,335 · US/Entertainment#1 · Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳 — Insane
+- 54,681,951 · IN/Entertainment#7 · Magic Slate For Kids😂✍️#shorts #comedy #funny #olidavines — OLIDA  Vlogs and Vines
+- 54,584,011 · IN/Film#24 · #pov#herramientas#sketch#gracioso#actuación#historia — AL dklmnb vc AL
+- 52,849,620 · IN/Entertainment#2 · This mama elephant and her baby are so smart! 🤭🤣 #funny #shorts — Laughter YMH
+- 47,145,999 · IN/Sports#17 · My son wanted to kick field-goals but his 3 year old foot wasn’t strong enough for the big — BullyJuice
+- 45,718,150 · US/Entertainment#25 · Ranking Uncanny Strength Moments #funny — MrRanker
+- 45,186,078 · IN/Entertainment#4 · Daddy Cool - King Version | Shahrukh Khan | Braham Dev Rangeela #dance #shorts #srk — Brahamdev Rangeela
+- 44,614,286 · IN/Entertainment#5 · green screen video 😂 #funny #duet #comedy #viralshorts — Piryanshu Rajput 
+- 43,397,570 · IN/Entertainment#20 · He Found a Genius Way 🍓 to Make Steamed Pitha! 🤣 #shorts — Samina shorts fun
+- 41,070,024 · IN/Entertainment#24 · #الله #خدا #اسلام #طبیعت #زندگی #دین #انسان #قرآن #کلیپ #رمضان #نماز #قران_كريم #رسول_الله — زین الله امینی
+- 39,932,090 · PK/Entertainment#16 · Saari Duniya Jalaa Denge(Extended Full Song) Ranbir K,Anil K,Bobby D|Sandeep|B Praak,Jaani — Randheer Kumar
+- 38,749,403 · US/Film#10 · Unc don't PLAY about his chicken 🙏 — ViralZone 
+- 38,307,108 · IN/Entertainment#21 · What's under the blanket? — Rosy Plus
+- 37,918,840 · IN/Music#6 · Vailiyaan de Sardaar (From "Avengers: Doomsday"/Hindi Single Version/Shashwat Sachdev) — MarvelMusicVEVO
+- 37,281,482 · GB/Entertainment#17 · He Got A New Friend And Girlfriend 😭💔 — WayUp
+- 35,919,978 · US/Entertainment#22 · He Has A Challenge For His Mole 😂 #animalshorts — LunelleShorts
 
 ## 3a. Blog only: Hot Topics Magazine (entertainment and pop culture search trends)
 
 | Search | Topic | What | Wikipedia (×normal) | Google Trends | YouTube | Why trending |
 |---|---|---|---|---|---|---|
-| WARM | Michael Durrell | American actor (1939–2026) | 26,445 (463.9×) | – | – | – |
-| WARM | Pat Vegas | American musician (1941–2026) | 21,931 (142.4×) | – | – | – |
-| WARM | Geneviève Bujold | Canadian actress (1942–2026) | 46,669 (96.1×) | – | – | – ⚠ murder |
-| WARM | XXX (Kendrick Lamar song) | 2017 song by Kendrick Lamar featuring U2 | 70,773 (61.4×) | – | – | – |
-| WARM | Give Me Some Sugah | 2026 American film | 31,431 (21.9×) | – | – | – |
-| WARM | Magneto (film character) | Fictional character of 2000–2019 X-Men film s | 27,928 (19.7×) | – | – | – |
-| WARM | Desi Arnaz | Cuban-American musician, actor, producer and  | 39,622 (18.7×) | – | – | – |
-| WARM | Desi Arnaz Jr. | American actor and musician (born 1953) | 31,962 (18.0×) | – | – | – |
-| WARM | Josie Gibson | English television personality (born 1985) | 31,685 (16.8×) | – | – | – |
-| WARM | Golmaal 5 | Upcoming film by Rohit Shetty | 32,566 (16.1×) | – | – | – |
-| WARM | Lucie Arnaz | American actress (born 1951) | 24,405 (15.8×) | – | – | – |
-| WARM | Lucille Ball | American actress (1911–1989) | 52,684 (11.9×) | – | – | – |
-| WARM | Blue Film (2025 film) | 2025 American drama film | 34,400 (11.7×) | – | – | – |
-| WARM | Noah Jupe | English actor (born 2005) | 24,567 (7.6×) | – | – | – |
-| WARM | XXXXX (album) | 2026 studio album by Arca | 61,264 (6.4×) | – | – | – |
-| WARM | Kirsty MacColl | British singer and songwriter (1959–2000) | 24,449 (5.8×) | – | – | – |
-| WARM | Ray Gunn | 2026 film by Brad Bird | 51,096 (5.8×) | – | – | – |
-| WARM | Udta Teer | 2026 Indian film by Aakash Kaushik | 23,039 (5.7×) | – | – | – |
-| WARM | Tobey Maguire | American actor (born 1975) | 22,317 (5.3×) | – | – | – |
-| WARM | Nakoa-Wolf Momoa | American actor (born 2008) | 24,016 (4.2×) | – | – | – |
-| WARM | XXX (film series) | American spy action film series by Rich Wilke | 142,259 (4.0×) | – | – | – ⚠ death of |
-| WARM | Jonathan Majors | American actor (born 1989) | 37,768 (3.7×) | – | – | – ⚠ arrested, shooting |
-| WARM | Ebon Moss-Bachrach | American actor (born 1977) | 22,641 (3.2×) | – | – | – |
-| WARM | Ida Brooke | English actress | 21,622 (3.0×) | – | – | – |
-| WARM | Hayley Atwell | English and American actress | 24,610 (2.5×) | US 200+ | – | 45 Years Later, a Sci-Fi Action Classic Gets "Mind-Blowing" New Movie Adaptation |
+| WARM | Geneviève Bujold | Canadian actress (1942–2026) | 92,395 (158.5×) | – | – | – ⚠ murder |
+| WARM | Kelly Cates | British television presenter | 22,544 (32.0×) | – | – | – |
+| WARM | Give Me Some Sugah | 2026 American film | 37,517 (26.1×) | – | – | – |
+| WARM | Delta Goodrem | Australian singer-songwriter (born 1984) | 108,393 (16.9×) | – | – | – |
+| WARM | LaNisha Cole | American model (born 1982) | 25,885 (15.7×) | – | – | – |
+| WARM | Golmaal 5 | Upcoming film by Rohit Shetty | 22,956 (11.4×) | – | – | – |
+| WARM | Ray Gunn | 2026 film by Brad Bird | 91,332 (10.3×) | – | – | – |
+| WARM | Nick Cannon | American comedian (born 1980) | 93,551 (6.9×) | – | – | – |
+| WARM | Blue Film (2025 film) | 2025 American drama film | 28,706 (6.6×) | – | – | – |
+| WARM | Udta Teer | 2026 Indian film by Aakash Kaushik | 26,329 (6.5×) | – | – | – |
+| WARM | Freida Pinto | Indian actress (born 1984) | 23,879 (6.3×) | – | – | – |
+| WARM | Frisco King | Upcoming American crime comedy-drama televisi | 28,601 (5.8×) | – | – | – |
+| WARM | Noah Jupe | English actor (born 2005) | 23,097 (5.4×) | – | – | – |
+| WARM | Bigg Boss (Tamil TV series) season 10 | Season of television series | 91,555 (4.7×) | – | – | – |
+| WARM | Tobey Maguire | American actor (born 1975) | 22,341 (3.8×) | – | – | – |
+| WARM | Nakoa-Wolf Momoa | American actor (born 2008) | 26,665 (3.5×) | – | – | – |
+| WARM | Ida Brooke | English actress | 22,810 (3.2×) | – | – | – |
+| WARM | Jonathan Majors | American actor (born 1989) | 39,673 (3.2×) | – | – | – ⚠ arrested, shooting |
+| WARM | Mariah Carey | American singer-songwriter (born 1969) | 60,036 (3.1×) | – | – | – |
+| WARM | James Marsden | American actor (born 1973) | 29,541 (1.9×) | GB 100+ | – | James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Ba |
+| WARM | Danny Ramirez | American actor (born 1992) | 15,309 (1.8×) | US 10000+ | – | Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As |
+| WARM | Anya Taylor-Joy | Actress (born 1996) | 66,755 (1.5×) | US 200+ | – | Anya Taylor-Joy Says Zendaya Has an ‘Insane Amount’ of ‘Really Scary Facts’: ‘Yo |
+| WARM | Sicario (2015 film) | 2015 American film by Denis Villeneuve | 6,773 (1.3×) | US 200+ | – | Ataca a agentes de la PNC y fallece en el intercambio de disparos |
+| WARM | Lindsay Lohan | American actress and singer (born 1986) | 5,186 (1.1×) | US 200+ | – | Lindsay Lohan Shares Throwback Photo of Herself, Says ‘If Only She Knew’ the ‘Le |
 
 ## 3b. Blog only: whatreligionisinfo.com (people with a religion on Wikipedia)
 
 | Verdict | Topic | Religion (Wikipedia categories) | Article | Slot | Section |
 |---|---|---|---|---|---|
-| NEEDS ARTICLE | Tommy Tuberville | Christians from Arkansas | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Sara Duterte | Filipino Roman Catholics | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Dennis Prager | 20th-century American Jews; 21st-century American Jews; Jewish American activists | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Desi Arnaz | 20th-century Roman Catholics; American Roman Catholic writers; Catholics from California | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Christian McCaffrey | Catholics from Colorado | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Nancy Mace | Christians from South Carolina | – | US 23:00 UTC | search |
-| READY | Brock Purdy | American Christians | brock-purdy-religion-devout-christian-faith-explained | US 23:00 UTC | search |
-| NEEDS ARTICLE | Priscilla Chan | 21st-century American Jews; 21st-century converts to Judaism; American Buddhists | – | US 23:00 UTC | search |
-| READY | Mark Zuckerberg | 21st-century American Jews; American former atheists and agnostics | mark-zuckerberg-religion | US 23:00 UTC | search |
-| NEEDS ARTICLE | Ebon Moss-Bachrach | 20th-century American Jews; 21st-century American Jews; Jewish American male actors | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | John Kennedy (Louisiana politician) | Methodists from Louisiana; Methodists from Mississippi | – | US 23:00 UTC | search |
+| READY | Virat Kohli | Indian Hindus; Punjabi Hindus | virat-kohli-religion | Asia 14:00 UTC | common |
+| NEEDS ARTICLE | Kalani Sitake | American Mormon missionaries in the United States; Latter Day Saints from Hawaii; Latter Day Saints from Missouri | – | US 23:00 UTC | search |
+| NEEDS ARTICLE | John McEntee (political aide) | American Roman Catholics | – | US 23:00 UTC | search |
+| NEEDS ARTICLE | A'ja Wilson | 20th-century Christians; 21st-century Christians; African-American Christians | – | US 23:00 UTC | search |
+| READY | Nick Cannon | African-American Christians | what-religion-is-nick-cannon | US 23:00 UTC | search |
+| NEEDS ARTICLE | Freida Pinto | Mangalorean Catholics | – | Asia 14:00 UTC | search |
+| NEEDS ARTICLE | Kumar Sangakkara | Converts to Buddhism from Christianity; Sri Lankan Buddhists | – | Asia 14:00 UTC | search |
+| NEEDS ARTICLE | Lewis Pullman | Jewish American male actors; Jews from California | – | US 23:00 UTC | youtube |
 | READY | Robert Downey Jr. | 21st-century American Buddhists; 21st-century American Jews; Jewish American comedians | what-religion-is-robert-downey-jr | US 23:00 UTC | youtube |
 
 Religion comes from Wikipedia categories: read the cited sentence before writing or filming. Never guess.
