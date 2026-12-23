@@ -12,7 +12,7 @@ Search HOT = Google Trends AND Wikipedia ≥3× normal. WARM = one of the two.
 
 ### B. YouTube only: video
 - **Karan Aujla** · Asia 14:00 UTC · GB/Music#3, 22.2M views (music video chart, no news hook found: reason unconfirmed)
-- **Pedro Pascal** · US · US/Film#17 shared Avengers: Doomsday video (11.7M); Fantastic Four cast promo context
+- **Pedro Pascal** · US · US/Film#17 shared Avengers: Doomsday video (11.7M)
 - **Lewis Pullman** · US · US/Entertainment#2, 32.5M views. Wikipedia lists a reported split from Kaia Gerber (People, mid-Dec 2026) and Avengers: Doomsday (Sentry)
 - **Macaulay Culkin** · US · US/Entertainment#19, 15.7M views; Home Alone is also on GB/Film#16 (Christmas season). Reason is seasonal, not a confirmed news story
 - **Harrdy Sandhu** · Asia 14:00 UTC · PK/Music#21, 4.6M views (reason unconfirmed)
@@ -27,9 +27,9 @@ Search HOT = Google Trends AND Wikipedia ≥3× normal. WARM = one of the two.
 6. **Simon Helberg** (35.5x, with The Audacity and Poker Face; today's trigger reason unconfirmed)
 7. **Dichen Lachman** (24.7x; Zelda cast, Impa)
 8. **Meghan Trainor** (14x; reason unconfirmed)
-9. **Mariah Carey** (Christmas season, 3.0x; reason: holiday "All I Want for Christmas" return)
+9. **Mariah Carey** (Christmas season, 3.0x; reason unconfirmed (likely Christmas season))
 10. **Rav Wilding / Chantelle Houghton** (326x / 71x; British TV personalities, both reason unconfirmed after search found no December 2026 news; likely TV appearance)
-- WARNING (AdSense-sensitive): **Frankie Valli / The Four Seasons / Bob Gaudio** (Valli's Wikipedia page shows 1934-2026; Gaudio flagged death-of), **Richard Portnow, Lance Henriksen, Sam Neill** (all shown as 1926 deaths), **Michael Bolton** (flagged "accused"). Big entertainment news, so Hot Topics could cover as tributes only, carefully, but not as Shorts.
+- WARNING (AdSense-sensitive): **Frankie Valli / The Four Seasons / Bob Gaudio** (Valli's Wikipedia page shows 1934-2026; Gaudio flagged death-of), **Richard Portnow, Lance Henriksen, Sam Neill** (all shown as 2026 deaths), **Michael Bolton** (flagged "accused"). Big entertainment news, so Hot Topics could cover as tributes only, carefully, but not as Shorts.
 
 ### D. Celebrity Religions: Shorts and articles (verified)
 - **Simon Helberg** · US 23:00 UTC · trending: Wikipedia spike 35x, no news confirmed.
