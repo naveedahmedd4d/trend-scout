@@ -1,183 +1,170 @@
-# Trend report · 2026-12-23
+# Trend report · 2026-12-24
 
-Sources: Google Trends US/GB/IN/PK (ok) · Wikipedia top pages for 2026-12-22 · YouTube charts (ok).
+Sources: Google Trends US/GB/IN/PK (ok) · Wikipedia top pages for 2026-12-23 · YouTube charts (ok).
 Search HOT = Google Trends AND Wikipedia ≥3× normal. WARM = one of the two.
 
 ## Today's picks
+Notes: YouTube=ok, Google Trends=ok. Only ONE US political figure (Donald Trump) appears in today's report, so only he was checked (fewer than 3 in the report). Wikipedia pages are long; sentences below were read from the fetched text. Search results were dominated by content-farm sites, which were ignored.
+
+### E. Today's US Short
+**WINNER: Donald Trump** (CITED)
+- Test 1 trending: Google Trends (GB, 200+; story "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"). One source only, Wikipedia views normal (1.0x). Test 2 big US name: yes. Test 3 CITED: Wikipedia "Donald Trump and religion": "in October 2020, Trump declared that he no longer identified as Presbyterian and now considered himself a nondenominational Christian" (ref: Jenkins & Mwaura, Religion News Service / America magazine, 24 Oct 2020; confirmed by search: religionnews.com/2020/10/28/the-non-denominational-donald/, written reply to RNS). Test 4: not a death or scandal story.
+- Hook: "Donald Trump was raised Presbyterian, but in 2020 he told reporters he is now a nondenominational Christian: what that means."
+- Neutral, religion only. Article: what-religion-is-donald-trump (READY).
+**RUNNER-UP: Macaulay Culkin** (UPBRINGING, big name)
+- Trending: YouTube US/Film#12 (Home Alone chart entry), Wikipedia 48k views; news: new Home Alone sequel with Culkin confirmed/in early development (Hello, Scripps, Slashfilm reports, Dec 2026). Passes 1, 2, 4; test 3 via big-name UPBRINGING angle.
+- Hook: "Macaulay Culkin was raised Catholic, but has never said what he believes today." Must NOT claim current faith.
+- Source: Wikipedia "Culkin was raised Catholic" citing CNN Larry King Live interview, 27 May 2004. Needs article.
+Weak spot: Christmas Eve Home Alone interest is seasonal, so if you prefer a STATED/CITED name the winner stands.
 
 ### A. Common: video + article
-- **Chris Hemsworth** · Asia/US video + article · YouTube US/Film#17 (11.7M views) and GB search spike: Avengers: Doomsday-related message to Thor fans (YouTube title: "Chris Hemsworth Has A Message For Thor Fans Following Avengers: Doomsday"). See D: religion is NOT STATED.
-- **The Legend of Zelda (film)** · US 23:00 UTC video + Hot Topics article · YouTube US/Film#15 (10.9M views), Wikipedia 48.9x normal. Directed by Wes Ball, cast Bo Bragason (Zelda), Benjamin Evan Ainsworth (Link), Uli Latukefu (Ganondorf), Dichen Lachman (Impa). Search could not confirm a December 2026 trailer: the exact trigger is reason unconfirmed (release reported as spring 2027, sources disagree on date).
-- **The Legend of Zelda (game series)** · merge with the film item above, same story.
+- **The Legend of Zelda (film)**: Wikipedia 22.6x, YouTube US/Film#15 (14.6M views) · first trailer released 22 Dec 2026 (Nintendo/Sony, release 30 Apr 2027). No religion angle: article for Hot Topics only.
+- **Beast Games**: Google Trends US 200+, YouTube US/Sports#10 · "MrBeast Is Still Pouring Millions Into Beast Games Despite Previous Losses" (reason from report; web search found no newer story, renewed for more seasons on Prime Video).
 
 ### B. YouTube only: video
-- **Karan Aujla** · Asia 14:00 UTC · GB/Music#3, 22.2M views (music video chart, no news hook found: reason unconfirmed)
-- **Pedro Pascal** · US · US/Film#17 shared Avengers: Doomsday video (11.7M)
-- **Lewis Pullman** · US · US/Entertainment#2, 32.5M views. Wikipedia lists a reported split from Kaia Gerber (People, mid-Dec 2026) and Avengers: Doomsday (Sentry)
-- **Macaulay Culkin** · US · US/Entertainment#19, 15.7M views; Home Alone is also on GB/Film#16 (Christmas season). Reason is seasonal, not a confirmed news story
-- **Harrdy Sandhu** · Asia 14:00 UTC · PK/Music#21, 4.6M views (reason unconfirmed)
-- Skipped unmatched clips: MrBeast, SRK dance reels (anonymous performers), kids channels. Note: "Vailiyaan de Sardaar" from Avengers: Doomsday (Shashwat Sachdev, MarvelMusicVEVO, 40M) is a film song, not a person pick.
+- **Macaulay Culkin** · US/Film#12 · Home Alone sequel news
+- **Chris Hemsworth** · US/Film#21 · Avengers: Doomsday (opened 18 Dec 2026), thank-you message to Thor fans
+- **Chris Evans** · US/Film#21 · same Avengers: Doomsday chart video
+- **Robert Downey Jr.** · IN/Film#18 · Avengers: Doomsday, Doctor Doom
+- **Travis Scott** · US/Music#3 · reason unconfirmed (charity Winter Wonderland drive 20 Dec; hints of new project)
+- Others in report (music): Karan Aujla (GB/Music#5, 24.9M), Fuerza Regida, Anuel AA, Natanael Cano: reason unconfirmed. Unmatched titles: no new real names (Shah Rukh Khan "Daddy Cool" dance Shorts are fan clips; MrBeast "Guess The Flag" is MrBeast himself).
 
 ### C. Hot Topics Magazine: articles
-1. **Sigourney Weaver**: "Sigourney Weaver set to become a British citizen before Christmas" (Google Trends GB 200+, headline confirmed in trend feed).
-2. **The Legend of Zelda movie / Wes Ball**: first look and cast coverage (Variety, Complex, Engadget, 2025 casting); Wikipedia 48.9x, trailer/release date unconfirmed.
-3. **Uli Latukefu, Bo Bragason, Benjamin Evan Ainsworth**: all Wikipedia spikes (103x, 54x, 62x) trace to the Zelda cast: Ganondorf, Zelda, Link. Do one "meet the Zelda cast" article. (Ainsworth is born 2008, a minor: article only, not a religion Short.)
-4. **Chris Hemsworth / Avengers: Doomsday**: Thor tribute video and exit rumors (GamesRadar, Tribune, 2025); Hemsworth said it was not a farewell. Today's trigger: Doomsday-related message to fans.
-5. **Amanda Bynes**: Wikipedia 26x. Latest coverage found: music career (Create Music Group, "Girlfriend" single, Complex/People April 2026), art show tease. Today's trigger is reason unconfirmed.
-6. **Simon Helberg** (35.5x, with The Audacity and Poker Face; today's trigger reason unconfirmed)
-7. **Dichen Lachman** (24.7x; Zelda cast, Impa)
-8. **Meghan Trainor** (14x; reason unconfirmed)
-9. **Mariah Carey** (Christmas season, 3.0x; reason unconfirmed (likely Christmas season))
-10. **Rav Wilding / Chantelle Houghton** (326x / 71x; British TV personalities, both reason unconfirmed after search found no December 2026 news; likely TV appearance)
-- WARNING (AdSense-sensitive): **Frankie Valli / The Four Seasons / Bob Gaudio** (Valli's Wikipedia page shows 1934-2026; Gaudio flagged death-of), **Richard Portnow, Lance Henriksen, Sam Neill** (all shown as 2026 deaths), **Michael Bolton** (flagged "accused"). Big entertainment news, so Hot Topics could cover as tributes only, carefully, but not as Shorts.
+1. **The Legend of Zelda movie trailer**: "Link, Ganon and the Triforce: everything in the first live-action Zelda trailer" (trailer 22 Dec, Wes Ball, out 30 Apr 2027).
+2. **Macaulay Culkin / Home Alone sequel**: "Kevin McCallister is back: what we know about the Home Alone sequel" (Disney early development, Rogen/Goldberg reported attached; reports differ on how official it is).
+3. **Avengers: Doomsday**: "Robert Downey Jr.'s Doctor Doom and Thor's future after Doomsday" (opened 18 Dec; Hemsworth post thanking fans read as farewell hint).
+4. **Beast Games**: "Why MrBeast keeps spending millions on Beast Games" (reason from report headline; renewal, lawsuit background).
+5. ⚠ **Clint Eastwood tribute**: Wikipedia shows death 22 Dec 2026 (spike 401x, plus Eastwood family, films, Sondra Locke, Gran Torino etc.). Web search could not confirm via news (results were old or spam), so verify on AP/Reuters first. ⚠ AdSense-sensitive (death), run only as a respectful career retrospective.
+6. **Travis Scott**: "Travis Scott's Cactus Jack Winter Wonderland and new-album hints" (reason weak: reason unconfirmed).
+7. **Chris Hemsworth**: "Is Thor done? Hemsworth's emotional fan message" (Tribune/Khaleej Times, 22 Dec).
+8. **Karan Aujla** (GB/Music#5, 24.9M views): new-release angle, reason unconfirmed.
+9. ⚠ **Richard Portnow** (1947-2026, 283x Wikipedia): death tribute, mark AdSense-sensitive, reason inferred from dates, unconfirmed.
+10. ⚠ **Tragedy Khadafi** (1971-202x, 360x): death spike, AdSense-sensitive, reason unconfirmed.
 
 ### D. Celebrity Religions: Shorts and articles (verified)
-- **Simon Helberg** · US 23:00 UTC · trending: Wikipedia spike 35x, no news confirmed.
-  - Label: **UPBRINGING**. Allowed framing: "raised Jewish". Do not claim his current faith.
-  - Sentence (Wikipedia): "He was raised Jewish, 'Conservative to Reform but more Reform as time went on.'" Refs: American Jewish Life Magazine (4 Sep 2007); Cleveland Jewish News (26 Jan 2012). Both are Jewish outlets and not on the major list, so not CITED.
-  - web searched: "Simon Helberg religion Jewish interview" (Kveller, Moment, Jewish Light show no direct faith quote). Second query "Simon Helberg faith God" was not run separately; the first returned no first-person statement.
-  - Article: needs article.
-- **Amanda Bynes** · US 23:00 UTC · trending: music career (Create Music Group, 2026), reason for today's spike unconfirmed.
-  - Label: **UPBRINGING**. Framing: "raised in an interfaith home (Catholic father, Jewish mother)". Never "she is Jewish".
-  - Quote (2007, InterfaithFamily.com Q&A cited by Wikipedia): "As far as religion, I was raised both... I'm sort of a spiritual person anyway." InterfaithFamily is not a major outlet, so not STATED.
-  - web searched: "Amanda Bynes religion faith God interview"; "Amanda Bynes December 2026". A fresherslive.com page calls her Jewish, rejected (net-worth style source).
-  - Article: needs article.
-- **Pedro Pascal** · US 23:00 UTC · also in B (Avengers: Doomsday video).
-  - Label: **CITED, with a flag: verify the Wikipedia reference before filming**. Sentence: "Pascal identifies as an agnostic and a progressive liberal." (Wikipedia, "Advocacy and beliefs", reference [133]; I could not read what [133] cites.)
-  - web searched: "Pedro Pascal religion agnostic interview"; "Pedro Pascal 'agnostic' interview says religion". Only secondary: AARP (2023) says he does not practice any religion; listicle sites (comicbasics) contradict each other (rejected). No first-person quote found.
-  - Article: READY (what-religion-is-pedro-pascal). Check it matches the sourcing.
-- **Chris Hemsworth** · Asia/US · also in COMMON (Short + article same day).
-  - Label: **NOT STATED**. Wikipedia has no religion sentence. Search surfaced only content-farm pages and an unverified MTV quote ("pretty traditional, but... radical Catholic priests") that I could not confirm. Angle: "has never publicly stated a religion". Worth it: yes given 11.7M-view trending, but only with that framing and no guessing.
-  - web searched: "Chris Hemsworth religion faith God interview"; "Chris Hemsworth 'religion' raised Catholic says interview".
-  - Article: needs article.
-- **Karan Aujla** · Asia 14:00 UTC · trending: music chart, 22M views.
-  - Label: **NOT STATED**. Wikipedia has no religion sentence; THR India and CBC interviews returned no faith quote. Do NOT infer from name or tattoos. Worth it only with the "has not publicly discussed his faith" angle; moderate value, risky comments.
-  - web searched: "Karan Aujla religion faith interview"; "Karan Aujla Waheguru Sikh faith God says".
-  - Article: needs article.
-- **Lewis Pullman** · US 23:00 UTC · trending: Kaia Gerber split report (People, Dec 2026) and Doomsday.
-  - Label: **NOT STATED**. Wikipedia lists "Jewish American male actors" only as categories, with no sentence. Beliefnet notes nothing was published on his faith. Not worth a Short; skip unless nothing else.
-  - web searched: "Lewis Pullman religion interview Jewish"; "Lewis Pullman faith God". The NCR interview (Testament of Ann Lee) was not opened, so a quote there is possible but unchecked.
-  - Article: needs article.
+- **Donald Trump** · politics · Google Trends GB (Iran news) · **CITED** · "no longer identified as Presbyterian and now considered himself a nondenominational Christian" · Wikipedia, RNS Oct 2020 (https://religionnews.com/2020/10/28/the-non-denominational-donald/) · article what-religion-is-donald-trump (READY).
+- **Macaulay Culkin** · film · YouTube + Home Alone sequel news · **UPBRINGING** · "raised Catholic" · Wikipedia citing CNN Larry King Live, 2004. Video must not claim current faith. web searched: "Macaulay Culkin religion interview faith God"; found only a 2006 NPR and Spin 2004 piece, nothing stating current faith (Hollowverse paraphrase not accepted) · needs article.
+- **Chris Evans** · film · YouTube US/Film#21 (Avengers: Doomsday) · **UPBRINGING** (partly CITED) · Wikipedia: "He and his siblings were raised Catholic" (ref: IndieLondon, 2009 interview, "I grew up in the Catholic Church") and "Evans has identified with Buddhism"; he does not call himself Buddhist, and has said "it's just the dogma that separates these religions." Safe framing: "raised Catholic, drawn to Buddhism and Eastern philosophy". Do not say "is Buddhist". Search reports (2012 interview, Rishikesh retreat) are secondary quotes. web searched: "Chris Evans religion interview Catholic Buddhism 'my faith'" · needs article.
+- **Robert Downey Jr.** · film · IN/Film#18 (Avengers: Doomsday) · **CITED (weak)** · Wikipedia: in 2014 he said his beliefs fit the label "Jewish Buddhist"; wedding with Jewish traditions 2005; father had Lithuanian Jewish ancestry. I could not open the underlying reference or find the original 2014 interview (web searched: "Robert Downey Jr. religion interview Buddhism Jewish faith" and "Jewish Buddhist Jew-Bu interview 2014": only content-farm sites). Use only "has called himself a Jewish Buddhist" after the owner opens the Wikipedia reference · article what-religion-is-robert-downey-jr (READY).
+- **Morgan Freeman** · film · wiki 5.6x only · **CITED (weak)** · Wikipedia "Faith and beliefs": "I think we invented God"; Zoroastrian principle "Good thoughts, good words, good deeds"; reports of 2012 Fox411 and 2017 Christian Post. Not a clean faith label: angle "says he believes humans invented God". Wikipedia reference not opened · article what-religion-is-morgan-freeman (READY).
+- **Chris Hemsworth** · film · Avengers: Doomsday · **NOT STATED** (upbringing only via MTV: parents raised Anglican, family "pretty traditional, but we also had some pretty cool, radical Catholic priests", not opened directly) · web searched: "Chris Hemsworth religion interview faith God", "Chris Hemsworth religion OR God interview Guardian OR Vanity Fair OR Hollywood Reporter raised": only spam sites. Worth a Short only as "has never publicly stated a religion" (medium value) · needs article.
 
 ### Rejected
-- Richard Portnow, Lance Henriksen, Sam Neill, Frankie Valli, Bob Gaudio: trending because of deaths.
-- Michael Bolton: accusation story. Maradona, Srinivasa Ramanujan: deceased historical figures, not trending as entertainment.
-- Benjamin Evan Ainsworth: minor (born 2008).
-- Lauren Boebert, Nick Fuentes, John McEntee: politicians/political commentators, off-brand and controversial.
-- Bruce Willis: health story; Nick Cannon (article exists), Patrick Mahomes, Lily Collins, Meghan Trainor, Uli Latukefu, Dichen Lachman, Macaulay Culkin, Harrdy Sandhu, Tom Holland, Chris Evans: not researched for religion today (limited time or no source lead). Can be queued for a later run.
-- T-Series: company flagged "murdered" (unrelated history). Fuerza Regida and other rappers: no verifiable reason.
+- Clint Eastwood: trending due to death (22 Dec 2026), reject for the religion channel (atheist category, article exists but not today).
+- Richard Portnow, Tragedy Khadafi: death spikes.
+- Sondra Locke, Scott Eastwood, Francesca/Alison Eastwood, Frances Fisher: trending only as part of the Eastwood death wave.
+- Amanda Bynes: wiki 17.5x, reason unconfirmed, mental-health history makes it risky.
+- Eli Wallach, Brenda Lee, Diego Maradona: no clear current trend (Maradona deceased).
+- T-Series: company, flagged "murdered".
+- Travis Scott, Karan Aujla, Fuerza Regida, Anuel AA etc.: religion not checked, low value.
 
 
 ## 1. Common: trending on YouTube AND in search → video + article
 
 | Search | Topic | What | Wikipedia (×normal) | Google Trends | YouTube | Why trending |
 |---|---|---|---|---|---|---|
-| WARM | The Legend of Zelda (film) | Upcoming film by Wes Ball | 183,252 (48.9×) | – | 10,917,784 views · US/Film#15 | – |
-| WARM | The Legend of Zelda | Video game series | 29,947 (7.7×) | – | 10,917,784 views · US/Film#15 | – |
-| WARM | Chris Hemsworth | Australian actor (born 1983) | 35,905 (1.1×) | GB 100+ | 11,755,778 views · US/Film#17 | Chris Hemsworth Has A Message For Thor Fans Following Avengers: Doomsday |
+| WARM | The Legend of Zelda (film) | Upcoming film by Wes Ball | 115,088 (22.6×) | – | 14,596,235 views · US/Film#15 | – |
+| WARM | Beast Games | Reality competition TV show | 3,044 (0.9×) | US 200+ | 15,467,495 views · US/Sports#10 | MrBeast Is Still Pouring Millions Into Beast Games Despite Previous Losses |
 
 ## 2. YouTube only → video
 
 | Search | Topic | What | Wikipedia (×normal) | Google Trends | YouTube | Why trending |
 |---|---|---|---|---|---|---|
-| – | Fuerza Regida | American regional Mexican band | 270 (0.9×) | – | 9,194,362 views · US/Music#4 | – |
-| – | T-Series (company) | Indian record label and film studio | 513 (0.9×) | – | 66,003,240 views · PK/Music#14 | – ⚠ murdered |
-| – | Universal Music India | Indian record label; imprint of Universal Mus | 27 (0.5×) | – | 6,197,113 views · IN/Music#13 | – |
-| – | Marnz Malone | British rapper | 21 (0.4×) | – | 609,794 views · GB/Music#7 | – |
-| – | Anuel AA | Puerto Rican rapper and singer (born 1992) | 752 (1.5×) | – | 12,373,145 views · US/Music#20 | – |
-| – | Home Alone | 1990 film by Chris Columbus | 26,563 (1.3×) | – | 14,772,051 views · GB/Film#16 | – |
-| – | Romeo Santos | American singer (born 1981) | 500 (1.2×) | – | 5,661,591 views · US/Music#9 | – |
-| – | YTB Fatt | American rapper (born 2001) | 104 (1.2×) | – | 870,247 views · US/Music#5 | – |
-| – | BigXthaPlug | American rapper (born 1998) | 773 (1.1×) | – | 2,071,909 views · US/Music#16 | – |
-| – | Fredo Bang | American rapper (born 1999) | 190 (1.1×) | – | 575,104 views · US/Music#10 | – |
-| – | Tom Holland | British actor (born 1996) | 24,908 (1.1×) | – | 3,259,969 views · GB/Film#21 | – |
-| – | Lewis Pullman | American actor (born 1993) | 28,520 (1.0×) | – | 32,553,239 views · US/Entertainment#2 | – |
-| – | Macaulay Culkin | American actor and musician (born 1980) | 35,653 (1.0×) | – | 15,738,209 views · US/Entertainment#19 | – |
-| – | Natanael Cano | Mexican rapper (born 2001) | 84 (1.0×) | – | 9,910,397 views · US/Music#3 | – |
-| – | Grand Theft Auto VI | 2026 video game | 29,713 (0.9×) | – | 4,786,237 views · GB/Music#18 | – |
-| – | Harrdy Sandhu | Indian singer and actor (born 1986) | 252 (0.9×) | – | 4,616,290 views · PK/Music#21 | – |
-| – | Karan Aujla | Indian singer and rapper (born 1997) | 747 (0.9×) | – | 22,235,564 views · GB/Music#3 | – |
-| – | Kodak Black | American rapper (born 1997) | 1,188 (0.9×) | – | 3,659,378 views · US/Music#2 | – |
-| – | Pedro Pascal | Chilean and American actor (born 1975) | 29,617 (0.9×) | – | 11,755,778 views · US/Film#17 | – |
-| – | Chris Evans (actor) | American actor (born 1981) | 26,908 (0.8×) | – | 11,755,778 views · US/Film#17 | – |
-| – | Don Xhoni | Kosovo-Albanian rapper (born 2000) | 45 (0.8×) | – | 3,610,794 views · GB/Music#10 | – |
-| – | Clave Especial | Regional Mexican band | 12 (0.2×) | – | 707,349 views · US/Music#19 | – |
+| – | Fuerza Regida | American regional Mexican band | 269 (0.9×) | – | 11,193,232 views · US/Music#7 | – |
+| – | T-Series (company) | Indian record label and film studio | 501 (0.9×) | – | 67,048,298 views · PK/Music#15 | – ⚠ murdered |
+| – | Home Alone | 1990 film by Chris Columbus | 35,482 (1.6×) | – | 17,816,962 views · GB/Film#22 | – |
+| – | Macaulay Culkin | American actor and musician (born 1980) | 48,409 (1.5×) | – | 15,914,722 views · US/Film#12 | – |
+| – | Anuel AA | Puerto Rican rapper and singer (born 1992) | 680 (1.3×) | – | 14,263,059 views · US/Music#20 | – |
+| – | Travis Scott | American rapper (born 1991) | 4,824 (1.2×) | – | 1,999,904 views · US/Music#3 | – |
+| – | BigXthaPlug | American rapper (born 1998) | 749 (1.1×) | – | 2,307,899 views · US/Music#21 | – |
+| – | Natanael Cano | Mexican rapper (born 2001) | 93 (1.1×) | – | 11,360,768 views · US/Music#5 | – |
+| – | Chris Hemsworth | Australian actor (born 1983) | 34,747 (1.0×) | – | 13,382,619 views · US/Film#21 | – |
+| – | Marshmello | American DJ (born 1992) | 498 (1.0×) | – | 915,347 views · US/Music#15 | – |
+| – | Romeo Santos | American singer (born 1981) | 411 (1.0×) | – | 7,213,907 views · US/Music#11 | – |
+| – | YTB Fatt | American rapper (born 2001) | 88 (1.0×) | – | 1,065,811 views · US/Music#6 | – |
+| – | Chris Evans (actor) | American actor (born 1981) | 28,158 (0.9×) | – | 13,382,619 views · US/Film#21 | – |
+| – | Fredo Bang | American rapper (born 1999) | 181 (0.9×) | – | 692,233 views · US/Music#9 | – |
+| – | Harrdy Sandhu | Indian singer and actor (born 1986) | 234 (0.9×) | – | 4,896,457 views · PK/Music#21 | – |
+| – | Kodak Black | American rapper (born 1997) | 1,210 (0.9×) | – | 4,280,809 views · US/Music#2 | – |
+| – | Karan Aujla | Indian singer and rapper (born 1997) | 707 (0.8×) | – | 24,876,196 views · GB/Music#5 | – |
+| – | Don Xhoni | Kosovo-Albanian rapper (born 2000) | 36 (0.7×) | – | 4,339,300 views · GB/Music#10 | – |
+| – | Robert Downey Jr. | American actor (born 1965) | 38,933 (0.7×) | – | 20,536,723 views · IN/Film#18 | – |
+| – | YoungBoy Never Broke Again | American rapper (born 1999) | 1,618 (0.7×) | – | 8,329,636 views · US/Music#1 | – |
+| – | Clave Especial | Regional Mexican band | 19 (0.4×) | – | 713,914 views · US/Music#10 | – |
+| – | Marnz Malone | British rapper | 20 (0.4×) | – | 624,798 views · GB/Music#12 | – |
 
 ### Top trending videos with no matched topic (read for names the script missed)
 
-- 223,808,093 · US/Entertainment#4 · Guess The Flag — MrBeast
-- 126,705,521 · IN/Entertainment#21 · #bts ek acchi larki 😱 #shorts — FW KASEM VLOGS 
-- 123,039,218 · IN/Entertainment#3 · Daddy Cool - King Version | Shahrukh Khan | Braham Dev Rangeela #dance #shorts #srk — Brahamdev Rangeela
-- 113,110,277 · IN/Entertainment#14 · #Excavator #Tractor #ConstructionVehicles #KidsCartoon #Shorts — Machino Kids
-- 96,261,924 · US/Entertainment#1 · Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳 — Insane
-- 95,778,322 · IN/Film#9 · 😄🤭🐘🥰 #funny #shorts — Laughter YMH
-- 83,822,138 · IN/Entertainment#20 · Magic Slate For Kids😂✍️#shorts #comedy #funny #olidavines — OLIDA  Vlogs and Vines
-- 83,714,075 · IN/Entertainment#4 · This mama elephant and her baby are so smart! 🤭🤣 #funny #shorts — Laughter YMH
-- 81,245,076 · IN/Entertainment#18 · لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتعة للاطفال  #funny #shortvideo #shorts — Shorts kids 😍🌈
-- 75,787,551 · IN/Entertainment#6 · सास शेर तो बहू सवा शेर 😜🤪 Comedy Shorts #funny #comedy #trending #viral #shorts — Keshav Shashi Vlogs
-- 72,043,451 · IN/Entertainment#5 · Grandma Dive In Lake | Hot Summer Night 🔥 #short #ghibili #shortvideo — Usama Sisverse
-- 71,018,200 · IN/Entertainment#2 · Parkour with santa #parkour #christmas #shorts #santa — Trickpro
-- 70,978,224 · IN/Entertainment#10 · الشرطية الصغيرة تساعد البقرة الصغيرة 🐮👮‍♀️ | تعليم الأطفال الرحمة بالحيوانات ❤️ #shorts #k — Bodi بودي
-- 70,630,507 · IN/Film#18 · Duniya jala dege ❤️🙏🏻 #vishalsinghrajput #comedy #trending #funny — Vishalbhaiyaji
-- 66,048,044 · US/Entertainment#3 · do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports — Coach John XC 
-- 65,587,715 · IN/Music#6 · 60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi  — Bajewala Records Haryanvi
-- 57,158,546 · IN/Entertainment#22 · 🙏 Kids Learn Honesty 🍫 — Boom Boom Kids
-- 53,072,047 · IN/Music#7 · #Video - जवानी प | #Pramod Premi Yadav | Hamra Ghamnad Have Apna Jawani Pa | New #Bhojpuri — Wave Music
-- 45,410,327 · US/Entertainment#5 · Merry Christmas 🎄🎅🏼 #funny #fyp #christmas — Jennifer Luvs Hair
-- 44,435,402 · IN/Entertainment#9 · omer be party main chala gya #shorts #shortvideo #short #viral #viralvideo — Minsa Saim Omer
-- 42,073,615 · IN/Entertainment#19 · Sheru bhai vs patang competition🪁🦁😂 #schoollife #funny #motivation #comedy — Gulshan Kalra
-- 40,425,621 · IN/Entertainment#23 · വാശി അതും എന്നോട് 😹 #cat #comedy #viral #trending — mee and meoww
-- 40,082,520 · IN/Music#18 · Vailiyaan de Sardaar (From "Avengers: Doomsday"/Hindi Single Version/Shashwat Sachdev) — MarvelMusicVEVO
-- 35,952,434 · IN/Film#25 · Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuacion #histori — sjdfld
-- 35,808,467 · US/Entertainment#22 · Generational lock in🙏 — GKShortzzz
+- 234,016,443 · US/Entertainment#9 · Guess The Flag — MrBeast
+- 154,732,193 · IN/Entertainment#18 · #bts ek acchi larki 😱 #shorts — FW KASEM VLOGS 
+- 123,836,611 · IN/Entertainment#5 · Daddy Cool - King Version | Shahrukh Khan | Braham Dev Rangeela #dance #shorts #srk — Brahamdev Rangeela
+- 122,927,178 · IN/Entertainment#17 · #Excavator #Tractor #ConstructionVehicles #KidsCartoon #Shorts — Machino Kids
+- 100,899,605 · IN/Entertainment#8 · الشرطية الصغيرة تساعد البقرة الصغيرة 🐮👮‍♀️ | تعليم الأطفال الرحمة بالحيوانات ❤️ #shorts #k — Bodi بودي
+- 100,166,934 · US/Entertainment#1 · Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳 — Insane
+- 97,400,926 · IN/Film#11 · 😄🤭🐘🥰 #funny #shorts — Laughter YMH
+- 93,032,034 · IN/Entertainment#7 · This mama elephant and her baby are so smart! 🤭🤣 #funny #shorts — Laughter YMH
+- 88,132,722 · IN/Entertainment#25 · Magic Slate For Kids😂✍️#shorts #comedy #funny #olidavines — OLIDA  Vlogs and Vines
+- 88,108,012 · IN/Entertainment#20 · لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتعة للاطفال  #funny #shortvideo #shorts — Shorts kids 😍🌈
+- 82,740,717 · IN/Entertainment#11 · सास शेर तो बहू सवा शेर 😜🤪 Comedy Shorts #funny #comedy #trending #viral #shorts — Keshav Shashi Vlogs
+- 79,706,551 · IN/Entertainment#10 · ShahRukh Khan Cool Trending Dance performance | Daddy Cool Song #srk #king #shorts #viralv — Trendy Dance7
+- 78,261,295 · IN/Entertainment#2 · Parkour with santa #parkour #christmas #shorts #santa — Trickpro
+- 72,069,832 · IN/Entertainment#14 · Grandma Dive In Lake | Hot Summer Night 🔥 #short #ghibili #shortvideo — Usama Sisverse
+- 69,950,922 · US/Entertainment#7 · do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports — Coach John XC 
+- 67,078,848 · IN/Entertainment#19 · 🙏 Kids Learn Honesty 🍫 — Boom Boom Kids
+- 66,045,017 · IN/Entertainment#1 · Merry Christmas 🎁 #shorts #funny #christmas — Dean prin
+- 65,906,895 · IN/Music#11 · 60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi  — Bajewala Records Haryanvi
+- 55,596,291 · IN/Music#12 · #Video - जवानी प | #Pramod Premi Yadav | Hamra Ghamnad Have Apna Jawani Pa | New #Bhojpuri — Wave Music
+- 53,971,922 · IN/Entertainment#13 · omer be party main chala gya #shorts #shortvideo #short #viral #viralvideo — Minsa Saim Omer
+- 48,477,546 · US/Entertainment#11 · Merry Christmas 🎄🎅🏼 #funny #fyp #christmas — Jennifer Luvs Hair
+- 45,558,528 · IN/Entertainment#24 · Sheru bhai vs patang competition🪁🦁😂 #schoollife #funny #motivation #comedy — Gulshan Kalra
+- 38,462,020 · PK/Entertainment#19 · Sabka Lunch Khane wali Maam ko sikhaya Sabak 🤣 #neetubisht #lakhneet #funny #comedy #schoo — Neetu Bisht
+- 36,985,821 · US/Film#14 · Generational lock in🙏 — GKShortzzz
+- 34,548,513 · IN/Entertainment#9 · Simple Act Of Kindness ❤️🥹 — Absolute Rishav
 
 ## 3a. Blog only: Hot Topics Magazine (entertainment and pop culture search trends)
 
 | Search | Topic | What | Wikipedia (×normal) | Google Trends | YouTube | Why trending |
 |---|---|---|---|---|---|---|
-| HOT | Sigourney Weaver | American actress (born 1949) | 12,033 (3.8×) | GB 200+ | – | Sigourney Weaver set to become British citizen before Christmas |
-| WARM | Richard Portnow | American actor (1947–2026) | 158,334 (1084.5×) | – | – | – |
-| WARM | Rav Wilding | British television personality and former pol | 121,790 (326.1×) | – | – | – |
-| WARM | Uli Latukefu | Australian actor and singer | 75,873 (103.2×) | – | – | – |
-| WARM | Lance Henriksen | American actor (1940–2026) | 81,652 (78.2×) | – | – | – |
-| WARM | Wes Ball | American film director (born 1980) | 39,476 (74.8×) | – | – | – |
-| WARM | Chantelle Houghton | British television personality (born 1983) | 21,770 (71.3×) | – | – | – |
-| WARM | Benjamin Evan Ainsworth | English actor (born 2008) | 82,425 (61.8×) | – | – | – |
-| WARM | Bo Bragason | British actress | 94,089 (53.9×) | – | – | – |
-| WARM | Simon Helberg | American actor and comedian (born 1980) | 43,973 (35.5×) | – | – | – |
-| WARM | Bob Gaudio | American songwriter and musician (born 1942) | 29,128 (33.1×) | – | – | – ⚠ death of |
-| WARM | Frankie Valli | American singer (1934–2026) | 186,284 (28.0×) | – | – | – |
-| WARM | Amanda Bynes | American former actress (born 1986) | 75,144 (26.0×) | – | – | – |
-| WARM | The Four Seasons (band) | American band | 35,467 (24.9×) | – | – | – |
-| WARM | Dichen Lachman | Australian actress and model (born 1982) | 41,446 (24.7×) | – | – | – |
-| WARM | Michael Bolton | American singer-songwriter (born 1953) | 39,741 (21.6×) | – | – | – ⚠ accused |
-| WARM | Meghan Trainor | American singer-songwriter (born 1993) | 23,012 (14.0×) | – | – | – |
-| WARM | Sam Neill | New Zealand actor (1947–2026) | 84,979 (13.7×) | – | – | – |
-| WARM | LaNisha Cole | American model (born 1982) | 24,956 (4.8×) | – | – | – |
-| WARM | Nick Cannon | American comedian (born 1980) | 99,390 (4.1×) | – | – | – |
-| WARM | Taylor Sheridan | American television writer and producer (born | 25,770 (3.6×) | – | – | – |
-| WARM | The Angry Birds Movie 3 | 2026 film by John Rice | 21,513 (3.2×) | – | – | – |
-| WARM | Mariah Carey | American singer-songwriter (born 1969) | 67,438 (3.0×) | – | – | – |
-| WARM | Ralph Fiennes | English actor and director (born 1962) | 12,986 (1.7×) | US 200+ | – | In photos: Ralph Fiennes turns 64: 25 images of the award-winning actor - All Ph |
-| WARM | Haiwaan (film) | 2026 Indian film by Priyadarshan | 1,513 (1.1×) | IN 200+ | – | മുടക്കിയത് 130 കോടി, നേടിയത് 15 കോടി ! പ്രിയദർശന്റെ 'ഹൈവാൻ' ഇനി ഒടിടിയിൽ ⚠ died |
+| WARM | Political life of Clint Eastwood | Overview of actor Clint Eastwood's political  | 65,187 (648.6×) | – | – | – |
+| WARM | Clint Eastwood | American actor and filmmaker (1930–2026) | 4,144,898 (401.4×) | – | – | – |
+| WARM | Tragedy Khadafi | American rapper and record producer (1971–202 | 28,780 (359.8×) | – | – | – |
+| WARM | Richard Portnow | American actor (1947–2026) | 42,387 (283.5×) | – | – | – |
+| WARM | Sondra Locke | American actress (1944–2018) | 349,810 (220.8×) | – | – | – |
+| WARM | Alison Eastwood | American film director and actress | 188,980 (211.4×) | – | – | – |
+| WARM | Cry Macho (film) | 2021 film directed by Clint Eastwood | 88,067 (188.6×) | – | – | – ⚠ scandal |
+| WARM | Francesca Eastwood | American television personality | 228,492 (186.1×) | – | – | – |
+| WARM | Scott Eastwood | American actor and producer (born 1986) | 350,912 (143.1×) | – | – | – ⚠ suicide |
+| WARM | The Mule (2018 film) | 2018 film directed by Clint Eastwood | 55,082 (124.6×) | – | – | – |
+| WARM | Juror No. 2 | 2024 film by Clint Eastwood | 114,437 (124.2×) | – | – | – ⚠ murder |
+| WARM | Gran Torino | 2008 film by Clint Eastwood | 92,948 (119.7×) | – | – | – |
+| WARM | Every Which Way but Loose | 1978 film by James Fargo | 41,540 (110.2×) | – | – | – |
+| WARM | Frances Fisher | American actress (born 1952) | 225,857 (108.9×) | – | – | – |
+| WARM | Rawhide (TV series) | American Western television series (1959–1965 | 46,048 (104.2×) | – | – | – |
+| WARM | Man with No Name | Character of actor Clint Eastwood | 35,437 (94.8×) | – | – | – |
+| WARM | Unforgiven | 1992 film by Clint Eastwood | 108,838 (91.9×) | – | – | – |
+| WARM | Play Misty for Me | 1971 psychological thriller film by Clint Eas | 30,307 (76.1×) | – | – | – |
+| WARM | The Outlaw Josey Wales | 1976 film by Clint Eastwood | 38,887 (76.0×) | – | – | – |
+| WARM | The Bridges of Madison County (film) | 1995 American romantic drama film directed by | 47,858 (68.2×) | – | – | – |
+| WARM | Million Dollar Baby | 2004 film by Clint Eastwood | 86,021 (64.7×) | – | – | – |
+| WARM | Dirty Harry (film series) | American action film series | 28,226 (63.1×) | – | – | – ⚠ killed |
+| WARM | Letters from Iwo Jima | 2006 American film by Clint Eastwood | 27,698 (62.9×) | – | – | – |
+| WARM | American Sniper | 2014 film by Clint Eastwood | 47,792 (45.9×) | – | – | – |
+| WARM | Dirty Harry | 1971 film by Don Siegel | 53,195 (45.7×) | – | – | – |
 
 ## 3b. Blog only: whatreligionisinfo.com (people with a religion on Wikipedia)
 
 | Verdict | Topic | Religion (Wikipedia categories) | Article | Slot | Section |
 |---|---|---|---|---|---|
+| READY | Clint Eastwood | American atheists | what-religion-is-clint-eastwood | US 23:00 UTC | search |
 | NEEDS ARTICLE | Richard Portnow | Jewish American male actors | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Lauren Boebert | 21st-century evangelicals; American evangelicals; Christians from Colorado | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Simon Helberg | 20th-century American Jews; 21st-century American Jews; American Reform Jews | – | US 23:00 UTC | search |
+| NEEDS ARTICLE | Sondra Locke | Former Baptists | – | US 23:00 UTC | search |
+| NEEDS ARTICLE | Frances Fisher | American Ashkenazi Jews | – | US 23:00 UTC | search |
 | NEEDS ARTICLE | Amanda Bynes | 21st-century American Jews; Jewish American actresses; Jewish American film people | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | John McEntee (political aide) | American Roman Catholics | – | US 23:00 UTC | search |
 | NEEDS ARTICLE | Diego Maradona | Argentine Christian socialists; Argentine Roman Catholics; Catholic socialists | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Srinivasa Ramanujan | 20th-century Hindus; Indian Hindus | – | Asia 14:00 UTC | search |
-| NEEDS ARTICLE | Patrick Mahomes | African-American Christians; Christians from Texas | – | US 23:00 UTC | search |
-| READY | Nick Cannon | African-American Christians | what-religion-is-nick-cannon | US 23:00 UTC | search |
-| NEEDS ARTICLE | Nick Fuentes | 21st-century Roman Catholics; Alt-right Christians; American traditionalist Catholics | – | US 23:00 UTC | search |
-| READY | Bruce Willis | Former Lutherans | what-religion-is-bruce-willis | US 23:00 UTC | search |
-| NEEDS ARTICLE | Lily Collins | Jewish American actresses; Jewish English actresses | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Lewis Pullman | Jewish American male actors; Jews from California | – | US 23:00 UTC | youtube |
-| READY | Pedro Pascal | American agnostics; Chilean agnostics | what-religion-is-pedro-pascal | US 23:00 UTC | youtube |
+| READY | Morgan Freeman | African-American former atheists and agnostics; American Zoroastrians; American former atheists and agnostics | what-religion-is-morgan-freeman | US 23:00 UTC | search |
+| NEEDS ARTICLE | Eli Wallach | 21st-century American Jews; American Ashkenazi Jews; Jewish American male actors | – | US 23:00 UTC | search |
+| NEEDS ARTICLE | Brenda Lee | American performers of Christian music | – | US 23:00 UTC | search |
+| READY | Donald Trump | Former Presbyterians | what-religion-is-donald-trump | US 23:00 UTC | search |
+| READY | Robert Downey Jr. | 21st-century American Buddhists; 21st-century American Jews; Jewish American comedians | what-religion-is-robert-downey-jr | US 23:00 UTC | youtube |
 
 Religion comes from Wikipedia categories: read the cited sentence before writing or filming. Never guess.
