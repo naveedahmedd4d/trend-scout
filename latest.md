@@ -1,182 +1,172 @@
-# Trend report · 2026-12-29
+# Trend report · 2026-12-30
 
-Sources: Google Trends US/GB/IN/PK (ok) · Wikipedia top pages for 2026-12-28 · YouTube charts (ok).
+Sources: Google Trends US/GB/IN/PK (ok) · Wikipedia top pages for 2026-12-29 · YouTube charts (ok).
 Search HOT = Google Trends AND Wikipedia ≥3× normal. WARM = one of the two.
 
 ## Today's picks
-Notes: YouTube ok, Google Trends ok (but no topic matched a Google Trends row; all trend signals below come from Wikipedia spikes and YouTube charts). Only ONE US political figure (Marco Rubio) is in the report, so only he was checked.
+_Run notes: Google Trends ok, YouTube ok. Section 1 (Common) is empty today. Only one US political figure (Marco Rubio) appears in the report, so only he was checked; Fulgencio Batista is a historical figure and was rejected._
 
 ### E. Today's US Short
-**WINNER: Andy Garcia** (needs article)
-- Tests: (1) Wikipedia 48,845 views = 19.9x normal (one signal; not on YouTube/Google Trends today). Reason: one of five 49th Kennedy Center Honors honorees (with Paul Anka, David Mamet, Barbara Mandrell, David Foster); the CBS broadcast aired Dec 27. (2) Yes, widely known US name. (3) STATED, source opened. (4) Not a death or scandal.
-- Label: STATED. Quote: asked if he is a practicing Catholic, "I am Catholic." and "I practice my faith in a simple and private way." Catholic Register (ncregister.com, Tim Drake interview), 26 Apr 2012. https://www.ncregister.com/features/andy-garcia-fights-for-freedom-in-for-greater-glory
-- Hook: "Andy Garcia just got a Kennedy Center Honor. Here is the faith he says he practices 'in a simple and private way'."
-- Caveat: one trend signal only and a 2012 quote; the Short must say "has said" (2012), not claim anything newer.
+**WINNER: Daniel Radcliffe** · US 23:00 UTC
+- Test 1 (trending now): YouTube GB/Entertainment #8 (Harry Potter video, 8.76M views), Wikipedia 1.7x normal, and in the news after his SiriusXM interview (recorded Dec 17, widely reported Dec 22-28; Tribune, IBTimes) saying "I don't want to be Harry again", on top of the HBO Harry Potter series premiere on Dec 25. Two sources: YouTube and Wikipedia.
+- Test 2 (known in the US): yes, a global name.
+- Test 3: STATED. "I personally am agnostic leaning toward atheism… I don't expect there to be a God and an afterlife — I would be pleasantly surprised if there was." Fox News (Tyler McCarthy, Feb 8, 2019), quoting his New York Post interview. I opened the page. Wikipedia categories also list English Jews and agnostics.
+- Test 4: not a death or scandal.
+- Hook: "Daniel Radcliffe says he's 'agnostic leaning toward atheism', and he'd be pleasantly surprised if God existed."
+- Article: needs article.
 
-**RUNNER-UP: Daniel Radcliffe** (needs article)
-- Tests: (1) Wikipedia 32,480 views = 2.7x; on YouTube GB/Entertainment #5 (Harry Potter footage, 8.0M views); the HBO Harry Potter series premiered 25 Dec 2026 (he is not in it). Two signals. (2) Yes. (3) STATED. (4) Not a death or scandal.
-- Label: STATED. Quote: "It was while studying world religions around age 14 that I became an atheist." and "proud to be Jewish". Jewish Journal, 8 Oct 2013. https://jewishjournal.com/culture/arts/122219/daniel-radcliffe-turns-from-magic-to-murder-and-mayhem/ (also Attitude 2012 and a 2019 Fox News interview in search results, not opened.)
-- Hook: "Daniel Radcliffe, the original Harry Potter, has said he became an atheist at 14, yet is 'proud to be Jewish'."
-- Why runner-up, not winner: the Jewish Journal is a smaller outlet, and the quote is from 2013.
+**RUNNER-UP: Marco Rubio** · politician, neutral religion-only angle
+- Test 1: weak. He shows on the search list (US 23:00 slot), and a Deseret News piece dated Nov 18, 2026 covers his faith talk. I could not confirm today's trigger: reason unconfirmed.
+- Test 2: yes.
+- Test 3: STATED. "On the question of my religion, I'm a Roman Catholic… I enjoy my Catholic faith." ABC News, Apr 13, 2012, quoting CBS4 Miami (I opened it). Wikipedia (opened) also says he took first communion as a Catholic in 1984 after his family attended an LDS church in Las Vegas. Reports say he has also attended a Southern Baptist church (RNS, 2015/2026). Frame it as "a Catholic who has also worshipped in Mormon and Baptist churches".
+- Test 4: yes.
+- Hook: "Marco Rubio says 'I'm a Roman Catholic', yet he has also sat in Mormon and Baptist pews."
+- Article: needs article.
 
 ### A. Common: video + article
-- **Harry Potter (HBO TV series / film series)** · YouTube GB/Entertainment #5 (8.0M) + Wikipedia 7.0x · HBO series premiered Christmas Day 2026 (Dominic McLaughlin, Arabella Stanton, Alastair Stout; renewed for season 2). Religion angle: use Daniel Radcliffe (D). No Wikipedia/Google match for any other common topic.
+none today
 
 ### B. YouTube only: video
-- **Brad Pitt** · US/Film #15 (11.9M) · The Further Mis-Adventures of Cliff Booth reached Netflix 23 Dec; Pitt praised as MVP.
-- **Daniel Radcliffe** · GB/Entertainment #5 · Harry Potter series premiere (see E).
-- **Travis Scott** · US/Music #2 (13.0M) · reason unconfirmed.
-- **Michael Bublé** · US/Music #19 · reason unconfirmed.
-- **Shah Rukh Khan** (missed by the script) · IN/Entertainment: "Daddy Cool" dance clips (261M and 106M views) plus a "King" trailer clip · reason: viral edits and the King film buzz, unconfirmed.
+- **Daniel Radcliffe / Harry Potter** · GB Entertainment #8 (8.76M views) · HBO Harry Potter premiere Dec 25 and his "won't play Harry again" interview. Also in D.
+- **Brad Pitt** (with Elizabeth Debicki, Scott Caan) · US Film #23 (12M views) · Netflix premiere of The Further Mis-Adventures of Cliff Booth on Dec 23 (IMAX release Nov 25).
+- **Cristiano Ronaldo** · GB Sports #9 · honoured with The Greatest award at the Globe Soccer Awards in Dubai. Article already exists.
+- **Travis Scott** · US Music #3 (14.3M views) · reason unconfirmed.
+- **Shah Rukh Khan** · several IN dance and trailer clips (the largest has 261M views) · reason unconfirmed (clips tied to his King film). Check the clip rights before use.
 
 ### C. Hot Topics Magazine: articles
-1. **Kennedy Center Honors 2026: Barbara Mandrell, Paul Anka, David Mamet, Andy Garcia, David Foster** · "Why the 49th Honors (broadcast on CBS Dec 27) is lighting up Wikipedia" (Mandrell 69x, Anka 39x, Mamet 37x, Garcia 20x). Politically charged (Trump presented the medallions at the Oval Office, ceremony held at the Capital One Arena as the Kennedy Center is shut): keep neutral.
-2. **Barbara Mandrell** · "Country queen back in the spotlight after the Honors: she has not sung outside church since 1997". Source: Taste of Country.
-3. **Paul Anka** · "Paul Anka politely corrects Trump on his own song title at the Honors". Source: CP24, 8 Dec.
-4. **The Further Mis-Adventures of Cliff Booth** · "Brad Pitt returns on Netflix, and the AI lip-sync row follows" (Fincher: "Well, it exists").
-5. **Harry Potter HBO series** · "New Harry, Hermione and Ron: the Christmas Day premiere and what Radcliffe said". Season 2 already ordered.
-6. **Irandu Vaanam** (Vishnu Vishal, Mamitha Baiju) · Tamil romantic fantasy; the release date is unclear (Oct 23 vs Dec 25 listing), reason unconfirmed.
-7. **Bel Powley** · Wikipedia 30x · reason unconfirmed.
-8. **Katharine McPhee** · 20x · reason unconfirmed.
-9. **Ethel Cain** · 8x · reason unconfirmed.
-10. **Kit Harington / Nick Frost / John Lithgow** (Wikipedia spikes of 7x, 6.6x, 6.7x, possibly tied to Christmas TV or Harry Potter casting) · reason unconfirmed.
-(Skip Paapa Essiedu and Ashley Park: flagged "murder(s)" probably only from their roles/credits, so check before using.)
+1. **Harry Potter HBO series / Dominic McLaughlin** · "Dominic McLaughlin's Harry gets the praise as critics split on HBO's Christmas Day premiere." Why: the series premiered Dec 25. Reviews are mixed, with praise for the young cast (IBTimes, Variety Australia). McLaughlin's Wikipedia views are 8.5x normal.
+2. **Daniel Radcliffe** · "Why Daniel Radcliffe says he'll never be Harry Potter again." Why: SiriusXM interview. He also said he has never watched Cursed Child.
+3. **The Further Mis-Adventures of Cliff Booth** · "Brad Pitt's Cliff Booth is back: what Fincher and Tarantino's Netflix sequel gets right." Why: Netflix premiere Dec 23 (Netflix Tudum).
+4. **Ethel Cain vs Lana Del Rey** · "Ethel Cain answers Lana Del Rey's leaked 'All About Ethel' track." Why: the leak surfaced Dec 27, and Cain replied on Tumblr Dec 28 (PinkNews, Complex). Her Wikipedia views are 6.4x normal. ⚠ celebrity feud; keep it factual.
+5. **Zac Brown and Kendra Scott split** · "Zac Brown and Kendra Scott separate seven months after their wedding." Why: TMZ broke it Dec 28 (Whiskey Riff, Entertainment Now). Zac Brown's Wikipedia views are 95x normal. ⚠ AdSense-sensitive (divorce), so keep it neutral.
+6. **Irandu Vaanam** · "Irandu Vaanam: what to know about the Vishnu Vishal and Mamitha Baiju fantasy romance." Why: Christmas Day release (Hollywood Reporter India). Dulquer Salmaan's link to the film is unconfirmed.
+7. **Globe Soccer Awards 2026** · "Mbappé wins Best Player; Ronaldo gets The Greatest award." Why: ceremony in Dubai (Khaleej Times, Goal).
+8. **Digger (Tom Cruise / Iñárritu)** · "Why critics are split on Tom Cruise's Digger." Reason for today's spike unconfirmed. The film opened in October with mixed reviews.
+9. **1 in 8 Billion** · "The free life simulator that is making people cry." Why: it has gone viral as a browser life sim. Wikipedia views are 353x normal.
+10. **Rebecca Ferguson / Silo** · Google Trends US headline: an Apple TV sci-fi series ends in 2027. I did not search it, so treat it as unconfirmed.
+- Optional obituary: **Eve Brenner**, voice of the Mouse Queen in The Great Mouse Detective, died Dec 13 aged 101 (Wikipedia views 1,470x normal). ⚠ death story, AdSense-sensitive, so run it only as a short tribute.
 
 ### D. Celebrity Religions: Shorts and articles (verified)
-- **Andy Garcia** · US winner · Kennedy Center Honors · STATED · "I am Catholic." / "I practice my faith in a simple and private way." · Catholic Register 2012 · https://www.ncregister.com/features/andy-garcia-fights-for-freedom-in-for-greater-glory · needs article
-- **Daniel Radcliffe** · runner-up · Harry Potter series premiere · STATED · "It was while studying world religions around age 14 that I became an atheist." · Jewish Journal 2013 · URL above · needs article
-- **Marco Rubio** (politician; neutral) · not a trend spike today (not in the Wikipedia surge data) · CITED: Wikipedia says he attended the LDS church from about age 8-11, received first communion as a Catholic in 1984, was confirmed, and now belongs to the Catholic Church [refs 21, 22] (page read only to the first 100k characters). Also STATED: "On the question of my religion, I'm a Roman Catholic... baptized and confirmed, and we go to church on Sundays" (CBS4 Miami interview as quoted in search results, not opened; pre-2026) and a 2016 EWTN interview ("fully, theologically, doctrinally aligned with the Roman Catholic Church", as reported by search, not opened). Use only the Wikipedia sentence unless the interview is opened. Needs article.
-- **Brad Pitt** · YouTube US Film #15 · STATED (via search snippets, outlet pages not opened): GQ, Sept 2019, "I cling to religion" / "we're all connected"; earlier he called himself an atheist, then told THR (2012) he oscillates between agnosticism and atheism; raised Southern Baptist. Because his position has shifted, a Short is ok only as "his faith has changed". Open the GQ piece before filming. Needs article.
-- **Michael Bublé** · US/Music #19 · STATED via search snippets (not opened): Guardian 2023 said he would not call himself "a God-fearing Christian", is not religious in an organised way; 2025 Diary of a CEO says faith matters more than wealth; Dec 2025 Vatican visit: "When I hear music, I hear the voice of God." Mixed, so open the sources before using. Needs article.
-- **Jack Black** · not a trend today (listed in section 3b; article exists: what-religion-is-jack-black). Search says "kind of an atheist" (NPR), raised Jewish. Not opened, no Short needed today. Article exists.
-- **Paul Anka** / **David Mamet** / **Ethel Cain** / **Nick Frost** (Honors or Wikipedia spikes): Wikipedia categories only (Middle Eastern Christians; Reform Jew; Former Baptists; atheist, former Catholic), no opened level-2 source. Ethel Cain: search shows a 2021 interview saying she still considers herself Southern Baptist, a 2022 Tumblr post saying she is not a Christian, and a 2023 Rolling Stone interview about her family leaving the church. Conflicting, so not usable yet.
-- **Travis Scott** · NOT STATED · web searched: "Travis Scott OR Michael Bublé religion faith God interview" (only a "man of God" remark, reported by AceShowbiz, not a major outlet). Angle "has never really detailed his faith" is weak; not worth a Short.
-- US politics check: only Rubio was in the report; no other US political figure appears, so only one was checked.
-- Web searched, UPBRINGING/NOT STATED notes: Ethel Cain "religion Baptist interview faith" (upbringing: Southern Baptist, conflicting later statements); Brad Pitt "religion interview faith God"; Daniel Radcliffe "religion interview atheist Jewish"; Andy Garcia "faith Catholic interview God"; Jack Black "religion interview Jewish atheist God".
+- **Daniel Radcliffe** · US slot · trending for the Harry Potter series and his interview · **STATED** · "I personally am agnostic leaning toward atheism… I would be pleasantly surprised if there was [a God]." · Fox News, 2019, https://www.foxnews.com/entertainment/daniel-radcliffe-admits-he-would-be-pleasantly-surprised-if-there-was-a-god-despite-new-role-as-an-angel · needs article. Not in COMMON.
+- **Marco Rubio** · politician · reason unconfirmed (Deseret News faith piece, Nov 2026) · **STATED** · "On the question of my religion, I'm a Roman Catholic." · ABC News, 2012, https://abcnews.com/blogs/politics/2012/04/marco-rubio-a-catholic-remembers-little-of-his-time-in-the-mormon-church · needs article.
+- **Ethel Cain** · feud news and the "Punish II" single · **CITED** · Wikipedia says that in a 2021 interview she still identified as Southern Baptist ("God always has and always will be a huge part of my life"), then in a 2022 Tumblr post said she does not consider herself a Christian. · Rolling Stone, 2023, says her family left the church. Her stance has shifted, so use "raised Southern Baptist, has since distanced herself", not a current faith. · needs article. Also in C (#4).
+- **Cristiano Ronaldo** · Globe Soccer Awards, YouTube · **UPBRINGING / CITED** · Catholic per Wikipedia categories. Own words: "When you help other people, God will give you double" (ESPN 2020, seen only via O Clarim, a secondary source). I did not open Wikipedia's sentence, so open it before filming. · article ready: cristiano-ronaldo-religion.
+- **Brad Pitt** · Cliff Booth premiere · **UPBRINGING** · "We grew up in First Baptist" and "I cling to religion" (GQ 2017 and 2019, seen only in search snippets, not opened). Frame: "raised in a strict Baptist church, later called himself agnostic". Do not claim a current faith. Search checked: "Brad Pitt religion interview faith God GQ". needs article.
+- **Travis Scott** · **NOT STATED** (no formal affiliation). Only "I'm a man of God" (Breakfast Club, 2018, via Highsnobiety), made while defending himself over Astroworld. Not worth a Short, because the Astroworld tie is AdSense-sensitive. web searched: "Travis Scott religion faith God interview".
+
+Web search notes for UPBRINGING / NOT STATED names: "Brad Pitt religion interview faith God GQ"; "Travis Scott religion faith God interview"; "Cristiano Ronaldo religion Catholic interview faith God".
 
 ### Rejected
-- **Clint Eastwood** · died 22 Dec 2026 (age 96), trending because of his death.
-- **Barbara Mandrell, Paul Anka, David Mamet** · no opened level-2 religion source today (Mamet and Anka only have Wikipedia categories); Honors news is fine for Hot Topics.
-- **T-Series, Digga D, Hurricane Wisdom, Fredo Bang, Kodak Black, YoungBoy NBA, YTB Fatt, Meek Mill** · music/rap names with flags or no verifiable religion; Digga D was flagged "sentenced", so skip.
-- **Dominic McLaughlin (Harry Potter), Arabella Stanton (b. 2014), Lox Pratt (b. 2011)** · minors.
-- **Paapa Essiedu, Ashley Park** · "murder(s)" flag; likely only film roles, but unchecked, so not used.
-- **Fulgencio Batista, Elvis Presley, Samantha Morton, Druski, Trevor Lawrence, Emma Watson** · no trend reason today (Emma Watson, Jack Black and Trevor Lawrence already have articles).
-- **Once Upon a Time in Hollywood / Aniceto Molina** · flagged "died/murders" or deceased.
-
+- Clint Eastwood: died Dec 22, 2026, a death story. His article already exists.
+- Eve Brenner, Mazzy Star / Hope Sandoval: death or obituary coverage. I found no Dec 2026 news for Mazzy Star, so the reason is unconfirmed.
+- T-Series: ⚠ murder tie. Digga D: ⚠ sentenced.
+- Once Upon a Time in Hollywood: ⚠ murders. Reject as a religion topic.
+- Fulgencio Batista: historical figure with no current trend.
+- Scott Caan: no Wikipedia trend (0.7x), only a cast listing. Not checked further.
+- Sam Altman: already has an article, with no trend today.
+- Zac Brown: trending for a split, so no religion Short.
+- Rhys Ifans: no Dec 2026 news found. Search was thin and unconfirmed.
+- Anonymous viral clips (filter games, baby elephant, Quran-recitation edits, etc.): not people or shows.
 
 ## 1. Common: trending on YouTube AND in search → video + article
 
 | Search | Topic | What | Wikipedia (×normal) | Google Trends | YouTube | Why trending |
 |---|---|---|---|---|---|---|
-| WARM | Harry Potter (TV series) | HBO fantasy television series | 280,379 (7.0×) | – | 8,019,672 views · GB/Entertainment#5 | – |
-| WARM | Harry Potter (film series) | Fantasy film series | 37,428 (3.6×) | – | 8,019,672 views · GB/Entertainment#5 | – |
+| – | none today | | | | | |
 
 ## 2. YouTube only → video
 
 | Search | Topic | What | Wikipedia (×normal) | Google Trends | YouTube | Why trending |
 |---|---|---|---|---|---|---|
-| – | T-Series (company) | Indian record label and film studio | 549 (1.0×) | – | 73,302,496 views · PK/Music#25 | – ⚠ murdered |
-| – | Clint Eastwood | American actor and filmmaker (1930–2026) | 158,181 (0.7×) | – | 8,417,299 views · US/Entertainment#13 | – |
-| – | Fuerza Regida | American regional Mexican band | 275 (1.0×) | – | 20,298,221 views · US/Music#9 | – |
-| – | The Further Mis-Adventures of Cliff Booth | 2026 film by David Fincher | 150,658 (1.0×) | – | 15,528,778 views · US/Entertainment#9 | – |
-| – | Daniel Radcliffe | English actor (born 1989) | 32,480 (2.7×) | – | 8,019,672 views · GB/Entertainment#5 | – |
-| – | Digga D | British rapper (born 2000) | 275 (1.4×) | – | 1,069,989 views · GB/Music#1 | – ⚠ sentenced |
-| – | Hurricane Wisdom | American rapper (born 2004) | 85 (1.4×) | – | 327,654 views · US/Music#22 | – |
-| – | Elizabeth Debicki | Australian actress (born 1990) | 83,371 (1.3×) | – | 11,885,293 views · US/Film#15 | – |
-| – | Once Upon a Time in Hollywood | 2019 film by Quentin Tarantino | 38,617 (1.3×) | – | 11,885,293 views · US/Film#15 | – ⚠ died, murders |
-| – | Brad Pitt | American actor (born 1963) | 37,780 (1.2×) | – | 11,885,293 views · US/Film#15 | – |
-| – | Meek Mill | American rapper (born 1987) | 657 (1.2×) | – | 1,093,068 views · US/Music#6 | – |
-| – | Scott Caan | American actor (born 1976) | 39,021 (1.2×) | – | 11,885,293 views · US/Film#15 | – |
-| – | Victony | Nigerian singer and rapper | 80 (1.1×) | – | 2,190,649 views · GB/Music#6 | – |
-| – | Kodak Black | American rapper (born 1997) | 1,245 (1.0×) | – | 6,717,999 views · US/Music#5 | – |
-| – | Marshmello | American DJ (born 1992) | 523 (1.0×) | – | 2,161,083 views · US/Music#18 | – |
-| – | Travis Scott | American rapper (born 1991) | 5,019 (1.0×) | – | 12,970,895 views · US/Music#2 | – |
-| – | YoungBoy Never Broke Again | American rapper (born 1999) | 1,566 (1.0×) | – | 10,476,788 views · US/Music#4 | – |
-| – | YTB Fatt | American rapper (born 2001) | 72 (0.8×) | – | 1,874,431 views · US/Music#8 | – |
-| – | Fredo Bang | American rapper (born 1999) | 116 (0.7×) | – | 1,213,668 views · US/Music#12 | – |
-| – | Michael Bublé | Canadian singer (born 1975) | 3,683 (0.7×) | – | 1,307,857 views · US/Music#19 | – |
-| – | Universal Music India | Indian record label; imprint of Universal Mus | 31 (0.6×) | – | 9,117,292 views · IN/Music#23 | – |
-| – | Aniceto Molina | Colombian musician (1939–2015) | 21 (0.4×) | – | 1,828,739 views · US/Music#21 | – |
-| – | GRM Daily | UK urban music outlet | 9 (0.2×) | – | 132,067 views · GB/Music#5 | – |
+| – | Harry Potter (film series) | Fantasy film series | 34,166 (1.5×) | – | 8,757,113 views · GB/Entertainment#8 | – |
+| – | Harry Potter (TV series) | HBO fantasy television series | 205,443 (1.2×) | – | 8,757,113 views · GB/Entertainment#8 | – |
+| – | T-Series (company) | Indian record label and film studio | 570 (1.0×) | – | 10,864,588 views · IN/Music#7 | – ⚠ murdered |
+| – | Clint Eastwood | American actor and filmmaker (1930–2026) | 164,781 (0.7×) | – | 11,471,193 views · US/Entertainment#9 | – |
+| – | Travis Scott | American rapper (born 1991) | 5,471 (1.1×) | – | 14,262,853 views · US/Music#3 | – |
+| – | Fuerza Regida | American regional Mexican band | 232 (0.9×) | – | 22,141,205 views · US/Music#10 | – |
+| – | The Further Mis-Adventures of Cliff Booth | 2026 film by David Fincher | 116,880 (0.7×) | – | 17,609,446 views · US/Entertainment#13 | – |
+| – | Digga D | British rapper (born 2000) | 513 (2.2×) | – | 1,182,806 views · GB/Music#1 | – ⚠ sentenced |
+| – | Daniel Radcliffe | English actor (born 1989) | 30,525 (1.7×) | – | 8,757,113 views · GB/Entertainment#8 | – |
+| – | Harrdy Sandhu | Indian singer and actor (born 1986) | 388 (1.6×) | – | 9,009,527 views · PK/Music#24 | – |
+| – | Cristiano Ronaldo | Portuguese footballer (born 1985) | 27,864 (1.4×) | – | 1,679,272 views · GB/Sports#9 | – |
+| – | Victony | Nigerian singer and rapper | 99 (1.3×) | – | 2,879,616 views · GB/Music#6 | – |
+| – | Hurricane Wisdom | American rapper (born 2004) | 69 (1.1×) | – | 399,651 views · US/Music#16 | – |
+| – | Karan Aujla | Indian singer and rapper (born 1997) | 799 (1.1×) | – | 32,866,455 views · GB/Music#11 | – |
+| – | Kodak Black | American rapper (born 1997) | 1,313 (1.1×) | – | 7,089,960 views · US/Music#5 | – |
+| – | Marshmello | American DJ (born 1992) | 569 (1.1×) | – | 2,224,083 views · US/Music#24 | – |
+| – | YoungBoy Never Broke Again | American rapper (born 1999) | 1,637 (1.1×) | – | 10,803,355 views · US/Music#4 | – |
+| – | Meek Mill | American rapper (born 1987) | 597 (1.0×) | – | 1,243,855 views · US/Music#6 | – |
+| – | Natanael Cano | Mexican rapper (born 2001) | 83 (1.0×) | – | 18,499,665 views · US/Music#12 | – |
+| – | Once Upon a Time in Hollywood | 2019 film by Quentin Tarantino | 33,050 (0.9×) | – | 12,054,789 views · US/Film#23 | – ⚠ died, murders |
+| – | Brad Pitt | American actor (born 1963) | 31,190 (0.8×) | – | 12,054,789 views · US/Film#23 | – |
+| – | Elizabeth Debicki | Australian actress (born 1990) | 66,474 (0.8×) | – | 12,054,789 views · US/Film#23 | – |
+| – | YTB Fatt | American rapper (born 2001) | 73 (0.8×) | – | 2,017,665 views · US/Music#8 | – |
+| – | Scott Caan | American actor (born 1976) | 29,386 (0.7×) | – | 12,054,789 views · US/Film#23 | – |
+| – | Clave Especial | Regional Mexican band | 23 (0.5×) | – | 7,318,680 views · US/Music#1 | – |
+| – | GRM Daily | UK urban music outlet | 11 (0.2×) | – | 151,117 views · GB/Music#5 | – |
+| – | Shani Arshad | Pakistani film and TV musician | 9 (0.2×) | – | 555,508 views · PK/Music#23 | – |
 
 ### Top trending videos with no matched topic (read for names the script missed)
 
-- 261,530,367 · IN/Entertainment#10 · ShahRukh Khan Cool Trending Dance performance | Daddy Cool Song #srk #king #shorts #viralv — Trendy Dance7
-- 153,319,854 · IN/Entertainment#2 · "Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp — Doxwine EditZ
-- 124,008,631 · IN/Entertainment#4 · #filtergame — Emily Brown
-- 105,939,260 · IN/Film#20 · Daddy Cool (King Version) Shah Rukh Khan | Kareena |#king #daddycool #shorts #dance #ytsho — Learn With Shrinika
-- 102,751,088 · IN/Entertainment#9 · Merry Christmas 🎁 #shorts #funny #christmas — Dean prin
-- 96,277,129 · IN/Film#25 · This is what happens when you steal Christmas #Grinch #Christmas #Shorts — WrongTimelineTV
-- 82,059,538 · IN/Entertainment#1 · Badmash Dog Part 1 😂 Shouk Hai Mujhe Badmashi Ka | Part 2 Coming Soon #shorts — MOHIT LOUR
-- 76,821,038 · IN/Entertainment#5 · The pup had to swim back twice — baby elephant dunked him, and mama elephant did it again😂 — Laughter YMH
-- 72,588,161 · US/Film#18 · PoV winter 😂 — Mikikalafe
-- 66,173,900 · IN/Entertainment#6 · Raat 11 Baje, Koi Peecha Kar Raha Hai: Ghar Jaoge? #shorts — Kaagaz Lab
-- 62,972,659 · IN/Film#4 · unstoppable aura 🫡 — CRZ FF
-- 56,021,717 · US/Entertainment#4 · Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane — Yuwaedit
-- 55,793,753 · IN/Entertainment#25 · The ultimate superpower unlocked🔓 #haslebhayi — Hasle bhayi
-- 55,628,315 · IN/Entertainment#7 · What Happened to Simran?👀|Simranshorts| #shorts #school #funny #comedy #viral #sad #fyp #l —  Simran shorts
-- 53,410,673 · IN/Entertainment#15 · Best Clip🍁 #GenEdit #MovieEdits #uk  #Entertainment #ViralShorts #TrendingShorts #MovieSce — GEN EDIT 🍁
-- 50,885,792 · IN/Entertainment#16 · Trust issue part.2 😹 — HASI🦇
-- 49,023,809 · PK/Entertainment#20 · Surah Al-Fatiha✨💞 Prayer for Guidance #quranshorts #surahalfatiha #quran #shortfeed #short — A-J-Explain shorts 
-- 45,608,421 · PK/Film#19 · Saari Duniya Jalaa DengeExtended Full Song Ranbir K,Anil K,Bobby DSandeepB Praak,JaaniBhus — Crazy Fun Nonstop
-- 44,685,600 · IN/Entertainment#14 · Scooter ki ladai ke baad car mein hua emotional twist🥺🚗 — Time To Fun
-- 44,056,856 · IN/Entertainment#18 · Shahrukh Khan #SRK #miljaae #king #shahrukhkhan #kingtrailer #kahinjotumiljaae #trending # — Gaurav Bhandari
-- 43,765,057 · IN/Entertainment#13 · Wait 😍 #comedy #comedyforever #cutebaby #comedymove #funny #love #viralvideo #baby #prank  — Susmita Das
-- 43,636,375 · US/Entertainment#2 · Holy Comeback 🥶🥶 — Speededitshorts
-- 43,122,086 · IN/Entertainment#12 · Merry Christmas everyone🎅🏻🎄😂#funny #comedy #christmas #shorts #koushalmonga — Koushal Monga
-- 42,385,061 · GB/Entertainment#4 · Asking Thor for a picture be like.. — MrBeast Clips
-- 42,218,754 · US/Entertainment#1 · Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #frisc — FROM ZERO REBORN
+- 261,545,981 · IN/Entertainment#14 · ShahRukh Khan Cool Trending Dance performance | Daddy Cool Song #srk #king #shorts #viralv — Trendy Dance7
+- 154,887,518 · IN/Entertainment#3 · "Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp — Doxwine EditZ
+- 125,260,311 · IN/Entertainment#5 · #filtergame — Emily Brown
+- 104,111,793 · IN/Entertainment#12 · Merry Christmas 🎁 #shorts #funny #christmas — Dean prin
+- 96,541,498 · IN/Entertainment#4 · The pup had to swim back twice — baby elephant dunked him, and mama elephant did it again😂 — Laughter YMH
+- 83,198,818 · IN/Entertainment#2 · Badmash Dog Part 1 😂 Shouk Hai Mujhe Badmashi Ka | Part 2 Coming Soon #shorts — MOHIT LOUR
+- 80,245,827 · IN/Entertainment#1 · ₹5000 दूँगा बस Number Plate मत धोना! 🤯 Car pressure Washer #shorts — Tech Master
+- 74,999,155 · GB/Film#24 · PoV winter 😂 — Mikikalafe
+- 66,346,488 · IN/Entertainment#8 · Raat 11 Baje, Koi Peecha Kar Raha Hai: Ghar Jaoge? #shorts — Kaagaz Lab
+- 65,202,255 · IN/Entertainment#6 · Wait 😍 #comedy #comedyforever #cutebaby #comedymove #funny #love #viralvideo #baby #prank  — Susmita Das
+- 63,482,771 · IN/Film#7 · unstoppable aura 🫡 — CRZ FF
+- 59,597,941 · IN/Film#20 · The ultimate superpower unlocked🔓 #haslebhayi — Hasle bhayi
+- 58,149,865 · US/Entertainment#10 · Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane — Yuwaedit
+- 56,732,592 · IN/Entertainment#18 · Trust issue part.2 😹 — HASI🦇
+- 56,436,205 · IN/Entertainment#9 · What Happened to Simran?👀|Simranshorts| #shorts #school #funny #comedy #viral #sad #fyp #l —  Simran shorts
+- 54,056,337 · IN/Entertainment#19 · Best Clip🍁 #GenEdit #MovieEdits #uk  #Entertainment #ViralShorts #TrendingShorts #MovieSce — GEN EDIT 🍁
+- 53,185,753 · IN/Entertainment#13 · Scooter ki ladai ke baad car mein hua emotional twist🥺🚗 — Time To Fun
+- 48,908,143 · IN/Entertainment#7 · 😲😜 Surah Al-Fatiha✨💞 Prayer for Guidance🍓 #quranshorts #shortfeed #shorts — 𝑨𝒎𝒂𝒏𝑷𝒍𝒂𝒚𝒛𝒛
+- 44,625,499 · IN/Entertainment#22 · Anna Balloon Se Ye Kia Bna Diya — Koko & Golu
+- 44,375,320 · US/Entertainment#6 · Holy Comeback 🥶🥶 — Speededitshorts
+- 44,308,562 · GB/Entertainment#18 · The way she shock hands with only the teachers she liked and ignored the rest 😭 #graduatio — Royal step 
+- 44,068,073 · IN/Entertainment#21 · Shahrukh Khan #SRK #miljaae #king #shahrukhkhan #kingtrailer #kahinjotumiljaae #trending # — Gaurav Bhandari
+- 43,574,718 · GB/Entertainment#13 · Asking Thor for a picture be like.. — MrBeast Clips
+- 43,380,684 · IN/Entertainment#15 · Merry Christmas everyone🎅🏻🎄😂#funny #comedy #christmas #shorts #koushalmonga — Koushal Monga
+- 43,257,954 · US/Entertainment#1 · Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #frisc — FROM ZERO REBORN
 
 ## 3a. Blog only: Hot Topics Magazine (entertainment and pop culture search trends)
 
 | Search | Topic | What | Wikipedia (×normal) | Google Trends | YouTube | Why trending |
 |---|---|---|---|---|---|---|
-| WARM | Barbara Mandrell | American country music singer (born 1948) | 69,236 (69.1×) | – | – | – |
-| WARM | Paul Anka | Canadian and American singer and actor (born  | 101,907 (39.3×) | – | – | – |
-| WARM | David Mamet | American playwright, author, and filmmaker (b | 48,023 (37.2×) | – | – | – |
-| WARM | Irandu Vaanam | 2026 film directed by Ram Kumar | 150,517 (36.7×) | – | – | – |
-| WARM | Bel Powley | British actress (born 1992) | 89,321 (30.1×) | – | – | – |
-| WARM | Ruhani Sharma | Indian actress | 26,240 (28.6×) | – | – | – |
-| WARM | Dominic McLaughlin | British actor | 99,237 (23.6×) | – | – | – |
-| WARM | Daniel Rigby | English actor and comedian (born 1982) | 38,154 (23.0×) | – | – | – |
-| WARM | Juliet Mills | English actress (born 1941) | 26,006 (22.3×) | – | – | – |
-| WARM | Katharine McPhee | American singer and actress (born 1984) | 35,802 (20.1×) | – | – | – |
-| WARM | Andy Garcia | American actor (born 1956) | 48,845 (19.9×) | – | – | – |
-| WARM | Aakasamlo Oka Tara | 2026 Indian film by Pavan Sadineni | 138,456 (17.4×) | – | – | – |
-| WARM | Lox Pratt | English actor (born 2011) | 70,162 (9.5×) | – | – | – |
-| WARM | Dulquer Salmaan | Indian actor, playback singer and producer (b | 34,546 (9.4×) | – | – | – |
-| WARM | Paapa Essiedu | British actor (born 1990) | 73,070 (9.1×) | – | – | – ⚠ murder |
-| WARM | Arabella Stanton | British actress (born 2014) | 80,704 (8.3×) | – | – | – |
-| WARM | Janet McTeer | English actress (born 1961) | 58,923 (8.2×) | – | – | – |
-| WARM | Ethel Cain | American singer-songwriter (born 1998) | 31,297 (8.0×) | – | – | – |
-| WARM | Katherine Parkinson | English actor | 31,610 (7.3×) | – | – | – |
-| WARM | Mamitha Baiju | Indian actress (born 2001) | 33,491 (7.2×) | – | – | – |
-| WARM | Kit Harington | English actor (born 1986) | 34,500 (7.1×) | – | – | – |
-| WARM | John Lithgow | American actor (born 1945) | 69,375 (6.7×) | – | – | – |
-| WARM | Nick Frost | English actor, comedian and screenwriter (bor | 56,510 (6.6×) | – | – | – |
-| WARM | Philippine Leroy-Beaulieu | French actress (born 1963) | 25,808 (6.0×) | – | – | – |
-| WARM | Ashley Park (actress) | American actress and musician (born 1991) | 35,026 (4.2×) | – | – | – ⚠ murders |
+| WARM | Eve Brenner | American actress (1925–2026) | 94,081 (1470.0×) | – | – | – |
+| WARM | 1 in 8 Billion | 2026 video game | 30,403 (353.5×) | – | – | – |
+| WARM | Globe Soccer Awards | Annual association football award | 25,671 (108.5×) | – | – | – |
+| WARM | Zac Brown | American singer (born 1978) | 47,333 (95.5×) | – | – | – |
+| WARM | Mazzy Star | American alternative rock band | 73,737 (42.7×) | – | – | – ⚠ died |
+| WARM | Hope Sandoval | American singer (born 1966) | 48,724 (21.7×) | – | – | – |
+| WARM | Dominic McLaughlin | British actor | 75,679 (8.5×) | – | – | – |
+| WARM | Rhys Ifans | Welsh actor and musician (born 1967) | 25,992 (6.6×) | – | – | – |
+| WARM | Ethel Cain | American singer-songwriter (born 1998) | 27,692 (6.4×) | – | – | – |
+| WARM | Irandu Vaanam | 2026 film directed by Ram Kumar | 157,633 (5.0×) | – | – | – |
+| WARM | Dulquer Salmaan | Indian actor, playback singer and producer (b | 34,090 (4.3×) | – | – | – |
+| WARM | Mamitha Baiju | Indian actress (born 2001) | 37,918 (4.1×) | – | – | – |
+| WARM | Vishnu Vishal | Indian actor and film producer (born 1984) | 26,473 (4.0×) | – | – | – |
+| WARM | Digger (2026 film) | Film by Alejandro G. Iñárritu | 32,535 (3.5×) | – | – | – |
+| WARM | PlayStation 5 | Home video game console by Sony | 3,508 (1.0×) | GB 200+ | – | 2027 video games: Resident Evil and Fable among ones to watch |
+| WARM | EastEnders | British television soap opera (1985–present) | 2,068 (0.9×) | GB 100+ | – | Sir Tony Robinson to join EastEnders for special appearance |
+| WARM | Rebecca Ferguson | Swedish actress (born 1983) | 18,361 (0.9×) | US 200+ | – | One of Apple TV’s Most-Watched Sci-Fi Series Officially Ends in 2027 |
 
 ## 3b. Blog only: whatreligionisinfo.com (people with a religion on Wikipedia)
 
 | Verdict | Topic | Religion (Wikipedia categories) | Article | Slot | Section |
 |---|---|---|---|---|---|
-| NEEDS ARTICLE | Paul Anka | Middle Eastern Christians | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | David Mamet | 20th-century American Jews; 21st-century American Jews; American Reform Jews | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Bel Powley | Jewish English actresses | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Andy Garcia | 20th-century Roman Catholics; 21st-century Roman Catholics; American Roman Catholics | – | US 23:00 UTC | search |
-| READY | Trevor Lawrence | Baptists from Georgia (U.S. state) | trevor-lawrence-religion | US 23:00 UTC | search |
 | NEEDS ARTICLE | Fulgencio Batista | Cuban Roman Catholics | – | US 23:00 UTC | search |
 | NEEDS ARTICLE | Marco Rubio | 21st-century Roman Catholics; American Roman Catholic writers; Catholic politicians from Florida | – | US 23:00 UTC | search |
 | NEEDS ARTICLE | Ethel Cain | Former Baptists | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Nick Frost | English atheists; Former Roman Catholics | – | US 23:00 UTC | search |
-| READY | Emma Watson | Buddhist feminists; English Buddhists | what-religion-is-emma-watson | US 23:00 UTC | search |
-| NEEDS ARTICLE | Elvis Presley | American performers of Christian music; Pentecostals from Mississippi; Pentecostals from Tennessee | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Druski | 21st-century Roman Catholics; African-American Catholics; American Roman Catholics | – | US 23:00 UTC | search |
-| NEEDS ARTICLE | Samantha Morton | English Roman Catholics | – | US 23:00 UTC | search |
-| READY | Jack Black | 20th-century American Jews; 21st-century American Jews; American atheists | what-religion-is-jack-black | US 23:00 UTC | search |
+| READY | Sam Altman | 21st-century American Jews; Gay Jews; Jewish American people in California politics | sam-altman-religion | Asia 14:00 UTC | search |
 | READY | Clint Eastwood | American atheists | what-religion-is-clint-eastwood | US 23:00 UTC | youtube |
 | NEEDS ARTICLE | Daniel Radcliffe | 20th-century English Jews; 21st-century English Jews; English agnostics | – | US 23:00 UTC | youtube |
+| READY | Cristiano Ronaldo | 20th-century Roman Catholics; 21st-century Roman Catholics; Portuguese Roman Catholics | cristiano-ronaldo-religion | US 23:00 UTC | youtube |
 | NEEDS ARTICLE | Scott Caan | 21st-century American Jews; American Ashkenazi Jews; Jewish American male actors | – | US 23:00 UTC | youtube |
 
 Religion comes from Wikipedia categories: read the cited sentence before writing or filming. Never guess.
