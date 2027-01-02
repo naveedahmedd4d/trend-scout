@@ -1,0 +1,3593 @@
+{
+ "generated_utc": "2027-01-02T07:15+00:00",
+ "wiki_day": "2027-01-01",
+ "google_trends_ok": true,
+ "youtube_ok": true,
+ "topics": [
+  {
+   "name": "Louie Pérez",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American musician and songwriter (1953–2026)",
+   "search": "WARM",
+   "wiki_views": 38830,
+   "wiki_ratio": 776.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Arthur Sales (footballer, born 2002)",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "Brazilian footballer (2002–2027)",
+   "search": "WARM",
+   "wiki_views": 58912,
+   "wiki_ratio": 545.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Li Wenliang",
+   "kind": "person",
+   "category": "other",
+   "desc": "Chinese ophthalmologist (1985–2020)",
+   "search": "WARM",
+   "wiki_views": 36461,
+   "wiki_ratio": 318.4,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [
+    "died"
+   ],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "SKIP (red flag)"
+  },
+  {
+   "name": "Antony Costa",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "English singer and songwriter",
+   "search": "WARM",
+   "wiki_views": 32865,
+   "wiki_ratio": 225.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [
+    "English people of Jewish descent"
+   ],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "HERITAGE ONLY"
+  },
+  {
+   "name": "Mary Bell",
+   "kind": "person",
+   "category": "other",
+   "desc": "English murderer (1957–2026)",
+   "search": "WARM",
+   "wiki_views": 239758,
+   "wiki_ratio": 209.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [
+    "convicted",
+    "killed",
+    "killing"
+   ],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "SKIP (red flag)"
+  },
+  {
+   "name": "James Pearce Jr.",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "American football player (born 2003)",
+   "search": "WARM",
+   "wiki_views": 34999,
+   "wiki_ratio": 198.3,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Laure Ferrari",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "French politician (born 1979)",
+   "search": "WARM",
+   "wiki_views": 35793,
+   "wiki_ratio": 187.4,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Simon Webbe",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "British singer",
+   "search": "WARM",
+   "wiki_views": 31483,
+   "wiki_ratio": 161.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Bear Bachmeier",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "American football player (born 2006)",
+   "search": "WARM",
+   "wiki_views": 128113,
+   "wiki_ratio": 156.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Sharleen Spiteri",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Scottish singer (born 1967)",
+   "search": "WARM",
+   "wiki_views": 94118,
+   "wiki_ratio": 143.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Andrew Roachford",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "British singer-songwriter (born 1965)",
+   "search": "WARM",
+   "wiki_views": 32877,
+   "wiki_ratio": 134.2,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Lee Ryan",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "English singer (born 1983)",
+   "search": "WARM",
+   "wiki_views": 42104,
+   "wiki_ratio": 133.2,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Hank Bachmeier",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "American football player (born 1999)",
+   "search": "WARM",
+   "wiki_views": 31367,
+   "wiki_ratio": 129.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Duncan James",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "English singer and actor (born 1978)",
+   "search": "WARM",
+   "wiki_views": 38758,
+   "wiki_ratio": 125.4,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "English Roman Catholics",
+    "LGBTQ Roman Catholics"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Jessie Ware",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "British singer (born 1984)",
+   "search": "WARM",
+   "wiki_views": 62194,
+   "wiki_ratio": 120.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "Jewish British musicians",
+    "Jewish women singers"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Arnel Pineda",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Filipino singer",
+   "search": "WARM",
+   "wiki_views": 127587,
+   "wiki_ratio": 114.8,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Blue (English group)",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "English boy band",
+   "search": "WARM",
+   "wiki_views": 54277,
+   "wiki_ratio": 106.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Texas (band)",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "Scottish alternative rock band",
+   "search": "WARM",
+   "wiki_views": 42304,
+   "wiki_ratio": 99.7,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Paul Heaton",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "British musician (born 1962)",
+   "search": "WARM",
+   "wiki_views": 82031,
+   "wiki_ratio": 98.2,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Tugan Sokhiev",
+   "kind": "person",
+   "category": "other",
+   "desc": "Russian conductor (born 1977)",
+   "search": "WARM",
+   "wiki_views": 90323,
+   "wiki_ratio": 87.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Eve (rapper)",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American rapper (born 1978)",
+   "search": "WARM",
+   "wiki_views": 65865,
+   "wiki_ratio": 86.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Marcus Freeman",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "American football player and coach (born 1986)",
+   "search": "WARM",
+   "wiki_views": 75399,
+   "wiki_ratio": 76.3,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "African-American Catholics"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Pat Monahan",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American singer and songwriter (born 1969)",
+   "search": "WARM",
+   "wiki_views": 40719,
+   "wiki_ratio": 74.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Lisa Scott-Lee",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Welsh pop singer (born 1975)",
+   "search": "WARM",
+   "wiki_views": 32445,
+   "wiki_ratio": 71.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Faye Tozer",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "British singer (born 1975)",
+   "search": "WARM",
+   "wiki_views": 35973,
+   "wiki_ratio": 69.8,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Claire Richards",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "English singer and songwriter (born 1977)",
+   "search": "WARM",
+   "wiki_views": 31766,
+   "wiki_ratio": 58.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Chaka Khan",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American singer (born 1953)",
+   "search": "WARM",
+   "wiki_views": 104769,
+   "wiki_ratio": 56.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "Former Roman Catholics"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Mick Hucknall",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "English singer and songwriter (born 1960)",
+   "search": "WARM",
+   "wiki_views": 65211,
+   "wiki_ratio": 56.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [
+    "English people of Jewish descent"
+   ],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "HERITAGE ONLY"
+  },
+  {
+   "name": "Michelle Visage",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American singer and television personality (born 1968)",
+   "search": "WARM",
+   "wiki_views": 59598,
+   "wiki_ratio": 54.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "21st-century American Jews"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Shani Wallis",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "English actress and singer (born 1933)",
+   "search": "WARM",
+   "wiki_views": 37972,
+   "wiki_ratio": 54.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Jools Holland",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "English musician and television personality (born 1958)",
+   "search": "WARM",
+   "wiki_views": 58253,
+   "wiki_ratio": 53.2,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Bill de Blasio",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "Mayor of New York City from 2014 to 2021",
+   "search": "WARM",
+   "wiki_views": 30400,
+   "wiki_ratio": 51.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "Former Roman Catholics"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Mark Lester",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "English actor (born 1958)",
+   "search": "WARM",
+   "wiki_views": 57563,
+   "wiki_ratio": 50.7,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [
+    "English people of Jewish descent"
+   ],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "HERITAGE ONLY"
+  },
+  {
+   "name": "Journey (band)",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "American rock band",
+   "search": "WARM",
+   "wiki_views": 147476,
+   "wiki_ratio": 49.2,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Steve Perry",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American singer and songwriter (born 1949)",
+   "search": "WARM",
+   "wiki_views": 140570,
+   "wiki_ratio": 48.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Train (band)",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "American pop rock band",
+   "search": "WARM",
+   "wiki_views": 39439,
+   "wiki_ratio": 46.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "The Twin (TV series)",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "British television miniseries",
+   "search": "WARM",
+   "wiki_views": 54713,
+   "wiki_ratio": 45.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Ron Moody",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "British actor (1924–2015)",
+   "search": "WARM",
+   "wiki_views": 30399,
+   "wiki_ratio": 44.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "Jewish English comedians",
+    "Jewish English male actors",
+    "Jewish male comedians"
+   ],
+   "heritage": [
+    "English people of Lithuanian-Jewish descent"
+   ],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Neal Schon",
+   "kind": "person",
+   "category": "other",
+   "desc": "American guitarist (born 1954)",
+   "search": "WARM",
+   "wiki_views": 37349,
+   "wiki_ratio": 44.3,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Kalani Sitake",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "Tongan-American football coach (born 1975)",
+   "search": "WARM",
+   "wiki_views": 35764,
+   "wiki_ratio": 43.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "American Mormon missionaries in the United States",
+    "Latter Day Saints from Hawaii",
+    "Latter Day Saints from Missouri"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "CJ Carr",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "American football player (born 2005)",
+   "search": "WARM",
+   "wiki_views": 60966,
+   "wiki_ratio": 39.7,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Jacoby Brissett",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "American football player (born 1992)",
+   "search": "WARM",
+   "wiki_views": 30837,
+   "wiki_ratio": 38.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Dick Clark's New Year's Rockin' Eve",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "American New Year's Eve television special",
+   "search": "WARM",
+   "wiki_views": 35828,
+   "wiki_ratio": 35.8,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Oliver! (film)",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "1968 British musical drama film",
+   "search": "WARM",
+   "wiki_views": 46464,
+   "wiki_ratio": 35.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Andy Cohen",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American radio and television talk show host (born 1968)",
+   "search": "WARM",
+   "wiki_views": 139180,
+   "wiki_ratio": 35.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "20th-century American Jews",
+    "21st-century American Jews",
+    "Gay Jews"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "JJ Gabriel",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "English footballer (born 2010)",
+   "search": "WARM",
+   "wiki_views": 54693,
+   "wiki_ratio": 34.3,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Jack Wild",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "English actor and singer (1952–2006)",
+   "search": "WARM",
+   "wiki_views": 46072,
+   "wiki_ratio": 34.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Ryan Joyce",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "English darts player (born 1985)",
+   "search": "WARM",
+   "wiki_views": 39966,
+   "wiki_ratio": 34.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Kirk Ferentz",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "American football coach (born 1955)",
+   "search": "WARM",
+   "wiki_views": 44163,
+   "wiki_ratio": 31.7,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Shaboozey",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American musician (born 1995)",
+   "search": "WARM",
+   "wiki_views": 31794,
+   "wiki_ratio": 31.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Anderson Cooper",
+   "kind": "person",
+   "category": "other",
+   "desc": "American journalist (born 1967)",
+   "search": "WARM",
+   "wiki_views": 125726,
+   "wiki_ratio": 30.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [
+    "shooting"
+   ],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "SKIP (red flag)"
+  },
+  {
+   "name": "Lainey Wilson",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American country singer (born 1992)",
+   "search": "WARM",
+   "wiki_views": 61461,
+   "wiki_ratio": 26.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Dick Clark",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American radio and television personality (1929–2012)",
+   "search": "WARM",
+   "wiki_views": 52891,
+   "wiki_ratio": 25.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Billy Corgan",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American musician and songwriter (born 1967)",
+   "search": "WARM",
+   "wiki_views": 39173,
+   "wiki_ratio": 21.7,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "American Buddhists",
+    "American Christians",
+    "Converts to Buddhism from Roman Catholicism"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Nigel Farage",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "British politician and broadcaster (born 1964)",
+   "search": "WARM",
+   "wiki_views": 34713,
+   "wiki_ratio": 21.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "20th-century Anglicans",
+    "21st-century Anglicans",
+    "English Anglicans"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "nigel-farage-religion",
+   "religion_verdict": "READY"
+  },
+  {
+   "name": "Gloria Vanderbilt",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American artist, author, actress, and designer (1924–2019)",
+   "search": "WARM",
+   "wiki_views": 47031,
+   "wiki_ratio": 19.8,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "Catholics from New York (state)"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "The Smashing Pumpkins",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "American alternative rock band",
+   "search": "WARM",
+   "wiki_views": 40592,
+   "wiki_ratio": 19.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Teddy Swims",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American singer and songwriter (born 1992)",
+   "search": "WARM",
+   "wiki_views": 35228,
+   "wiki_ratio": 19.3,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Vertigo (film)",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "1958 film by Alfred Hitchcock",
+   "search": "WARM",
+   "wiki_views": 33123,
+   "wiki_ratio": 18.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Carly Rae Jepsen",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Canadian singer and songwriter (born 1985)",
+   "search": "WARM",
+   "wiki_views": 40345,
+   "wiki_ratio": 18.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Alias Rukmini",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "2026 Indian film by Muralikanth Devasoth",
+   "search": "WARM",
+   "wiki_views": 57139,
+   "wiki_ratio": 17.8,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "Asia 14:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Ricky Martin",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Puerto Rican singer (born 1971)",
+   "search": "WARM",
+   "wiki_views": 51365,
+   "wiki_ratio": 17.4,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Benson Boone",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American singer-songwriter (born 2002)",
+   "search": "WARM",
+   "wiki_views": 32935,
+   "wiki_ratio": 17.2,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "Former Latter Day Saints"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Jesse Palmer",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Canadian gridiron football player, television host and sports analyst (born 1978)",
+   "search": "WARM",
+   "wiki_views": 31236,
+   "wiki_ratio": 16.8,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Andrew Gilding",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "English darts player (born 1970)",
+   "search": "WARM",
+   "wiki_views": 37041,
+   "wiki_ratio": 16.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Ashe (singer)",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American singer-songwriter (born 1993)",
+   "search": "WARM",
+   "wiki_views": 61623,
+   "wiki_ratio": 13.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Raye",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "British singer-songwriter (born 1997)",
+   "search": "WARM",
+   "wiki_views": 100449,
+   "wiki_ratio": 13.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Ross Smith (darts player)",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "English darts player (born 1989)",
+   "search": "WARM",
+   "wiki_views": 36838,
+   "wiki_ratio": 11.8,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Rita Ora",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "British singer-songwriter (born 1990)",
+   "search": "WARM",
+   "wiki_views": 38091,
+   "wiki_ratio": 11.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Jamie Miller (singer)",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Welsh singer-songwriter (born 1997)",
+   "search": "WARM",
+   "wiki_views": 70746,
+   "wiki_ratio": 10.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Ryan Seacrest",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American television and radio host (born 1974)",
+   "search": "WARM",
+   "wiki_views": 74723,
+   "wiki_ratio": 10.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Julia Stiles",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American actress (born 1981)",
+   "search": "WARM",
+   "wiki_views": 34560,
+   "wiki_ratio": 9.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Joe Burrow",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "American football player (born 1996)",
+   "search": "WARM",
+   "wiki_views": 38215,
+   "wiki_ratio": 7.7,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Rob Cross",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "English darts player (born 1990)",
+   "search": "WARM",
+   "wiki_views": 34599,
+   "wiki_ratio": 7.7,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Doctor Foster (TV series)",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "British television drama series (2015–)",
+   "search": "WARM",
+   "wiki_views": 58829,
+   "wiki_ratio": 7.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Hilary Duff",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American actress (born 1987)",
+   "search": "WARM",
+   "wiki_views": 38448,
+   "wiki_ratio": 6.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Jamie Dornan",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Actor from Northern Ireland (born 1982)",
+   "search": "WARM",
+   "wiki_views": 43414,
+   "wiki_ratio": 6.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "Atheists from Northern Ireland",
+    "People educated at Methodist College Belfast"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "David Attenborough",
+   "kind": "person",
+   "category": "other",
+   "desc": "English broadcaster and natural historian (born 1926)",
+   "search": "WARM",
+   "wiki_views": 73183,
+   "wiki_ratio": 6.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "English agnostics"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Barbra Streisand",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American singer and actress (born 1942)",
+   "search": "WARM",
+   "wiki_views": 37909,
+   "wiki_ratio": 4.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "20th-century American Jews",
+    "21st-century American Jews",
+    "Jewish American activists"
+   ],
+   "heritage": [
+    "American people of Polish-Jewish descent"
+   ],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Sandra Bullock",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American actress (born 1964)",
+   "search": "WARM",
+   "wiki_views": 48191,
+   "wiki_ratio": 4.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Rosario Dawson",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American actress (born 1979)",
+   "search": "WARM",
+   "wiki_views": 8380,
+   "wiki_ratio": 2.1,
+   "trends_geos": [
+    "US"
+   ],
+   "trends_traffic": "2000+",
+   "news": "Star Wars: Ahsoka Season 2 - Final Trailer Revealed",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Holger Rune",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "Danish tennis player (born 2003)",
+   "search": "WARM",
+   "wiki_views": 318,
+   "wiki_ratio": 2.0,
+   "trends_geos": [
+    "US"
+   ],
+   "trends_traffic": "500+",
+   "news": "Exclusive: Holger Rune Is the Face of Fila’s Tennis Comeback",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Superbad",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "2007 film by Greg Mottola",
+   "search": "WARM",
+   "wiki_views": 3061,
+   "wiki_ratio": 2.0,
+   "trends_geos": [
+    "US"
+   ],
+   "trends_traffic": "1000+",
+   "news": "Hilary Duff Reveals the Most ‘Emotional’ Part of Her Year Ahead of New Year’s Rockin’ Eve Performance (Exclusive)",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Chris Evans",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American actor (born 1981)",
+   "search": "WARM",
+   "wiki_views": 17498,
+   "wiki_ratio": 1.6,
+   "trends_geos": [
+    "US"
+   ],
+   "trends_traffic": "1000+",
+   "news": "Chris Evans Shares the Biggest Way the Holidays Have Changed Since Welcoming Daughter Alma (Exclusive)",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Hayden Christensen",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Canadian actor (born 1981)",
+   "search": "WARM",
+   "wiki_views": 6103,
+   "wiki_ratio": 1.5,
+   "trends_geos": [
+    "US"
+   ],
+   "trends_traffic": "200+",
+   "news": "In Ahsoka Season 2, Hayden Christensen Added Elements of Another Anakin Skywalker Performer’s Work",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Michael Schumacher",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "German racing driver (born 1969)",
+   "search": "WARM",
+   "wiki_views": 5783,
+   "wiki_ratio": 1.1,
+   "trends_geos": [
+    "IN"
+   ],
+   "trends_traffic": "200+",
+   "news": "Formula 1 great Michael Schumacher ‘no longer bedridden’ in major health update",
+   "youtube": [],
+   "flags": [],
+   "religion": [
+    "German Roman Catholics"
+   ],
+   "heritage": [],
+   "slot": "Asia 14:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Matheesha Pathirana",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "Sri Lankan cricketer (born 2002)",
+   "search": "WARM",
+   "wiki_views": 185,
+   "wiki_ratio": 0.7,
+   "trends_geos": [
+    "PK"
+   ],
+   "trends_traffic": "200+",
+   "news": "Matheesha Pathirana returns to Sri Lanka squad for NZ T20Is",
+   "youtube": [],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "Asia 14:00 UTC",
+   "section": "search",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "T-Series (company)",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "Indian record label and film studio",
+   "search": "",
+   "wiki_views": 697,
+   "wiki_ratio": 1.2,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "gXinW4g-Tt0",
+     "title": "SPIRIT Pre-Teaser (Hindi): Dhadkan Teri | Prabhas, Tripti | Sandeep Vanga | Bhushan K|Vishal M,Raj S",
+     "views": 22253802,
+     "charts": [
+      "GB/Music#10",
+      "IN/Music#2"
+     ]
+    },
+    {
+     "id": "oNDlHQ0JIcQ",
+     "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
+     "views": 21869335,
+     "charts": [
+      "US/Music#5",
+      "GB/Music#2",
+      "IN/Music#1"
+     ]
+    },
+    {
+     "id": "7klpDMuJxig",
+     "title": "THE SOUL OF YELLAMMA Lyrical | Yellamma | Devi Sri Prasad | Venu Yeldandi | Raju - Shirish",
+     "views": 12268425,
+     "charts": [
+      "IN/Music#18"
+     ]
+    }
+   ],
+   "flags": [
+    "murdered"
+   ],
+   "religion": [],
+   "heritage": [],
+   "slot": "Asia 14:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Harry Potter (TV series)",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "HBO fantasy television series",
+   "search": "",
+   "wiki_views": 145876,
+   "wiki_ratio": 0.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "91LWiLQ4kyU",
+     "title": "Daniel Radcliffe Predicted What Would Happen to Harry Potter Back in 2012 #shorts",
+     "views": 9555431,
+     "charts": [
+      "GB/Film#20"
+     ]
+    },
+    {
+     "id": "BLoIo33_o5I",
+     "title": "New SNAPE Getting BACKLASH For This😳",
+     "views": 9317056,
+     "charts": [
+      "US/Film#10",
+      "GB/Entertainment#5",
+      "GB/Film#2"
+     ]
+    },
+    {
+     "id": "FtLeNUD9X3g",
+     "title": "It wasn't even scripted 😭 #harrypotteredit#trending#ytshorts#harrypotterhbo#potterhead#fyp#loxpratt",
+     "views": 4492076,
+     "charts": [
+      "GB/Entertainment#11"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Travis Scott",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American rapper (born 1991)",
+   "search": "",
+   "wiki_views": 5343,
+   "wiki_ratio": 1.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "vpx3xSFXfSo",
+     "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+     "views": 17302728,
+     "charts": [
+      "US/Music#4",
+      "GB/Music#3"
+     ]
+    },
+    {
+     "id": "4kdaKZnRtLQ",
+     "title": "SZA - Low (Official Video) ft. Travis Scott ",
+     "views": 3232881,
+     "charts": [
+      "US/Music#7",
+      "GB/Music#21"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [
+    "Kardashian–Jenner family"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "what-religion-is-travis-scott",
+   "religion_verdict": "READY"
+  },
+  {
+   "name": "GRM Daily",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "UK urban music outlet",
+   "search": "",
+   "wiki_views": 13,
+   "wiki_ratio": 0.3,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "mh1bEoAQeRU",
+     "title": "GRUBBO - INVITE ONLY [FREESTYLE]",
+     "views": 197260,
+     "charts": [
+      "GB/Music#11"
+     ]
+    },
+    {
+     "id": "5-7lYwyTVN4",
+     "title": "RA (Real Artillery) - Wrap Up 2026 [Music Video] | GRM Daily",
+     "views": 108852,
+     "charts": [
+      "GB/Music#9"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Luke Littler",
+   "kind": "person",
+   "category": "politics/sport",
+   "desc": "English darts player (born 2007)",
+   "search": "",
+   "wiki_views": 32931,
+   "wiki_ratio": 2.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "Y8VEaIKPDOw",
+     "title": "Paul Scholes Told Luke Littler To Do This… 😂🎯",
+     "views": 1195443,
+     "charts": [
+      "GB/Sports#5"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Karan Aujla",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Indian singer and rapper (born 1997)",
+   "search": "",
+   "wiki_views": 1336,
+   "wiki_ratio": 1.7,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "78iVnV4HU9Y",
+     "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
+     "views": 36753058,
+     "charts": [
+      "PK/Music#2"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "Asia 14:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "YTB Fatt",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American rapper (born 2001)",
+   "search": "",
+   "wiki_views": 113,
+   "wiki_ratio": 1.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "aOy2eaALf9M",
+     "title": "YTB Fatt - Zai On Da OtherLine (Official Music Video)",
+     "views": 2568886,
+     "charts": [
+      "US/Music#16"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Tom Holland",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "British actor (born 1996)",
+   "search": "",
+   "wiki_views": 40450,
+   "wiki_ratio": 1.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "CgQ5lvliEGA",
+     "title": "When Jon Bernthal Tried To Be A Method Actor With Tom Holland | Pilgrimage #shorts",
+     "views": 7285068,
+     "charts": [
+      "US/Entertainment#20",
+      "GB/Entertainment#15"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Digga D",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "British rapper (born 2000)",
+   "search": "",
+   "wiki_views": 325,
+   "wiki_ratio": 1.2,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "RWpby40_HFE",
+     "title": "Digga - Censored Greeze (Official Music Video)",
+     "views": 1451580,
+     "charts": [
+      "GB/Music#1"
+     ]
+    }
+   ],
+   "flags": [
+    "sentenced"
+   ],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "SKIP (red flag)"
+  },
+  {
+   "name": "Mamitha Baiju",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Indian actress (born 2001)",
+   "search": "",
+   "wiki_views": 37589,
+   "wiki_ratio": 1.2,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "ltvCiW_BGyU",
+     "title": "Tun Jotha - Video | Nikitha | Mamitha Baiju, Anamika | @SaiAbhyankkar | The Alpha Unit | PR Show",
+     "views": 7545005,
+     "charts": [
+      "GB/Music#19",
+      "IN/Music#13"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "Asia 14:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "BabyChiefDoit",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American rapper (born c. 2008)",
+   "search": "",
+   "wiki_views": 300,
+   "wiki_ratio": 1.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "PxyCAEjVaz4",
+     "title": "BabyChiefDoIt - Ghetto Love Story (Official Music Video)",
+     "views": 721050,
+     "charts": [
+      "US/Music#23"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Fuerza Regida",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "American regional Mexican band",
+   "search": "",
+   "wiki_views": 275,
+   "wiki_ratio": 1.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "eHeZ354hKsE",
+     "title": "FUERZA REGIDA - SUZUKI (FROM GTAVI: THE ALBUM) [OFFICIAL VIDEO]",
+     "views": 27809817,
+     "charts": [
+      "US/Music#19"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Jhené Aiko",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American R&B singer (born 1988)",
+   "search": "",
+   "wiki_views": 1464,
+   "wiki_ratio": 1.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "I-JM2q42CDU",
+     "title": "Jhené Aiko - He Belongs (Official Video)",
+     "views": 718780,
+     "charts": [
+      "US/Music#14"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [
+    "Christians from California"
+   ],
+   "heritage": [
+    "American people of German-Jewish descent"
+   ],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NEEDS ARTICLE"
+  },
+  {
+   "name": "Meek Mill",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American rapper (born 1987)",
+   "search": "",
+   "wiki_views": 684,
+   "wiki_ratio": 1.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "hszft1Y5atQ",
+     "title": "Meek Mill - AK47 (Official Video)",
+     "views": 1628913,
+     "charts": [
+      "US/Music#8"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Natanael Cano",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Mexican rapper (born 2001)",
+   "search": "",
+   "wiki_views": 93,
+   "wiki_ratio": 1.1,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "YtQfjSscRZA",
+     "title": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
+     "views": 22101341,
+     "charts": [
+      "US/Music#25"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Anuel AA",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Puerto Rican rapper and singer (born 1992)",
+   "search": "",
+   "wiki_views": 466,
+   "wiki_ratio": 1.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "r39o2_VWbNY",
+     "title": "Anuel AA - NEBLINA (Video Oficial) 🌬️❄️ | R.H.L.M 2",
+     "views": 17984231,
+     "charts": [
+      "US/Music#3"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Clave Especial",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "Regional Mexican band",
+   "search": "",
+   "wiki_views": 49,
+   "wiki_ratio": 1.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "aS5KnnQosKY",
+     "title": "Clave Especial - SIETE [Video Oficial]",
+     "views": 12056152,
+     "charts": [
+      "US/Music#1"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Victony",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Nigerian singer and rapper",
+   "search": "",
+   "wiki_views": 91,
+   "wiki_ratio": 1.0,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "ARDLTNsiwf0",
+     "title": "Victony - SLICK Afro Remix (with Rema)",
+     "views": 5198658,
+     "charts": [
+      "GB/Music#4"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "YoungBoy Never Broke Again",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American rapper (born 1999)",
+   "search": "",
+   "wiki_views": 1394,
+   "wiki_ratio": 0.9,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "mSeXTKI8Dzs",
+     "title": "YoungBoy Never Broke Again - Exit [Official Video]",
+     "views": 11850551,
+     "charts": [
+      "US/Music#11"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Mr Eazi",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Nigerian singer (born 1991)",
+   "search": "",
+   "wiki_views": 129,
+   "wiki_ratio": 0.8,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "TYQmObx8Q8E",
+     "title": "Mr Eazi - Sugar Daddy (Vibes Video)",
+     "views": 879599,
+     "charts": [
+      "GB/Music#22"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "J. K. Rowling",
+   "kind": "person",
+   "category": "other",
+   "desc": "British author (born 1965)",
+   "search": "",
+   "wiki_views": 30337,
+   "wiki_ratio": 0.7,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "BLoIo33_o5I",
+     "title": "New SNAPE Getting BACKLASH For This😳",
+     "views": 9317056,
+     "charts": [
+      "US/Film#10",
+      "GB/Entertainment#5",
+      "GB/Film#2"
+     ]
+    }
+   ],
+   "flags": [
+    "death of"
+   ],
+   "religion": [
+    "21st-century Anglicans",
+    "Scottish Episcopalians"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "SKIP (red flag)"
+  },
+  {
+   "name": "Universal Music India",
+   "kind": "entertainment",
+   "category": "entertainment",
+   "desc": "Indian record label; imprint of Universal Music",
+   "search": "",
+   "wiki_views": 36,
+   "wiki_ratio": 0.7,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "ycdUDBRu-bU",
+     "title": "Ranjha (Lyric Video) Noor Chahal | Ranjha Ranjha Kardi",
+     "views": 2598807,
+     "charts": [
+      "PK/Music#17"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "Asia 14:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": ""
+  },
+  {
+   "name": "Dominic McLaughlin",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Scottish actor (born 2012)",
+   "search": "",
+   "wiki_views": 38947,
+   "wiki_ratio": 0.6,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "ZqhN8KahP_8",
+     "title": "Harry Potter's Hogwarts Express Sweets Were Actually DISGUSTING?!",
+     "views": 1393649,
+     "charts": [
+      "GB/Film#19"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Neon Adejo",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "Nigerian gospel singer",
+   "search": "",
+   "wiki_views": 27,
+   "wiki_ratio": 0.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "DA72ceZcuRM",
+     "title": "Neon ADEJO ft Joe Mettle - Eze Ebube III (Live) [Official Video]",
+     "views": 439618,
+     "charts": [
+      "GB/Music#25"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "NO RELIGION ON RECORD"
+  },
+  {
+   "name": "Paapa Essiedu",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "English actor (born 1990)",
+   "search": "",
+   "wiki_views": 31557,
+   "wiki_ratio": 0.5,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "BLoIo33_o5I",
+     "title": "New SNAPE Getting BACKLASH For This😳",
+     "views": 9317056,
+     "charts": [
+      "US/Film#10",
+      "GB/Entertainment#5",
+      "GB/Film#2"
+     ]
+    }
+   ],
+   "flags": [
+    "murder"
+   ],
+   "religion": [],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "",
+   "religion_verdict": "SKIP (red flag)"
+  },
+  {
+   "name": "Clint Eastwood",
+   "kind": "person",
+   "category": "entertainment",
+   "desc": "American actor and filmmaker (1930–2026)",
+   "search": "",
+   "wiki_views": 65084,
+   "wiki_ratio": 0.4,
+   "trends_geos": [],
+   "trends_traffic": "",
+   "news": "",
+   "youtube": [
+    {
+     "id": "-yMvNmFETyw",
+     "title": "Clint Eastwood’s reaction when they told him what they call themselves 😂",
+     "views": 11268637,
+     "charts": [
+      "US/Entertainment#14",
+      "US/Film#4",
+      "GB/Entertainment#23",
+      "GB/Film#9"
+     ]
+    }
+   ],
+   "flags": [],
+   "religion": [
+    "American atheists"
+   ],
+   "heritage": [],
+   "slot": "US 23:00 UTC",
+   "section": "youtube",
+   "religion_article": "what-religion-is-clint-eastwood",
+   "religion_verdict": "READY"
+  }
+ ],
+ "youtube_unmatched": [
+  {
+   "id": "PlgCUgGKKb0",
+   "title": "\"Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp",
+   "channel": "Doxwine EditZ",
+   "tags": [],
+   "views": 162803020,
+   "published": "2026-12-24",
+   "charts": [
+    "IN/Entertainment#10",
+    "IN/Film#5"
+   ]
+  },
+  {
+   "id": "nHggrW184aM",
+   "title": "The pup had to swim back twice — baby elephant dunked him, and mama elephant did it again😂#funny",
+   "channel": "Laughter YMH",
+   "tags": [],
+   "views": 141452960,
+   "published": "2026-12-26",
+   "charts": [
+    "IN/Entertainment#6"
+   ]
+  },
+  {
+   "id": "9i-NuT5DXh8",
+   "title": "#filtergame",
+   "channel": "Emily Brown",
+   "tags": [],
+   "views": 126544370,
+   "published": "2026-12-25",
+   "charts": [
+    "IN/Entertainment#25"
+   ]
+  },
+  {
+   "id": "-QJ6RERhAKY",
+   "title": "₹5000 दूँगा बस Number Plate मत धोना! 🤯 Car pressure Washer #shorts",
+   "channel": "Tech Master",
+   "tags": [
+    "car pressure washer",
+    "thar car wash",
+    "desert car wash",
+    "registan mein thar ki dhulai",
+    "portable car washer",
+    "high pressure car washer",
+    "thar wash in desert",
+    "car washing machine",
+    "best car pressure washer",
+    "mahindra thar wash",
+    "pressure washer test",
+    "car cleaning gadgets",
+    "tech master",
+    "tech master shorts",
+    "youtube shorts"
+   ],
+   "views": 101243228,
+   "published": "2026-12-28",
+   "charts": [
+    "IN/Entertainment#1",
+    "PK/Entertainment#3"
+   ]
+  },
+  {
+   "id": "H1PK_Ey6mjQ",
+   "title": "Badmash Dog Part 1 😂 Shouk Hai Mujhe Badmashi Ka | Part 2 Coming Soon #shorts",
+   "channel": "MOHIT LOUR",
+   "tags": [],
+   "views": 84787492,
+   "published": "2026-12-26",
+   "charts": [
+    "IN/Entertainment#7"
+   ]
+  },
+  {
+   "id": "rrwG31rWzwA",
+   "title": "Wait 😍 #comedy #comedyforever #cutebaby #comedymove #funny #love #viralvideo #baby #prank #fun",
+   "channel": "Susmita Das",
+   "tags": [],
+   "views": 76771357,
+   "published": "2026-12-27",
+   "charts": [
+    "IN/Entertainment#18",
+    "IN/Film#7"
+   ]
+  },
+  {
+   "id": "_gygRLgkpIQ",
+   "title": "They All Walked Over Him... Then They Call Him Selfish. #reality   #animation",
+   "channel": "Blame Animation",
+   "tags": [
+    "motivational",
+    "discipline",
+    "they used him as a bridge",
+    "they walked all over him",
+    "self respect",
+    "self improvement",
+    "never give up",
+    "mindset",
+    "consistency",
+    "kindness",
+    "deep meaning",
+    "deep meaning short",
+    "motivational Short",
+    "motivational vs trending",
+    "stickman animation"
+   ],
+   "views": 75006253,
+   "published": "2026-12-27",
+   "charts": [
+    "IN/Film#17"
+   ]
+  },
+  {
+   "id": "snLPVp9riyA",
+   "title": "Giggy Ko Kyu Aaya Gussa 🙄",
+   "channel": "Giggy The Brand",
+   "tags": [],
+   "views": 66335065,
+   "published": "2026-12-01",
+   "charts": [
+    "PK/Entertainment#22"
+   ]
+  },
+  {
+   "id": "KvepFJKhl9s",
+   "title": "she just exposed where she's from💀",
+   "channel": "Qorvyn",
+   "tags": [],
+   "views": 58997978,
+   "published": "2026-12-25",
+   "charts": [
+    "US/Entertainment#15",
+    "US/Film#5",
+    "GB/Film#11"
+   ]
+  },
+  {
+   "id": "e2lwMV5fnG8",
+   "title": "What Happened to Simran?👀|Simranshorts| #shorts #school #funny #comedy #viral #sad #fyp #love #yt",
+   "channel": " Simran shorts",
+   "tags": [],
+   "views": 58348635,
+   "published": "2026-12-24",
+   "charts": [
+    "PK/Film#20"
+   ]
+  },
+  {
+   "id": "wn31tjGIZV0",
+   "title": "VIRAL Jingle Bell x Brazilian Dance 🔥😱 #shorts #jinglebell #brazilian #dance #viral #music",
+   "channel": "JaishreeRam",
+   "tags": [],
+   "views": 53808850,
+   "published": "2026-12-29",
+   "charts": [
+    "IN/Entertainment#12"
+   ]
+  },
+  {
+   "id": "v_rVU4RytoY",
+   "title": "#youtubeshorts #explore",
+   "channel": "CAR KING GAMING ",
+   "tags": [],
+   "views": 53285783,
+   "published": "2026-12-31",
+   "charts": [
+    "IN/Entertainment#4",
+    "PK/Entertainment#8"
+   ]
+  },
+  {
+   "id": "pQIdnxyZFwk",
+   "title": "Raat 12:15, 3 Truck Peeche Pade: Gaadi Rokoge Ya Bhagaoge? #shorts",
+   "channel": "Nukkad Studio",
+   "tags": [],
+   "views": 47749878,
+   "published": "2026-12-30",
+   "charts": [
+    "IN/Entertainment#3",
+    "IN/Film#2",
+    "PK/Entertainment#5",
+    "PK/Film#4"
+   ]
+  },
+  {
+   "id": "ym6xk7hh5cc",
+   "title": "Speed GAVE UP on it but He DIDN'T❤️‍🩹❤️‍🩹",
+   "channel": "SpeedShor7s",
+   "tags": [],
+   "views": 47120051,
+   "published": "2026-12-27",
+   "charts": [
+    "US/Entertainment#22"
+   ]
+  },
+  {
+   "id": "8i94ua2oGpw",
+   "title": "Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking",
+   "channel": "FROM ZERO REBORN",
+   "tags": [
+    "movie recap",
+    "movie clips",
+    "movie",
+    "series recap",
+    "series clips",
+    "movie edits",
+    "series edits",
+    "shorts movie",
+    "movie scene",
+    "viral movie",
+    "best movie scene",
+    "good scene",
+    "Frisco King",
+    "Frisco King Series",
+    "Frisco King TV Show"
+   ],
+   "views": 45168422,
+   "published": "2026-12-25",
+   "charts": [
+    "US/Entertainment#2",
+    "US/Film#1",
+    "GB/Entertainment#8",
+    "GB/Film#3"
+   ]
+  },
+  {
+   "id": "0MvVbqHF9k0",
+   "title": "these friends didn't want to let go of 2026 🥹🩷 #usa",
+   "channel": "GJShortz",
+   "tags": [],
+   "views": 44624126,
+   "published": "2027-01-01",
+   "charts": [
+    "US/Entertainment#3",
+    "GB/Entertainment#1"
+   ]
+  },
+  {
+   "id": "YFz8GRLBK4A",
+   "title": "Merry Christmas everyone🎅🏻🎄😂#funny #comedy #christmas #shorts #koushalmonga",
+   "channel": "Koushal Monga",
+   "tags": [],
+   "views": 43808285,
+   "published": "2026-12-24",
+   "charts": [
+    "PK/Film#19"
+   ]
+  },
+  {
+   "id": "Nj-mz7AwAWc",
+   "title": "Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4",
+   "channel": "DAN KUNAMA",
+   "tags": [],
+   "views": 43761847,
+   "published": "2026-12-28",
+   "charts": [
+    "US/Entertainment#9",
+    "US/Film#2",
+    "GB/Entertainment#17",
+    "GB/Film#5"
+   ]
+  },
+  {
+   "id": "u77nvgCxMfQ",
+   "title": "Ranking Basketball Student Section Moments 😮",
+   "channel": "BuzzerBeaters",
+   "tags": [],
+   "views": 40009806,
+   "published": "2026-12-23",
+   "charts": [
+    "US/Sports#19"
+   ]
+  },
+  {
+   "id": "214_iL5BQrI",
+   "title": "Luxury (Official Video) Cheema Y | Gur Sidhu | Punjabi Song 2026",
+   "channel": "Brown Town Music",
+   "tags": [
+    "luxury",
+    "luxury cheema y",
+    "luxury gur sidhu",
+    "cheema y",
+    "cheema y new song",
+    "gur sidhu",
+    "gur sidhu new song",
+    "punjabi song",
+    "new punjabi song",
+    "new punjabi song 2026",
+    "latest punjabi song 2026",
+    "trending punjabi songs"
+   ],
+   "views": 39088316,
+   "published": "2026-12-12",
+   "charts": [
+    "PK/Music#4"
+   ]
+  },
+  {
+   "id": "LV3CVQOg9Co",
+   "title": "Por favor comparte con tus amigos  #comedy #pov #herramientas #sketch #gracioso #actuation #historia",
+   "channel": "Max Iyeq",
+   "tags": [],
+   "views": 38899612,
+   "published": "2026-12-31",
+   "charts": [
+    "PK/Entertainment#18"
+   ]
+  },
+  {
+   "id": "KHsFFJEuCKs",
+   "title": "Saas expectations Vs Bahu Reality🤣 #shortsfeed #comedy #funny #ytshorts #shorts #viral #saasbahu",
+   "channel": "Chhote & Aandu",
+   "tags": [],
+   "views": 36380184,
+   "published": "2026-12-30",
+   "charts": [
+    "IN/Entertainment#5",
+    "IN/Film#3",
+    "PK/Entertainment#13",
+    "PK/Film#8"
+   ]
+  },
+  {
+   "id": "mH571k9C9rw",
+   "title": "Ladki ke sath pakda gaya 😭😂#productreview #VinayKumar #comedy #funfriendindia #wallet",
+   "channel": "fun friend india",
+   "tags": [
+    "Vinay Kumar comedy",
+    "Fun friend india comedy"
+   ],
+   "views": 34145348,
+   "published": "2026-12-31",
+   "charts": [
+    "IN/Entertainment#2",
+    "IN/Film#1"
+   ]
+  },
+  {
+   "id": "XjRJi1rlemk",
+   "title": "Where do pilots sleep on long flights?",
+   "channel": "That British Guy",
+   "tags": [],
+   "views": 33044205,
+   "published": "2026-12-27",
+   "charts": [
+    "GB/Entertainment#25"
+   ]
+  },
+  {
+   "id": "OZsEX6C9djo",
+   "title": "O.M - FA FA FA Official Video Song | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai Abhyankkar",
+   "channel": "Divo Music",
+   "tags": [
+    "FA FA FA",
+    "FA FA FA Video Song",
+    "FA FA FA Official Video Song",
+    "FA FA FA Song",
+    "O.M",
+    "OM Movie",
+    "O.M Songs",
+    "OM Video Songs",
+    "Dhanush",
+    "Dhanush Songs",
+    "Mammootty",
+    "Sai Pallavi",
+    "Sreeleela",
+    "Rajkumar Periasamy",
+    "Sai Abhyankkar"
+   ],
+   "views": 32099597,
+   "published": "2026-12-22",
+   "charts": [
+    "GB/Music#8",
+    "IN/Music#3"
+   ]
+  },
+  {
+   "id": "qdU0SlSauaE",
+   "title": "Someone Warned Them About a Puncture at Night: Would You Stop? #shorts",
+   "channel": "Lalten Box",
+   "tags": [],
+   "views": 30282397,
+   "published": "2026-12-29",
+   "charts": [
+    "IN/Entertainment#22",
+    "IN/Film#11",
+    "PK/Entertainment#17",
+    "PK/Film#11"
+   ]
+  },
+  {
+   "id": "SA6o2C7z7_Q",
+   "title": "Sare Bachee Hato Yahn Se🤣🎂!! #shorts #viralvideo #funnyvideo #relatable",
+   "channel": "Aryan S07",
+   "tags": [
+    "#shorts",
+    "#viralvideo",
+    "#birthday",
+    "#funnyvideo",
+    "#relatable"
+   ],
+   "views": 29867885,
+   "published": "2026-12-27",
+   "charts": [
+    "IN/Film#22",
+    "PK/Film#24"
+   ]
+  },
+  {
+   "id": "DxKlV7AP8Yw",
+   "title": "Santa Claus 🎅 ko aaj pkd liya #comedy #funny #cutebaby #shortsfeed #viralvideo",
+   "channel": "Thesunil Vines",
+   "tags": [],
+   "views": 29456669,
+   "published": "2026-12-27",
+   "charts": [
+    "PK/Film#25"
+   ]
+  },
+  {
+   "id": "8Vv3lgdn3eY",
+   "title": "Big sis clearly doesn’t get it 🥀🫩",
+   "channel": "ᴄᴀᴘ...ʜᴏᴏᴅ",
+   "tags": [],
+   "views": 28381293,
+   "published": "2026-12-29",
+   "charts": [
+    "US/Entertainment#4",
+    "GB/Entertainment#9"
+   ]
+  },
+  {
+   "id": "tt5uwsfLjwk",
+   "title": "How to Turn a Bed Into an Airplane! | Deep Anatomy",
+   "channel": "Deep Anatomy",
+   "tags": [],
+   "views": 27645245,
+   "published": "2026-12-29",
+   "charts": [
+    "IN/Entertainment#19",
+    "IN/Film#8"
+   ]
+  },
+  {
+   "id": "ebUANplWREg",
+   "title": "Aarvi kis se dar gayi 😱￼😳🥺",
+   "channel": "Aarvi Life Style ",
+   "tags": [],
+   "views": 25857050,
+   "published": "2026-12-30",
+   "charts": [
+    "IN/Entertainment#15",
+    "PK/Entertainment#12"
+   ]
+  },
+  {
+   "id": "GqffrNrGPL4",
+   "title": "Aath Baje Wala Board 🥟",
+   "channel": "3D Mind Blub",
+   "tags": [],
+   "views": 25543678,
+   "published": "2026-12-29",
+   "charts": [
+    "IN/Entertainment#21",
+    "IN/Film#10"
+   ]
+  },
+  {
+   "id": "emD6wY62DzE",
+   "title": "When Helping Means More Than Getting What You Want 👇",
+   "channel": "mdscae",
+   "tags": [],
+   "views": 24863412,
+   "published": "2026-12-24",
+   "charts": [
+    "US/Film#22"
+   ]
+  },
+  {
+   "id": "NuLeLRM9LMw",
+   "title": "Raghukula Tilaka - Lyrical | Reality | Kiran Abbavaram | Devika Bhatt | Bheems Ceciroleo",
+   "channel": "Saregama Telugu",
+   "tags": [
+    "Raghukula Tilaka",
+    "Raghukula Tilaka Lyrical",
+    "Reality Movie",
+    "Reality Telugu Movie",
+    "Kiran Abbavaram",
+    "Devika Bhatt",
+    "Bheems Ceciroleo",
+    "Raghukula Tilaka Song",
+    "Telugu Songs",
+    "Latest Telugu Songs",
+    "Telugu Lyrical Video",
+    "Telugu Movie Songs",
+    "Telugu Music",
+    "Telugu Cinema",
+    "Telugu Film Songs"
+   ],
+   "views": 24648486,
+   "published": "2026-12-20",
+   "charts": [
+    "IN/Music#5"
+   ]
+  },
+  {
+   "id": "aNmzOYLXIVw",
+   "title": "She Accused the Wrong Guy 😭",
+   "channel": "AlloVex",
+   "tags": [],
+   "views": 24591101,
+   "published": "2026-12-27",
+   "charts": [
+    "GB/Film#21"
+   ]
+  },
+  {
+   "id": "awQ2ttcp8AM",
+   "title": "Your National Champion 🇮🇳",
+   "channel": "Fit Arshia",
+   "tags": [],
+   "views": 24587767,
+   "published": "2026-12-29",
+   "charts": [
+    "IN/Sports#1",
+    "PK/Sports#1"
+   ]
+  },
+  {
+   "id": "31p5JYEndRY",
+   "title": "Wait 😍 #comedy #trolllife #funny #troll #fun #cutebaby #baby #newcomedy #love #jokes",
+   "channel": "Comedian Rubel ",
+   "tags": [],
+   "views": 24539367,
+   "published": "2027-01-01",
+   "charts": [
+    "IN/Entertainment#20",
+    "IN/Film#9"
+   ]
+  },
+  {
+   "id": "GiCIOg3uXQI",
+   "title": "RANKING FUNNIEST COMPETITION MOMENTS 🤣🤣 #funny #fails #memes #funnymoments",
+   "channel": "Anomali Life",
+   "tags": [
+    "FUNNY"
+   ],
+   "views": 23812869,
+   "published": "2026-12-25",
+   "charts": [
+    "PK/Sports#13"
+   ]
+  },
+  {
+   "id": "QYJLSE31xXY",
+   "title": "Sadak Pe Koi Pada Hai, Sab Video Bana Rahe Hain: Rukoge? #shorts",
+   "channel": "Kaagaz Lab",
+   "tags": [
+    "sadak hadsa",
+    "road accident help",
+    "good samaritan law hindi",
+    "rah veer yojana",
+    "accident mein madad kaise kare",
+    "112 helpline",
+    "108 ambulance",
+    "golden hour",
+    "first aid hindi",
+    "bheed",
+    "road safety",
+    "desi family",
+    "short film hindi",
+    "hindi story",
+    "kaagaz lab"
+   ],
+   "views": 23702742,
+   "published": "2027-01-01",
+   "charts": [
+    "IN/Entertainment#8",
+    "IN/Film#4",
+    "PK/Film#21"
+   ]
+  },
+  {
+   "id": "KeRY0PP-i_A",
+   "title": "I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation",
+   "channel": "Denys Reach",
+   "tags": [],
+   "views": 23698972,
+   "published": "2026-12-31",
+   "charts": [
+    "US/Entertainment#16",
+    "US/Film#6",
+    "GB/Entertainment#12",
+    "GB/Film#4"
+   ]
+  },
+  {
+   "id": "d_w-1gfhlV0",
+   "title": "Happy New Year Gift 2027, Phone Hack: Gift Kholo Ge Ya 1930? 😱 #shorts",
+   "channel": "Curious Of Explain",
+   "tags": [],
+   "views": 23069694,
+   "published": "2026-12-31",
+   "charts": [
+    "IN/Entertainment#11",
+    "PK/Entertainment#23"
+   ]
+  },
+  {
+   "id": "JiJKG5dmJl8",
+   "title": "जय छठी माईया 🌺🔱 #mahadev #omnamahshivaya #trendingshorts #youtubeshorts #shortsfeed #shortsviral",
+   "channel": "Annu official Gkp",
+   "tags": [
+    "Trending shorts"
+   ],
+   "views": 22790494,
+   "published": "2027-01-01",
+   "charts": [
+    "IN/Entertainment#24"
+   ]
+  },
+  {
+   "id": "QGULQcr-Bqw",
+   "title": "Alka class bas 1 ghante ka hai🥸 #apachho #siblings #trendingshorts #relatable",
+   "channel": "Apachho Singh",
+   "tags": [],
+   "views": 22392311,
+   "published": "2026-12-30",
+   "charts": [
+    "IN/Entertainment#17",
+    "PK/Entertainment#9"
+   ]
+  },
+  {
+   "id": "Ol0UMp2_qWo",
+   "title": "Sb Alka ke fan hai😍 #apachho #relatable #trendingshorts #siblings",
+   "channel": "Apachho Singh",
+   "tags": [],
+   "views": 22354805,
+   "published": "2026-12-29",
+   "charts": [
+    "PK/Film#14"
+   ]
+  },
+  {
+   "id": "RaxaMp9rBS0",
+   "title": "BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN",
+   "channel": "Zee Music South",
+   "tags": [
+    "bangaaru ravanamma song",
+    "bangaaru ravanamma video",
+    "Kaaka",
+    "Thaman S",
+    "Chiranjeevi",
+    "telugu new song",
+    "thaman s new song",
+    "chiranjeevi new movie",
+    "chiranjeevi movie songs",
+    "kaaka video songs",
+    "kaaka movie songs",
+    "thaman s new songs",
+    "thaman s telugu song",
+    "telugu song 2026",
+    "new telugu song 2026"
+   ],
+   "views": 21912536,
+   "published": "2026-12-29",
+   "charts": [
+    "IN/Music#6"
+   ]
+  },
+  {
+   "id": "29ras0WTAMs",
+   "title": "Don’t miss end🤣 Hpy new Year #apachho #siblings #trendingshorts #relatable #newyear #happynewyear",
+   "channel": "Apachho Singh",
+   "tags": [],
+   "views": 21618135,
+   "published": "2026-12-30",
+   "charts": [
+    "IN/Film#24"
+   ]
+  },
+  {
+   "id": "FMoKJ10s2JA",
+   "title": "Kya aap bhi aisa bolte ho?🤣 #zidaanshahidaly #brothersister #shorts",
+   "channel": "Zidaan Shahid Aly",
+   "tags": [],
+   "views": 21190125,
+   "published": "2026-12-30",
+   "charts": [
+    "IN/Film#20",
+    "PK/Entertainment#7",
+    "PK/Film#6"
+   ]
+  },
+  {
+   "id": "w5BknWS5JgQ",
+   "title": "He wasn't even acting 😭✌️",
+   "channel": "Smirk",
+   "tags": [],
+   "views": 20950950,
+   "published": "2026-12-27",
+   "charts": [
+    "US/Film#15",
+    "GB/Film#25"
+   ]
+  },
+  {
+   "id": "-SaVQww8ev0",
+   "title": "Aaj ka Lunch Competition kon Jeetega? #neetubisht #lakhneet #comedy #funny #trending #school #memes",
+   "channel": "Neetu Bisht",
+   "tags": [],
+   "views": 20806755,
+   "published": "2026-12-31",
+   "charts": [
+    "IN/Entertainment#13",
+    "IN/Film#6",
+    "PK/Entertainment#4",
+    "PK/Film#3"
+   ]
+  },
+  {
+   "id": "xVp6oVK8nXI",
+   "title": "😂 ||#shorts#jhope#viral#jk#v#rm#jin#suga#jimin#bts#bossygurl_x",
+   "channel": "★𝐁𝐎𝐒𝐒𝐘𝐆𝐔𝐑𝐋★",
+   "tags": [],
+   "views": 20165632,
+   "published": "2026-12-30",
+   "charts": [
+    "IN/Film#15",
+    "PK/Entertainment#19",
+    "PK/Film#12"
+   ]
+  },
+  {
+   "id": "dumiLdA55nI",
+   "title": "Happy New Year 🧨🎆 #animation #newyear #kindness",
+   "channel": "Nicklas Gundersen",
+   "tags": [],
+   "views": 19675326,
+   "published": "2026-12-31",
+   "charts": [
+    "GB/Film#13"
+   ]
+  },
+  {
+   "id": "8hfDZmLzvWU",
+   "title": "चोर हर बार मोटर ले जाते थे… इस बार मोटर ने चोर पकड़ लिए! 😂 #Shorts",
+   "channel": "Mono Explain ",
+   "tags": [
+    "motor chori",
+    "khet ki motor",
+    "kisan aur chor",
+    "pani ki motor chor",
+    "kisan ka jugaad",
+    "chor pakda gaya",
+    "tubewell motor",
+    "desi jugaad",
+    "gaon ki kahani",
+    "comedy kahani",
+    "3D animation Hindi",
+    "Hindi kahani",
+    "मोटर चोरी",
+    "किसान",
+    "चोर"
+   ],
+   "views": 19576773,
+   "published": "2026-12-30",
+   "charts": [
+    "IN/Entertainment#14"
+   ]
+  },
+  {
+   "id": "nm3uMEYW3sk",
+   "title": "Bro’s FIRST Words Of The New Year 😂🎆",
+   "channel": "Wild Cam",
+   "tags": [],
+   "views": 19056497,
+   "published": "2026-12-31",
+   "charts": [
+    "US/Entertainment#7",
+    "GB/Entertainment#6"
+   ]
+  },
+  {
+   "id": "R1m53-NJIsU",
+   "title": "😭 कबूतर और बाज की लड़ाई हुई 🥹 #kabootar #trending #ytshorts #viral #shortvideo #dosti",
+   "channel": "Sameer R 3000",
+   "tags": [
+    "#kabutar",
+    "#viral",
+    "#shorts"
+   ],
+   "views": 18761362,
+   "published": "2026-12-29",
+   "charts": [
+    "PK/Entertainment#16"
+   ]
+  },
+  {
+   "id": "lZkSM_RgL1o",
+   "title": "Husband's Respect Above Everything Else🥹❤ #hearttouching #southmovie #love",
+   "channel": "Nikkoo",
+   "tags": [
+    "South Indian movie",
+    "South Indian movie scene Hindi",
+    "South new comedy movie",
+    "South Family drama movie",
+    "South romantic movie scene",
+    "South romantic movie",
+    "new romantic movie",
+    "heart touching movie",
+    "South heart touching movie scene",
+    "family drama movie scene"
+   ],
+   "views": 18631541,
+   "published": "2026-12-31",
+   "charts": [
+    "IN/Film#16"
+   ]
+  },
+  {
+   "id": "AiECieW4AhQ",
+   "title": "iShowSpeed Never Grew Too Old For Grandma❤️‍🩹💯",
+   "channel": "ViralSprint",
+   "tags": [],
+   "views": 18322897,
+   "published": "2026-12-30",
+   "charts": [
+    "US/Entertainment#5",
+    "GB/Entertainment#2"
+   ]
+  },
+  {
+   "id": "TFyyZb1Cvmg",
+   "title": "That one oversmart student🤡 #haslebhayi",
+   "channel": "Hasle bhayi",
+   "tags": [],
+   "views": 18129987,
+   "published": "2026-12-31",
+   "charts": [
+    "IN/Film#14",
+    "PK/Entertainment#20",
+    "PK/Film#13"
+   ]
+  },
+  {
+   "id": "OpFR6_g3ER0",
+   "title": "സ്റ്റീഫൻ നമ്മളുദ്ദേശിച്ച ആളല്ല സാർ 😹 #cat #kitten #comedy #viral",
+   "channel": "mee and meoww",
+   "tags": [
+    "cats",
+    "kittens",
+    "meoww",
+    "meeandmeoww",
+    "meeandmeowwcomedy",
+    "malayalamcomedy",
+    "malayalamcinemacomedy",
+    "viralcat",
+    "viral",
+    "trendingcat",
+    "trending",
+    "comedycat",
+    "lucifermovie",
+    "mohanlal"
+   ],
+   "views": 18039326,
+   "published": "2027-01-01",
+   "charts": [
+    "IN/Entertainment#9"
+   ]
+  },
+  {
+   "id": "RInO7TX0wrg",
+   "title": "Pinki Ne Santa Ko Bhi Nahi Chhoda �😱😭 #shorts #funny #comedy",
+   "channel": "Lol Riya ",
+   "tags": [
+    "christmas shorts",
+    "christmas 2026",
+    "santa claus funny video",
+    "christmas celebration",
+    "funny christmas moments",
+    "santa look",
+    "christmas special",
+    "christmas vlog",
+    "funny shorts",
+    "indian youtuber",
+    "christmas vibes",
+    "santa costume",
+    "youtube shorts viral",
+    "festive fun"
+   ],
+   "views": 17734053,
+   "published": "2026-12-29",
+   "charts": [
+    "PK/Film#22"
+   ]
+  },
+  {
+   "id": "6LFRvcbcxY0",
+   "title": "बहुओं को नए साल की नहीं नई सोच की जरूरत है 😜🤪 Comedy Reels #viral #comedy #funny #trending #shorts",
+   "channel": "Keshav Shashi Vlogs",
+   "tags": [
+    "Comedy video",
+    "Hindi Comedy video",
+    "funny comedy shorts",
+    "funny video",
+    "keshav shashi vlogs",
+    "shorts",
+    "viral comedy shorts",
+    "funny shorts",
+    "comedy shorts",
+    "sas bahu ki comedy",
+    "Viral",
+    "Reel",
+    "Trending",
+    "Comedy",
+    "Funny"
+   ],
+   "views": 17572842,
+   "published": "2026-12-31",
+   "charts": [
+    "IN/Film#18"
+   ]
+  }
+ ]
+}
